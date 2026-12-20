@@ -5551,13 +5551,13 @@ body{background:var(--surface)}
     if (!card || !data) return { pill: '', line: '' };
     if (card.dataset.checkIn && !card.hidden && card.dataset.total) {
       var nights = +card.dataset.nights;
-      return { pill: 'US$' + detailMoney(card.dataset.total),
-        line: '<b>US$' + detailMoney(card.dataset.total) + '</b>' + tr(' en total') + ' · ' +
+      return { pill: 'US$ ' + detailMoney(card.dataset.total),
+        line: '<b>US$ ' + detailMoney(card.dataset.total) + '</b>' + tr(' en total') + ' · ' +
           nights + tr(nights === 1 ? ' noche' : ' noches') };
     }
     var base = data.flat || data.base;
-    return { pill: 'US$' + base,
-      line: '<b>US$' + base + '</b>' + tr(' por noche') + (data.flat ? tr(' · mínimo 14 noches') : '') };
+    return { pill: 'US$ ' + base,
+      line: '<b>US$ ' + base + '</b>' + tr(' por noche') + (data.flat ? tr(' · mínimo 14 noches') : '') };
   }
   function renderMap(){
     if (!mapZonesEl) return;
