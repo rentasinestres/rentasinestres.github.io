@@ -749,6 +749,52 @@ body{background:var(--surface)}
   .detail-bottom p b{color:var(--ink);font-size:1.14rem}
   .detail-bottom .btn{flex:none;min-height:52px;padding:12px 34px}
 }
+
+/* ===== Idioma: el selector tradicional =====
+   Globo + el nombre del idioma arriba a la derecha, como en Airbnb
+   y Booking. Al tocarlo se abre la lista con bandera y nombre
+   completo en letra grande: nada de siglas que adivinar. */
+.lang-btn{display:inline-flex;align-items:center;gap:9px;flex:none;min-height:48px;
+  padding:10px 18px;border:1px solid var(--line);border-radius:999px;
+  background:var(--surface);color:var(--ink);font:inherit;font-size:1.06rem;
+  font-weight:700;cursor:pointer}
+.lang-btn:hover{border-color:var(--ink);background:var(--bg)}
+.lang-btn svg{flex:none}
+.lang-btn .lang-chev{color:var(--muted);margin-left:-2px}
+.lang-modal{position:fixed;inset:0;z-index:75;background:rgba(3,17,11,.55);
+  display:flex;align-items:center;justify-content:center;padding:18px 14px}
+.lang-modal[hidden]{display:none!important}
+.lang-card{width:min(480px,100%);max-height:calc(100dvh - 36px);overflow-y:auto;
+  -webkit-overflow-scrolling:touch;background:var(--surface);color:var(--ink);
+  border-radius:24px;padding:10px 22px 22px;box-shadow:0 28px 70px rgba(3,17,11,.45)}
+.lang-head{display:flex;align-items:center;gap:12px;padding:6px 0 14px;
+  border-bottom:1px solid var(--line)}
+.lang-head h2{flex:1;text-align:center;font-family:"Source Sans 3",system-ui,sans-serif;
+  font-weight:700;letter-spacing:-.02em;font-size:1.3rem}
+.lang-head .lang-spacer{width:42px;flex:none}
+.lang-close{flex:none;width:42px;height:42px;border-radius:50%;border:0;
+  background:transparent;color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer;
+  display:grid;place-items:center}
+.lang-close:hover{background:var(--bg)}
+.lang-list{display:grid;gap:10px;padding-top:18px}
+.lang-option{display:flex;align-items:center;gap:16px;width:100%;min-height:72px;
+  padding:14px 18px;border:1.5px solid var(--line);border-radius:16px;
+  background:var(--surface);color:var(--ink);font:inherit;cursor:pointer;text-align:left}
+.lang-option:hover{border-color:var(--ink)}
+.lang-option .flag{font-size:2rem;line-height:1;flex:none}
+.lang-option .lang-name{flex:1;font-size:1.25rem;font-weight:600;line-height:1.3}
+.lang-option .lang-check{flex:none;width:28px;height:28px;border-radius:50%;
+  display:none;place-items:center;background:var(--green);color:#fdf9ee}
+.lang-option[aria-pressed="true"]{border:2px solid var(--ink);background:var(--bg)}
+.lang-option[aria-pressed="true"] .lang-name{font-weight:700}
+.lang-option[aria-pressed="true"] .lang-check{display:grid}
+@media (max-width:620px){
+  .lang-btn{min-height:46px;padding:8px 14px;font-size:1rem;gap:7px;margin-left:auto}
+  .lang-modal{align-items:flex-end;padding:0}
+  .lang-card{width:100%;border-radius:24px 24px 0 0;
+    padding:8px 18px calc(22px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .lang-option{min-height:76px}
+}
 </style>
 </head>
 <body>
@@ -768,16 +814,27 @@ body{background:var(--surface)}
         <a href="#contacto">Contacto</a>
         <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20informaci%C3%B3n%20de%20Renta%20Sin%20Estr%C3%A9s." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp al +1 849-591-9771">Escríbenos</a>
       </div>
-      <div class="lang-switch" role="group" aria-label="Idioma · Language · Lingua · Langue">
-        <button type="button" data-lang="es" aria-pressed="true" aria-label="Español">ES</button>
-        <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
-        <button type="button" data-lang="it" aria-pressed="false" aria-label="Italiano">IT</button>
-        <button type="button" data-lang="fr" aria-pressed="false" aria-label="Français">FR</button>
-        <button type="button" data-lang="pt" aria-pressed="false" aria-label="Português">PT</button>
-      </div>
+      <button type="button" class="lang-btn" id="langBtn" aria-haspopup="dialog" aria-controls="langModal" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg><span id="langCurrent">Español</span><svg class="lang-chev" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
     </nav>
   </div>
 </header>
+
+<div class="lang-modal" id="langModal" role="dialog" aria-modal="true" aria-labelledby="langTitle" hidden>
+  <div class="lang-card">
+    <div class="lang-head">
+      <button type="button" class="lang-close" id="langClose" aria-label="Cerrar el idioma">×</button>
+      <h2 id="langTitle">Elige tu idioma</h2>
+      <span class="lang-spacer" aria-hidden="true"></span>
+    </div>
+    <div class="lang-list">
+        <button type="button" class="lang-option" data-lang="es" aria-pressed="true" lang="es"><span class="flag" aria-hidden="true">🇩🇴</span><span class="lang-name">Español</span><span class="lang-check" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span></button>
+        <button type="button" class="lang-option" data-lang="en" aria-pressed="false" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span><span class="lang-name">English</span><span class="lang-check" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span></button>
+        <button type="button" class="lang-option" data-lang="it" aria-pressed="false" lang="it"><span class="flag" aria-hidden="true">🇮🇹</span><span class="lang-name">Italiano</span><span class="lang-check" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span></button>
+        <button type="button" class="lang-option" data-lang="fr" aria-pressed="false" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span><span class="lang-name">Français</span><span class="lang-check" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span></button>
+        <button type="button" class="lang-option" data-lang="pt" aria-pressed="false" lang="pt"><span class="flag" aria-hidden="true">🇧🇷</span><span class="lang-name">Português</span><span class="lang-check" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span></button>
+    </div>
+  </div>
+</div>
 
 <div class="search-sticky">
   <div class="wrap">
@@ -1503,6 +1560,7 @@ body{background:var(--surface)}
      El español es el texto canónico de la página y del chat; las demás
      columnas lo traducen sin cambiar precios ni diseño. */
   var LANGS = ['es', 'en', 'it', 'fr', 'pt'];
+  var LANG_NAMES = { es:'Español', en:'English', it:'Italiano', fr:'Français', pt:'Português' };
   var LANG = 'es';
   (function detectLang(){
     var wanted = null;
@@ -2656,6 +2714,8 @@ body{background:var(--surface)}
   ,["Agua caliente", "Hot water", "Acqua calda", "Eau chaude", "Água quente"]
   ,["Sillas y toallas de playa", "Beach chairs and towels", "Sedie e teli da spiaggia", "Chaises et serviettes de plage", "Cadeiras e toalhas de praia"]
   ,["Alarmas de humo y monóxido de carbono", "Smoke and carbon monoxide alarms", "Allarmi antifumo e per il monossido di carbonio", "Détecteurs de fumée et de monoxyde de carbone", "Alarmes de fumaça e monóxido de carbono"]
+  ,["Elige tu idioma", "Choose your language", "Scegli la lingua", "Choisissez votre langue", "Escolha seu idioma"]
+  ,["Cerrar el idioma", "Close the language picker", "Chiudi la scelta della lingua", "Fermer le choix de la langue", "Fechar a escolha do idioma"]
   ];
   var I18N = { en:{}, it:{}, fr:{}, pt:{} };
   I18N_ROWS.forEach(function(row){
@@ -2770,6 +2830,10 @@ body{background:var(--surface)}
     Array.prototype.forEach.call(document.querySelectorAll('[data-lang]'), function(btn){
       btn.setAttribute('aria-pressed', btn.getAttribute('data-lang') === LANG ? 'true' : 'false');
     });
+    /* El botón de arriba siempre dice el idioma en su propio nombre,
+       así que se escribe después de traducir los textos fijos. */
+    var langCurrent = document.getElementById('langCurrent');
+    if (langCurrent) langCurrent.textContent = LANG_NAMES[LANG] || 'Español';
   }
   function setLang(code){
     if (LANGS.indexOf(code) === -1) return;
@@ -2781,6 +2845,45 @@ body{background:var(--surface)}
     btn.addEventListener('click', function(){ setLang(btn.getAttribute('data-lang')); });
   });
   applyStaticLang();
+
+  /* Lista de idiomas: se abre desde el globo de arriba, se elige con
+     un toque y se cierra sola, igual que en las plataformas grandes. */
+  (function(){
+    var langBtn = document.getElementById('langBtn');
+    var langModal = document.getElementById('langModal');
+    if (!langBtn || !langModal) return;
+    function openLang(){
+      langModal.hidden = false;
+      langBtn.setAttribute('aria-expanded', 'true');
+      document.body.style.overflow = 'hidden';
+      var current = langModal.querySelector('[data-lang][aria-pressed="true"]');
+      if (current) current.focus();
+    }
+    function closeLang(returnFocus){
+      if (langModal.hidden) return;
+      langModal.hidden = true;
+      langBtn.setAttribute('aria-expanded', 'false');
+      var detail = document.getElementById('listingDetail');
+      document.body.style.overflow = (detail && !detail.hidden) ? 'hidden' : '';
+      if (returnFocus) langBtn.focus();
+    }
+    langBtn.addEventListener('click', openLang);
+    document.getElementById('langClose').addEventListener('click', function(){ closeLang(true); });
+    langModal.addEventListener('click', function(e){ if (e.target === langModal) closeLang(true); });
+    Array.prototype.forEach.call(langModal.querySelectorAll('[data-lang]'), function(btn){
+      btn.addEventListener('click', function(){ closeLang(true); });
+    });
+    document.addEventListener('keydown', function(e){
+      if (langModal.hidden) return;
+      if (e.key === 'Escape') { e.stopPropagation(); closeLang(true); return; }
+      if (e.key === 'Tab') {
+        var items = Array.prototype.slice.call(langModal.querySelectorAll('button'));
+        var first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    }, true);
+  })();
 
   var nights = 3;
   var select = document.getElementById('aptSelect');
