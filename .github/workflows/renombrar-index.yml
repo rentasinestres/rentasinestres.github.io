@@ -1,0 +1,24 @@
+name: Renombrar index
+on:
+  push:
+    paths:
+      - ".github/workflows/renombrar-index.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  renombrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Renombrar y verificar Salamar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git mv renta-sin-estres.html index.html
+          git rm -f index-anterior.html .github/workflows/renombrar-index.yml
+          ls -lh index.html
+          grep -i -c "Salamar" index.html || echo "SALAMAR_NO_ENCONTRADO"
+          grep -i -o -m 5 ".\{0,80\}Salamar.\{0,80\}" index.html || true
+          git commit -m "Publica index.html con Salamar"
+          git push
