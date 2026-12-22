@@ -579,6 +579,7 @@ body{background:var(--surface)}
 .listing-title a{text-decoration:none;color:var(--ink)}
 .listing-total{margin:2px 0 0;font-size:1.06rem;line-height:1.45;color:var(--muted)}
 .listing-total b{color:var(--ink);font-weight:700}
+  .listing-info .listing-airbnb{margin-top:10px;min-height:44px;padding:10px 18px;font-size:.95rem;align-self:flex-start}
 .listing-badge{max-width:72%}
 @media (max-width:900px){.apts{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){
@@ -1246,6 +1247,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#a103">Apartamento en Boca Chica · A103</a></h3>
             <p class="listing-total" data-listing-total><b>US$66</b> por noche · <span class="listing-rating"><span aria-hidden="true">★</span> 4.67 (3)</span></p>
+            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a103" href="https://www.airbnb.com/rooms/1773255759552724708" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
         </article>
 
@@ -1270,6 +1272,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#b302">Apartamento en Boca Chica · B302</a></h3>
             <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
+            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="b302" href="https://www.airbnb.com/rooms/1777625529355805770" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
         </article>
 
@@ -1294,6 +1297,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#a301">Apartamento en Boca Chica · A301</a></h3>
             <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
+            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a301" href="https://www.airbnb.com/rooms/1777629428289914845" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
         </article>
       </div>
@@ -1319,13 +1323,14 @@ body{background:var(--surface)}
             <button type="button" class="gal-btn gal-prev" aria-label="Foto anterior del apartamento de Punta Cana">‹</button>
             <button type="button" class="gal-btn gal-next" aria-label="Foto siguiente del apartamento de Punta Cana">›</button>
             <div class="gal-dots"></div>
-          <span class="listing-badge">Estadía larga</span>
+          <span class="listing-badge">Precio de lanzamiento</span>
             <button type="button" class="fav-btn" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg></button>
             <button type="button" class="share-btn" data-share="pc" aria-label="Compartir"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4"/><path d="m7.5 8 4.5-4.5L16.5 8"/><path d="M5 12v7a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-7"/></svg></button>
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#costa-bavaro">Apartamento en Punta Cana</a></h3>
-            <p class="listing-total" data-listing-total><b>US$65</b> por noche · mínimo 7 noches · limpieza US$35</p>
+            <p class="listing-total" data-listing-total><b>US$65</b> por noche · mínimo 2 noches · limpieza US$35</p>
+            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="pc" href="https://es.airbnb.com/rooms/1844585153792258549" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
         </article>
         </div>
@@ -1355,6 +1360,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-sencilla">Hotel Salamar · Habitación Sencilla</a></h3>
             <p class="listing-total" data-listing-total><b>RD$1,300</b> por noche · directo</p>
+            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-sencilla" href="https://es.airbnb.com/rooms/1845215334136001821" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
         </article>
 
@@ -1379,6 +1385,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-standard">Hotel Salamar · Habitación Standard</a></h3>
             <p class="listing-total" data-listing-total><b>RD$1,800</b> por noche · directo</p>
+            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-standard" href="https://es.airbnb.com/rooms/1845211845977776074" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
         </article>
 
@@ -1403,6 +1410,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-doble">Hotel Salamar · Habitación Doble</a></h3>
             <p class="listing-total" data-listing-total><b>RD$2,300</b> por noche · directo</p>
+            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-doble" href="https://es.airbnb.com/rooms/1845213698917792014" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
         </article>
 
@@ -1427,6 +1435,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-triple">Hotel Salamar · Habitación Triple</a></h3>
             <p class="listing-total" data-listing-total><b>RD$2,800</b> por noche · directo</p>
+            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-triple" href="https://es.airbnb.com/rooms/1845214571695420700" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
         </article>
 
@@ -1963,7 +1972,7 @@ body{background:var(--surface)}
             <div class="detail-sec detail-summary">
               <p class="detail-specs">1 habitación · 1 baño · máximo 4 personas</p>
               <p class="detail-cap">Hasta 4 huéspedes · piscina · junto a Cocotal</p>
-              <p class="detail-desc">En Villa del Sol, junto a Cocotal, Punta Cana. Un apartamento de 1 habitación pensado para estadías de una semana o más: mínimo 7 noches, con piscina, WiFi, Netflix y lavadora para instalarte sin estrés.</p>
+              <p class="detail-desc">En Villa del Sol, junto a Cocotal, Punta Cana. Un apartamento de 1 habitación pensado para estadías cortas o largas: mínimo 2 noches, con piscina, WiFi, Netflix y lavadora para instalarte sin estrés.</p>
             </div>
             <div class="detail-sec">
               <h3>Amenidades</h3>
@@ -1980,9 +1989,9 @@ body{background:var(--surface)}
               <ul class="price-rows">
                 <li><span>Precio por noche</span><b>US$65</b></li>
                 <li><span>Limpieza, una sola vez</span><b>US$35</b></li>
-                <li><span>Estadía mínima de 7 noches</span><b>US$490</b></li>
+                <li><span>Estadía mínima de 2 noches</span><b>US$165</b></li>
               </ul>
-              <p class="detail-note">Con 7 noches, el total estimado es US$490: US$65 por noche más US$35 de limpieza, una sola vez. Por Airbnb, el total final lo confirma Airbnb; por WhatsApp te confirmamos la disponibilidad y el total.</p>
+              <p class="detail-note">Con 2 noches, el total estimado es US$165: US$65 por noche más US$35 de limpieza, una sola vez. En Airbnb hay 10% de descuento en estadías de 3+ noches y de último minuto, y 5% por reserva adelantada. Por Airbnb, el total final lo confirma Airbnb; por WhatsApp te confirmamos la disponibilidad y el total.</p>
             </div>
             <div class="detail-sec">
               <h3>Disponibilidad</h3>
@@ -2000,7 +2009,7 @@ body{background:var(--surface)}
           <aside class="booking-card" data-booking>
             <p class="booking-price"><b>US$65</b><span> por noche</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
-              <p class="booking-line">Estadía mínima de 7 noches</p>
+              <p class="booking-line">Estadía mínima de 2 noches</p>
               <p class="booking-line">Limpieza US$35 · una sola vez por estadía</p>
             <div class="apt-actions apt-actions--stack">
               <a class="btn btn-airbnb" data-airbnb-pc href="https://es.airbnb.com/rooms/1844585153792258549" target="_blank" rel="noopener">Reservar en Airbnb</a>
@@ -3466,19 +3475,19 @@ body{background:var(--surface)}
    "/nuit ; à Noël/Nouvel An (24 déc. 2026–1er janv. 2027) US$80/nuit dans les trois appartements, avec un acompte de US$50, sans frais de ménage ni dépôt de garantie",
    "/noite; no Natal/Ano Novo (24 dez. 2026–1 jan. 2027) US$80/noite nos três apartamentos, com sinal de US$50, sem taxa de limpeza nem depósito por danos"]
   , [": ",": ",": "," : ",": "]
-  ,["También tenemos un apartamento con piscina en Punta Cana, para estadías de 7 noches o más.", "We also have an apartment with a pool in Punta Cana, for stays of 7 nights or more.", "Abbiamo anche un appartamento con piscina a Punta Cana, per soggiorni di 7 notti o più.", "Nous avons aussi un appartement avec piscine à Punta Cana, pour les séjours de 7 nuits ou plus.", "Também temos um apartamento com piscina em Punta Cana, para estadias de 7 noites ou mais."]
+  ,["También tenemos un apartamento con piscina en Punta Cana, para estadías de 2 noches o más.", "We also have an apartment with a pool in Punta Cana, for stays of 2 nights or more.", "Abbiamo anche un appartamento con piscina a Punta Cana, per soggiorni di 2 notti o più.", "Nous avons aussi un appartement avec piscine à Punta Cana, pour les séjours de 2 nuits ou plus.", "Também temos um apartamento com piscina em Punta Cana, para estadias de 2 noites ou mais."]
   ,["Ver el apartamento de Punta Cana →", "See the Punta Cana apartment →", "Guarda l'appartamento di Punta Cana →", "Voir l'appartement de Punta Cana →", "Ver o apartamento de Punta Cana →"]
   ,["Punta Cana · Costa Bávaro", "Punta Cana · Costa Bávaro", "Punta Cana · Costa Bávaro", "Punta Cana · Costa Bávaro", "Punta Cana · Costa Bávaro"]
   ,["Apartamento con piscina en Costa Bávaro", "Apartment with a pool in Costa Bávaro", "Appartamento con piscina a Costa Bávaro", "Appartement avec piscine à Costa Bávaro", "Apartamento com piscina em Costa Bávaro"]
-  ,["En Villa del Sol, junto a Cocotal, Punta Cana. Un apartamento de 1 habitación pensado para estadías de una semana o más: mínimo 7 noches, con piscina, WiFi, Netflix y lavadora para instalarte sin estrés.", "In Villa del Sol, next to Cocotal, Punta Cana. A 1-bedroom apartment made for stays of a week or more: 7-night minimum, with pool, WiFi, Netflix and a washer so you can settle in without stress.", "A Villa del Sol, accanto a Cocotal, Punta Cana. Un appartamento con 1 camera pensato per soggiorni di una settimana o più: minimo 7 notti, con piscina, WiFi, Netflix e lavatrice per sistemarti senza stress.", "À Villa del Sol, à côté de Cocotal, Punta Cana. Un appartement d'1 chambre pensé pour les séjours d'une semaine ou plus : 7 nuits minimum, avec piscine, WiFi, Netflix et lave-linge pour vous installer sans stress.", "Na Villa del Sol, junto ao Cocotal, Punta Cana. Um apartamento de 1 quarto pensado para estadias de uma semana ou mais: mínimo de 7 noites, com piscina, WiFi, Netflix e máquina de lavar para você se instalar sem estresse."]
+  ,["En Villa del Sol, junto a Cocotal, Punta Cana. Un apartamento de 1 habitación pensado para estadías cortas o largas: mínimo 2 noches, con piscina, WiFi, Netflix y lavadora para instalarte sin estrés.", "In Villa del Sol, next to Cocotal, Punta Cana. A 1-bedroom apartment made for short or long stays: 2-night minimum, with pool, WiFi, Netflix and a washer so you can settle in without stress.", "A Villa del Sol, accanto a Cocotal, Punta Cana. Un appartamento con 1 camera pensato per soggiorni brevi o lunghi: minimo 2 notti, con piscina, WiFi, Netflix e lavatrice per sistemarti senza stress.", "À Villa del Sol, à côté de Cocotal, Punta Cana. Un appartement d'1 chambre pensé pour les séjours courts ou longs : 2 nuits minimum, avec piscine, WiFi, Netflix et lave-linge pour vous installer sans stress.", "Na Villa del Sol, junto ao Cocotal, Punta Cana. Um apartamento de 1 quarto pensado para estadias curtas ou longas: mínimo de 2 noites, com piscina, WiFi, Netflix e máquina de lavar para você se instalar sem estresse."]
   ,["1 habitación · 1 baño · máximo 4 personas", "1 bedroom · 1 bathroom · up to 4 guests", "1 camera · 1 bagno · massimo 4 persone", "1 chambre · 1 salle de bain · 4 personnes maximum", "1 quarto · 1 banheiro · máximo 4 pessoas"]
   ,["Piscina y parqueo", "Pool and parking", "Piscina e parcheggio", "Piscine et parking", "Piscina e estacionamento"]
   ,["WiFi y Netflix", "WiFi and Netflix", "WiFi e Netflix", "WiFi et Netflix", "WiFi e Netflix"]
   ,["2 aires acondicionados", "2 air conditioners", "2 condizionatori", "2 climatiseurs", "2 aparelhos de ar-condicionado"]
   ,["Lavadora en el apartamento", "Washer in the apartment", "Lavatrice in appartamento", "Lave-linge dans l'appartement", "Máquina de lavar no apartamento"]
   ,["Precio por noche", "Price per night", "Prezzo a notte", "Prix par nuit", "Preço por noite"]
-  ,["/ noche · mínimo 7 noches", "/ night · 7-night minimum", "/ notte · minimo 7 notti", "/ nuit · 7 nuits minimum", "/ noite · mínimo 7 noites"]
-  ,["Con 7 noches, el total estimado es US$490: US$65 por noche más US$35 de limpieza, una sola vez. Por Airbnb, el total final lo confirma Airbnb; por WhatsApp te confirmamos la disponibilidad y el total.", "For 7 nights, the estimated total is US$490: US$65 per night plus a one-time US$35 cleaning fee. On Airbnb, Airbnb confirms the final total; on WhatsApp we confirm availability and the total with you.", "Per 7 notti, il totale stimato è US$490: US$65 a notte più US$35 di pulizia, una sola volta. Su Airbnb, il totale finale lo conferma Airbnb; su WhatsApp ti confermiamo disponibilità e totale.", "Pour 7 nuits, le total estimé est de US$490 : US$65 par nuit plus US$35 de ménage, une seule fois. Sur Airbnb, le total final est confirmé par Airbnb ; par WhatsApp, nous vous confirmons la disponibilité et le total.", "Com 7 noites, o total estimado é US$490: US$65 por noite mais US$35 de limpeza, uma única vez. No Airbnb, o total final é confirmado pelo Airbnb; pelo WhatsApp confirmamos a disponibilidade e o total."]
+  ,["/ noche · mínimo 2 noches", "/ night · 2-night minimum", "/ notte · minimo 2 notti", "/ nuit · 2 nuits minimum", "/ noite · mínimo 2 noites"]
+  ,["Con 2 noches, el total estimado es US$165: US$65 por noche más US$35 de limpieza, una sola vez. En Airbnb hay 10% de descuento en estadías de 3+ noches y de último minuto, y 5% por reserva adelantada. Por Airbnb, el total final lo confirma Airbnb; por WhatsApp te confirmamos la disponibilidad y el total.", "For 2 nights, the estimated total is US$165: US$65 per night plus a one-time US$35 cleaning fee. On Airbnb there is 10% off stays of 3+ nights and last-minute stays, and 5% off early bookings. On Airbnb, Airbnb confirms the final total; on WhatsApp we confirm availability and the total with you.", "Per 2 notti, il totale stimato è US$165: US$65 a notte più US$35 di pulizia, una sola volta. Su Airbnb c’è il 10% di sconto per soggiorni di 3+ notti e last minute, e il 5% per prenotazioni anticipate. Su Airbnb, il totale finale lo conferma Airbnb; su WhatsApp ti confermiamo disponibilità e totale.", "Pour 2 nuits, le total estimé est de US$165 : US$65 par nuit plus US$35 de ménage, une seule fois. Sur Airbnb, 10 % de réduction sur les séjours de 3 nuits et plus et de dernière minute, et 5 % en réservant à l’avance. Sur Airbnb, le total final est confirmé par Airbnb ; par WhatsApp, nous vous confirmons la disponibilité et le total.", "Com 2 noites, o total estimado é US$165: US$65 por noite mais US$35 de limpeza, uma única vez. No Airbnb há 10% de desconto em estadias de 3+ noites e de última hora, e 5% para reserva antecipada. No Airbnb, o total final é confirmado pelo Airbnb; pelo WhatsApp confirmamos a disponibilidade e o total."]
   ,["Preguntar por WhatsApp · +1 849-591-9771", "Ask on WhatsApp · +1 849-591-9771", "Chiedi su WhatsApp · +1 849-591-9771", "Demander par WhatsApp · +1 849-591-9771", "Perguntar pelo WhatsApp · +1 849-591-9771"]
   ,["Comedor", "Dining room", "Sala da pranzo", "Salle à manger", "Sala de jantar"]
   ,["Sala con TV", "Living room with TV", "Soggiorno con TV", "Salon avec TV", "Sala com TV"]
@@ -3497,20 +3506,20 @@ body{background:var(--surface)}
   ,["Quiero información del apartamento de Punta Cana", "I'd like information about the Punta Cana apartment", "Voglio informazioni sull'appartamento di Punta Cana", "Je veux des informations sur l'appartement de Punta Cana", "Quero informações do apartamento de Punta Cana"]
   ,["Este es nuestro apartamento en Punta Cana: apartamento con piscina en Costa Bávaro, en Villa del Sol junto a Cocotal. Tiene 1 habitación y 1 baño, y recibe hasta 4 personas.", "This is our Punta Cana apartment: an apartment with a pool in Costa Bávaro, in Villa del Sol next to Cocotal. It has 1 bedroom and 1 bathroom, and sleeps up to 4 guests.", "Questo è il nostro appartamento a Punta Cana: appartamento con piscina a Costa Bávaro, a Villa del Sol accanto a Cocotal. Ha 1 camera e 1 bagno, e ospita fino a 4 persone.", "Voici notre appartement à Punta Cana : un appartement avec piscine à Costa Bávaro, à Villa del Sol, à côté de Cocotal. Il a 1 chambre et 1 salle de bain, et accueille jusqu'à 4 personnes.", "Este é o nosso apartamento em Punta Cana: apartamento com piscina em Costa Bávaro, na Villa del Sol, junto ao Cocotal. Tem 1 quarto e 1 banheiro, e recebe até 4 pessoas."]
   ,["Incluye piscina, WiFi, Netflix, 2 aires acondicionados, parqueo y lavadora.", "It includes a pool, WiFi, Netflix, 2 air conditioners, parking and a washer.", "Include piscina, WiFi, Netflix, 2 condizionatori, parcheggio e lavatrice.", "Il comprend piscine, WiFi, Netflix, 2 climatiseurs, parking et lave-linge.", "Inclui piscina, WiFi, Netflix, 2 aparelhos de ar-condicionado, estacionamento e máquina de lavar."]
-  ,["Cuesta US$65 por noche más US$35 de limpieza, una sola vez, con estadía mínima de 7 noches. Escríbeme tus fechas —por ejemplo «1 al 15 de febrero, somos 2»— y te cotizo el total, o toca el botón y seguimos por WhatsApp.", "It's US$65 per night plus a one-time US$35 cleaning fee, with a 7-night minimum stay. Send me your dates —for example “February 1 to 15, there are 2 of us”— and I'll quote the total, or tap the button and we'll continue on WhatsApp.", "Costa US$65 a notte più US$35 di pulizia, una sola volta, con soggiorno minimo di 7 notti. Scrivimi le tue date —per esempio «dal 1 al 15 febbraio, siamo in 2»— e ti calcolo il totale, oppure tocca il pulsante e continuiamo su WhatsApp.", "Il coûte US$65 par nuit plus US$35 de ménage, une seule fois, avec un séjour minimum de 7 nuits. Écrivez-moi vos dates —par exemple « du 1er au 15 février, nous sommes 2 »— et je vous donnerai le total, ou touchez le bouton et nous continuerons par WhatsApp.", "Custa US$65 por noite mais US$35 de limpeza, uma única vez, com estadia mínima de 7 noites. Envie suas datas —por exemplo «1 a 15 de fevereiro, somos 2»— e eu calculo o total, ou toque no botão e seguimos pelo WhatsApp."]
+  ,["Cuesta US$65 por noche más US$35 de limpieza, una sola vez, con estadía mínima de 2 noches. Escríbeme tus fechas —por ejemplo «1 al 15 de febrero, somos 2»— y te cotizo el total, o toca el botón y seguimos por WhatsApp.", "It's US$65 per night plus a one-time US$35 cleaning fee, with a 2-night minimum stay. Send me your dates —for example “February 1 to 15, there are 2 of us”— and I'll quote the total, or tap the button and we'll continue on WhatsApp.", "Costa US$65 a notte più US$35 di pulizia, una sola volta, con soggiorno minimo di 2 notti. Scrivimi le tue date —per esempio «dal 1 al 15 febbraio, siamo in 2»— e ti calcolo il totale, oppure tocca il pulsante e continuiamo su WhatsApp.", "Il coûte US$65 par nuit plus US$35 de ménage, une seule fois, avec un séjour minimum de 2 nuits. Écrivez-moi vos dates —par exemple « du 1er au 15 février, nous sommes 2 »— et je vous donnerai le total, ou touchez le bouton et nous continuerons par WhatsApp.", "Custa US$65 por noite mais US$35 de limpeza, uma única vez, com estadia mínima de 2 noites. Envie suas datas —por exemplo «1 a 15 de fevereiro, somos 2»— e eu calculo o total, ou toque no botão e seguimos pelo WhatsApp."]
   ,["La disponibilidad y el total final te los confirmamos por WhatsApp. Toca el botón y seguimos por ahí con tus fechas y personas ya escritos.", "We confirm availability and the final total with you on WhatsApp. Tap the button and we'll continue there with your dates and guests already written out.", "Disponibilità e totale finale te li confermiamo su WhatsApp. Tocca il pulsante e continuiamo lì, con date e persone già scritte.", "Nous vous confirmons la disponibilité et le total final par WhatsApp. Touchez le bouton et nous continuerons là-bas, avec vos dates et le nombre de personnes déjà écrits.", "A disponibilidade e o total final confirmamos com você pelo WhatsApp. Toque no botão e seguimos por lá, com suas datas e pessoas já escritos."]
   ,["Tu estadía en el apartamento de Punta Cana ", "Your stay at the Punta Cana apartment ", "Il tuo soggiorno nell'appartamento di Punta Cana ", "Votre séjour dans l'appartement de Punta Cana ", "Sua estadia no apartamento de Punta Cana "]
   ,[" serían US$", " would be US$", " sarebbe di US$", " serait de US$", " seria de US$"]
   ,[" en total estimado: US$65 por noche × ", " estimated in total: US$65 per night × ", " in totale stimato: US$65 a notte × ", " au total estimé : US$65 par nuit × ", " no total estimado: US$65 por noite × "]
   ,[" noches en el apartamento de Punta Cana serían US$", " nights at the Punta Cana apartment would be US$", " notti nell'appartamento di Punta Cana sarebbero US$", " nuits dans l'appartement de Punta Cana feraient US$", " noites no apartamento de Punta Cana seriam US$"]
   ,["Escríbeme tus fechas y te lo dejo listo para confirmar por WhatsApp.", "Send me your dates and I'll get it ready to confirm on WhatsApp.", "Scrivimi le tue date e te lo preparo da confermare su WhatsApp.", "Écrivez-moi vos dates et je vous préparerai tout pour confirmer par WhatsApp.", "Envie suas datas e eu deixo tudo pronto para confirmar pelo WhatsApp."]
-  ,["Ese apartamento pide una estadía mínima de 7 noches, y tus fechas suman ", "That apartment has a 7-night minimum stay, and your dates add up to ", "Quell'appartamento richiede un soggiorno minimo di 7 notti, e le tue date sono ", "Cet appartement demande un séjour minimum de 7 nuits, et vos dates font ", "Esse apartamento pede estadia mínima de 7 noites, e suas datas somam "]
-  ,[" noches. Con 7 noches el total estimado sería US$490 (US$65 por noche más US$35 de limpieza). Escríbeme fechas de 7 noches o más, o cuéntanos por WhatsApp qué necesitas.", " nights. For 7 nights the estimated total would be US$490 (US$65 per night plus the US$35 cleaning fee). Send me dates of 7 nights or more, or tell us on WhatsApp what you need.", " notti. Per 7 notti il totale stimato sarebbe US$490 (US$65 a notte più US$35 di pulizia). Scrivimi date da 7 notti o più, oppure dicci su WhatsApp di cosa hai bisogno.", " nuits. Pour 7 nuits, le total estimé serait de US$490 (US$65 par nuit plus US$35 de ménage). Écrivez-moi des dates de 7 nuits ou plus, ou dites-nous par WhatsApp ce qu'il vous faut.", " noites. Com 7 noites, o total estimado seria US$490 (US$65 por noite mais US$35 de limpeza). Envie datas de 7 noites ou mais, ou conte pelo WhatsApp o que você precisa."]
+  ,["Ese apartamento pide una estadía mínima de 2 noches, y tus fechas suman ", "That apartment has a 2-night minimum stay, and your dates add up to ", "Quell'appartamento richiede un soggiorno minimo di 2 notti, e le tue date sono ", "Cet appartement demande un séjour minimum de 2 nuits, et vos dates font ", "Esse apartamento pede estadia mínima de 2 noites, e suas datas somam "]
+  ,[" noches. Con 2 noches el total estimado sería US$165 (US$65 por noche más US$35 de limpieza). Escríbeme fechas de 2 noches o más, o cuéntanos por WhatsApp qué necesitas.", " nights. For 2 nights the estimated total would be US$165 (US$65 per night plus the US$35 cleaning fee). Send me dates of 2 nights or more, or tell us on WhatsApp what you need.", " notti. Per 2 notti il totale stimato sarebbe US$165 (US$65 a notte più US$35 di pulizia). Scrivimi date da 2 notti o più, oppure dicci su WhatsApp di cosa hai bisogno.", " nuits. Pour 2 nuits, le total estimé serait de US$165 (US$65 par nuit plus US$35 de ménage). Écrivez-moi des dates de 2 nuits ou plus, ou dites-nous par WhatsApp ce qu'il vous faut.", " noites. Com 2 noites, o total estimado seria US$165 (US$65 por noite mais US$35 de limpeza). Envie datas de 2 noites ou mais, ou conte pelo WhatsApp o que você precisa."]
   ,["Ojo: este apartamento recibe máximo 4 personas.", "Please note: this apartment sleeps a maximum of 4 guests.", "Attenzione: questo appartamento ospita massimo 4 persone.", "Attention : cet appartement accueille 4 personnes maximum.", "Atenção: este apartamento recebe no máximo 4 pessoas."]
-  ,["¿Y hasta cuándo te quedarías? Recuerda que la estadía mínima es de 7 noches, a US$65 por noche más US$35 de limpieza. Escríbeme el rango completo, por ejemplo «1 al 15 de febrero, somos 2».", "And how long would you stay? Remember the minimum stay is 7 nights, at US$65 per night plus the US$35 cleaning fee. Send me the full range, for example “February 1 to 15, there are 2 of us”.", "E fino a quando resteresti? Ricorda che il soggiorno minimo è di 7 notti, a US$65 a notte più US$35 di pulizia. Scrivimi l'intervallo completo, per esempio «dal 1 al 15 febbraio, siamo in 2».", "Et jusqu'à quand resteriez-vous ? N'oubliez pas que le séjour minimum est de 7 nuits, à US$65 par nuit plus US$35 de ménage. Écrivez-moi la période complète, par exemple « du 1er au 15 février, nous sommes 2 ».", "E até quando você ficaria? Lembre que a estadia mínima é de 7 noites, a US$65 por noite mais US$35 de limpeza. Envie o período completo, por exemplo «1 a 15 de fevereiro, somos 2»."]
+  ,["¿Y hasta cuándo te quedarías? Recuerda que la estadía mínima es de 2 noches, a US$65 por noche más US$35 de limpieza. Escríbeme el rango completo, por ejemplo «1 al 15 de febrero, somos 2».", "And how long would you stay? Remember the minimum stay is 2 nights, at US$65 per night plus the US$35 cleaning fee. Send me the full range, for example “February 1 to 15, there are 2 of us”.", "E fino a quando resteresti? Ricorda che il soggiorno minimo è di 2 notti, a US$65 a notte più US$35 di pulizia. Scrivimi l'intervallo completo, per esempio «dal 1 al 15 febbraio, siamo in 2».", "Et jusqu'à quand resteriez-vous ? N'oubliez pas que le séjour minimum est de 2 nuits, à US$65 par nuit plus US$35 de ménage. Écrivez-moi la période complète, par exemple « du 1er au 15 février, nous sommes 2 ».", "E até quando você ficaria? Lembre que a estadia mínima é de 2 noites, a US$65 por noite mais US$35 de limpeza. Envie o período completo, por exemplo «1 a 15 de fevereiro, somos 2»."]
   ,["No reconocí bien esas fechas, o ya pasaron. Escríbemelas así: «1 al 15 de febrero, somos 2».", "I didn't quite catch those dates, or they've already passed. Write them like this: “February 1 to 15, there are 2 of us”.", "Non ho capito bene quelle date, o sono già passate. Scrivimele così: «dal 1 al 15 febbraio, siamo in 2».", "Je n'ai pas bien reconnu ces dates, ou elles sont déjà passées. Écrivez-les ainsi : « du 1er au 15 février, nous sommes 2 ».", "Não reconheci bem essas datas, ou elas já passaram. Escreva assim: «1 a 15 de fevereiro, somos 2»."]
   ,["Cotizar mis fechas", "Quote my dates", "Calcola le mie date", "Devis pour mes dates", "Cotar minhas datas"]
-  ,["Escríbeme tus fechas para el apartamento de Punta Cana, por ejemplo «1 al 15 de febrero, somos 2». Cuesta US$65 por noche más US$35 de limpieza, una sola vez, con estadía mínima de 7 noches.", "Send me your dates for the Punta Cana apartment, for example “February 1 to 15, there are 2 of us”. It's US$65 per night plus a one-time US$35 cleaning fee, with a 7-night minimum stay.", "Scrivimi le tue date per l'appartamento di Punta Cana, per esempio «dal 1 al 15 febbraio, siamo in 2». Costa US$65 a notte più US$35 di pulizia, una sola volta, con soggiorno minimo di 7 notti.", "Écrivez-moi vos dates pour l'appartement de Punta Cana, par exemple « du 1er au 15 février, nous sommes 2 ». Il coûte US$65 par nuit plus US$35 de ménage, une seule fois, avec un séjour minimum de 7 nuits.", "Envie suas datas para o apartamento de Punta Cana, por exemplo «1 a 15 de fevereiro, somos 2». Custa US$65 por noite mais US$35 de limpeza, uma única vez, com estadia mínima de 7 noites."]
+  ,["Escríbeme tus fechas para el apartamento de Punta Cana, por ejemplo «1 al 15 de febrero, somos 2». Cuesta US$65 por noche más US$35 de limpieza, una sola vez, con estadía mínima de 2 noches.", "Send me your dates for the Punta Cana apartment, for example “February 1 to 15, there are 2 of us”. It's US$65 per night plus a one-time US$35 cleaning fee, with a 2-night minimum stay.", "Scrivimi le tue date per l'appartamento di Punta Cana, per esempio «dal 1 al 15 febbraio, siamo in 2». Costa US$65 a notte più US$35 di pulizia, una sola volta, con soggiorno minimo di 2 notti.", "Écrivez-moi vos dates pour l'appartement de Punta Cana, par exemple « du 1er au 15 février, nous sommes 2 ». Il coûte US$65 par nuit plus US$35 de ménage, une seule fois, avec un séjour minimum de 2 nuits.", "Envie suas datas para o apartamento de Punta Cana, por exemplo «1 a 15 de fevereiro, somos 2». Custa US$65 por noite mais US$35 de limpeza, uma única vez, com estadia mínima de 2 noites."]
   ,["Hola, vengo de la página web. Me interesa el apartamento de Punta Cana, en Costa Bávaro, ", "Hello, I'm coming from the website. I'm interested in the Punta Cana apartment in Costa Bávaro, ", "Ciao, vengo dal sito web. Mi interessa l'appartamento di Punta Cana, a Costa Bávaro, ", "Bonjour, je viens du site web. L'appartement de Punta Cana, à Costa Bávaro, m'intéresse, ", "Olá, venho do site. Tenho interesse no apartamento de Punta Cana, em Costa Bávaro, "]
   ,[". Quiero confirmar disponibilidad y total.", ". I'd like to confirm availability and the total.", ". Voglio confermare disponibilità e totale.", ". Je veux confirmer la disponibilité et le total.", ". Quero confirmar a disponibilidade e o total."]
   /* Buscador por zona */
@@ -3584,14 +3593,14 @@ body{background:var(--surface)}
   ,["por noche · dom.–jue.", "per night · Sun–Thu", "a notte · dom.–gio.", "par nuit · dim.–jeu.", "por noite · dom.–qui."]
   ,["por noche", "per night", "a notte", "par nuit", "por noite"]
   ,[" · dom.–jue.", " · Sun–Thu", " · dom.–gio.", " · dim.–jeu.", " · dom.–qui."]
-  ,[" · mínimo 7 noches", " · 7-night minimum", " · minimo 7 notti", " · 7 nuits minimum", " · mínimo 7 noites"]
-  ,[" · mínimo 7 noches · limpieza US$35", " · 7-night minimum · US$35 cleaning fee", " · minimo 7 notti · pulizia US$35", " · 7 nuits minimum · ménage US$35", " · mínimo 7 noites · limpeza US$35"]
+  ,[" · mínimo 2 noches", " · 2-night minimum", " · minimo 2 notti", " · 2 nuits minimum", " · mínimo 2 noites"]
+  ,[" · mínimo 2 noches · limpieza US$35", " · 2-night minimum · US$35 cleaning fee", " · minimo 2 notti · pulizia US$35", " · 2 nuits minimum · ménage US$35", " · mínimo 2 noites · limpeza US$35"]
   ,["Limpieza, una sola vez", "Cleaning fee, charged once", "Pulizia, una sola volta", "Ménage, une seule fois", "Limpeza, uma única vez"]
   ,["Limpieza US$35 · una sola vez por estadía", "US$35 cleaning fee · once per stay", "Pulizia US$35 · una sola volta per soggiorno", "Ménage US$35 · une seule fois par séjour", "Limpeza US$35 · uma única vez por estadia"]
   ,[" · incluye US$35 de limpieza · se confirma por WhatsApp", " · includes the US$35 cleaning fee · confirmed on WhatsApp", " · include US$35 di pulizia · si conferma su WhatsApp", " · ménage de US$35 inclus · confirmé par WhatsApp", " · inclui US$35 de limpeza · confirmado pelo WhatsApp"]
   ,[" noches + US$35 de limpieza, una sola vez.", " nights + a one-time US$35 cleaning fee.", " notti + US$35 di pulizia, una sola volta.", " nuits + US$35 de ménage, une seule fois.", " noites + US$35 de limpeza, uma única vez."]
-  ,["En el apartamento de Punta Cana la limpieza es US$35, una sola vez por estadía. El precio es US$65 por noche, con estadía mínima de 7 noches: 7 noches serían US$490 en total estimado. Escríbeme tus fechas y te cotizo el total de una vez.", "At the Punta Cana apartment the cleaning fee is US$35, once per stay. The price is US$65 per night, with a 7-night minimum stay: 7 nights would be US$490 in total. Send me your dates and I'll quote your total right away.", "Nell'appartamento di Punta Cana la pulizia è US$35, una sola volta per soggiorno. Il prezzo è US$65 a notte, con soggiorno minimo di 7 notti: 7 notti sarebbero US$490 in totale stimato. Scrivimi le tue date e ti calcolo subito il totale.", "Dans l'appartement de Punta Cana, le ménage est de US$35, une seule fois par séjour. Le prix est de US$65 par nuit, avec un séjour minimum de 7 nuits : 7 nuits feraient US$490 au total estimé. Écrivez-moi vos dates et je vous donnerai le total tout de suite.", "No apartamento de Punta Cana a limpeza é US$35, uma única vez por estadia. O preço é US$65 por noite, com estadia mínima de 7 noites: 7 noites seriam US$490 no total estimado. Envie suas datas e eu calculo o total na hora."]
-  ,["En Boca Chica no hay cargo de limpieza ni depósito por daños, y si el apartamento queda muy sucio no pasa nada. En el apartamento de Punta Cana la limpieza es US$35, una sola vez por estadía, a US$65 por noche con mínimo de 7 noches.", "In Boca Chica there's no cleaning fee or damage deposit, and if the apartment is left very dirty, no problem. At the Punta Cana apartment the cleaning fee is US$35, once per stay, at US$65 per night with a 7-night minimum.", "A Boca Chica non ci sono spese di pulizia né deposito per danni, e se l'appartamento resta molto sporco non succede nulla. Nell'appartamento di Punta Cana la pulizia è US$35, una sola volta per soggiorno, a US$65 a notte con minimo di 7 notti.", "À Boca Chica, il n'y a ni frais de ménage ni dépôt de garantie, et si l'appartement reste très sale, ce n'est pas grave. Dans l'appartement de Punta Cana, le ménage est de US$35, une seule fois par séjour, à US$65 par nuit avec 7 nuits minimum.", "Em Boca Chica não há taxa de limpeza nem depósito por danos, e se o apartamento ficar muito sujo não tem problema. No apartamento de Punta Cana a limpeza é US$35, uma única vez por estadia, a US$65 por noite com mínimo de 7 noites."]
+  ,["En el apartamento de Punta Cana la limpieza es US$35, una sola vez por estadía. El precio es US$65 por noche, con estadía mínima de 2 noches: 2 noches serían US$165 en total estimado. Escríbeme tus fechas y te cotizo el total de una vez.", "At the Punta Cana apartment the cleaning fee is US$35, once per stay. The price is US$65 per night, with a 2-night minimum stay: 2 nights would be US$165 in total. Send me your dates and I'll quote your total right away.", "Nell'appartamento di Punta Cana la pulizia è US$35, una sola volta per soggiorno. Il prezzo è US$65 a notte, con soggiorno minimo di 2 notti: 2 notti sarebbero US$165 in totale stimato. Scrivimi le tue date e ti calcolo subito il totale.", "Dans l'appartement de Punta Cana, le ménage est de US$35, une seule fois par séjour. Le prix est de US$65 par nuit, avec un séjour minimum de 2 nuits : 2 nuits feraient US$165 au total estimé. Écrivez-moi vos dates et je vous donnerai le total tout de suite.", "No apartamento de Punta Cana a limpeza é US$35, uma única vez por estadia. O preço é US$65 por noite, com estadia mínima de 2 noites: 2 noites seriam US$165 no total estimado. Envie suas datas e eu calculo o total na hora."]
+  ,["En Boca Chica no hay cargo de limpieza ni depósito por daños, y si el apartamento queda muy sucio no pasa nada. En el apartamento de Punta Cana la limpieza es US$35, una sola vez por estadía, a US$65 por noche con mínimo de 2 noches.", "In Boca Chica there's no cleaning fee or damage deposit, and if the apartment is left very dirty, no problem. At the Punta Cana apartment the cleaning fee is US$35, once per stay, at US$65 per night with a 2-night minimum.", "A Boca Chica non ci sono spese di pulizia né deposito per danni, e se l'appartamento resta molto sporco non succede nulla. Nell'appartamento di Punta Cana la pulizia è US$35, una sola volta per soggiorno, a US$65 a notte con minimo di 2 notti.", "À Boca Chica, il n'y a ni frais de ménage ni dépôt de garantie, et si l'appartement reste très sale, ce n'est pas grave. Dans l'appartement de Punta Cana, le ménage est de US$35, une seule fois par séjour, à US$65 par nuit avec 2 nuits minimum.", "Em Boca Chica não há taxa de limpeza nem depósito por danos, e se o apartamento ficar muito sujo não tem problema. No apartamento de Punta Cana a limpeza é US$35, uma única vez por estadia, a US$65 por noite com mínimo de 2 noites."]
   ,["Volver a los alojamientos", "Back to the places to stay", "Torna agli alloggi", "Retour aux hébergements", "Voltar às hospedagens"]
   ,["Detalle del alojamiento", "Place details", "Dettaglio dell'alloggio", "Détail de l'hébergement", "Detalhe da hospedagem"]
   ,["Mostrar todas las fotos", "Show all photos", "Mostra tutte le foto", "Afficher toutes les photos", "Mostrar todas as fotos"]
@@ -3605,7 +3614,7 @@ body{background:var(--surface)}
   ,["Mes siguiente", "Next month", "Mese successivo", "Mois suivant", "Próximo mês"]
   ,["Reservar", "Book", "Prenota", "Réserver", "Reservar"]
   ,["Estadía mínima de 2 noches", "2-night minimum stay", "Soggiorno minimo di 2 notti", "Séjour minimum de 2 nuits", "Estadia mínima de 2 noites"]
-  ,["Estadía mínima de 7 noches", "7-night minimum stay", "Soggiorno minimo di 7 notti", "Séjour minimum de 7 nuits", "Estadia mínima de 7 noites"]
+  ,["Estadía mínima de 2 noches", "2-night minimum stay", "Soggiorno minimo di 2 notti", "Séjour minimum de 2 nuits", "Estadia mínima de 2 noites"]
   ,["Entrada 3:00 p. m. · Salida 11:00 a. m.", "Check-in 3:00 p.m. · Check-out 11:00 a.m.", "Check-in 15:00 · Check-out 11:00", "Arrivée 15 h · Départ 11 h", "Entrada 15h · Saída 11h"]
   ,["No se te cobra nada en esta página.", "You won't be charged anything on this page.", "Non ti viene addebitato nulla su questa pagina.", "Rien ne vous est facturé sur cette page.", "Nada é cobrado de você nesta página."]
   ,["Domingo a jueves", "Sunday to Thursday", "Da domenica a giovedì", "Du dimanche au jeudi", "Domingo a quinta"]
@@ -4138,12 +4147,12 @@ body{background:var(--surface)}
     var LISTINGS = {
       a103: { zone:'boca-chica', max:6, normalMax:4, min:2, base:66, weekend:70, christmas:85,
               features:['pool','beach','parking'], rating:{ score:'4.67', count:3 },
-              occupied:[['2026-12-15','2026-12-19'], ['2026-12-24','2027-01-01'], ['2027-01-02','2027-01-04'], ['2027-01-06','2027-01-10'], ['2027-02-17','2027-02-20']] },
+              occupied:[['2026-12-15','2026-12-19'], ['2026-12-22','2026-12-24'], ['2026-12-24','2027-01-01'], ['2027-01-02','2027-01-04'], ['2027-01-06','2027-01-10'], ['2027-02-17','2027-02-20']] },
       b302: { zone:'boca-chica', max:4, normalMax:4, min:2, base:53, weekend:57, christmas:85, features:['pool','beach','parking'],
-              occupied:[['2026-12-18','2026-12-20'], ['2026-12-26','2026-12-28'], ['2027-01-05','2027-01-11']] },
+              occupied:[['2026-12-18','2026-12-20'], ['2026-12-22','2026-12-24'], ['2026-12-26','2026-12-28'], ['2027-01-05','2027-01-11']] },
       a301: { zone:'boca-chica', max:4, normalMax:4, min:2, base:53, weekend:57, christmas:85, features:['pool','beach','parking'],
               occupied:[['2026-12-26','2027-01-15']] },
-      pc:   { zone:'punta-cana', max:4, normalMax:4, min:7, flat:65, cleaning:35, features:['pool','parking'], occupied:[] },
+      pc:   { zone:'punta-cana', max:4, normalMax:4, min:2, flat:65, cleaning:35, features:['pool','parking'], occupied:[] },
       /* Hotel Salamar: un anuncio por tipo de habitación, precio directo
          en pesos (Airbnb va en US$ en el detalle). Su disponibilidad la confirma el
          hotel, así que no lleva calendario ni se marca libre. */
@@ -4283,7 +4292,7 @@ body{background:var(--surface)}
             delete el.dataset.checkIn; delete el.dataset.checkOut; delete el.dataset.guests;
             totalEl.innerHTML = '<b>' + (data.currency || 'US$') + tripMoney(data.flat || data.base) + '</b>' + tr(' por noche') +
               (data.currency ? tr(' · directo') : '') +
-              (data.cleaning ? tr(' · mínimo 7 noches · limpieza US$35') : '') + ratingHTML(data);
+              (data.cleaning ? tr(' · mínimo 2 noches · limpieza US$35') : '') + ratingHTML(data);
           }
         }
         if (availEl) {
@@ -5118,13 +5127,13 @@ body{background:var(--surface)}
     setChips(aptChips());
   }
 
-  /* ===== Apartamento de Punta Cana: US$65/noche + US$35 de limpieza, mínimo 7 noches ===== */
+  /* ===== Apartamento de Punta Cana: US$65/noche + US$35 de limpieza, mínimo 2 noches ===== */
   var PC_WA = 'Hola, vengo de la página web. Me interesa el apartamento de Punta Cana, en Costa Bávaro. Mis fechas y cantidad de personas son:';
   function pcChips(){
     return [
       { label: 'Cotizar mis fechas', fn: function(){
           addMsg('Cotizar mis fechas', 'user');
-          botSay('Escríbeme tus fechas para el apartamento de Punta Cana, por ejemplo «1 al 15 de febrero, somos 2». Cuesta US$65 por noche más US$35 de limpieza, una sola vez, con estadía mínima de 7 noches.');
+          botSay('Escríbeme tus fechas para el apartamento de Punta Cana, por ejemplo «1 al 15 de febrero, somos 2». Cuesta US$65 por noche más US$35 de limpieza, una sola vez, con estadía mínima de 2 noches.');
         } },
       { label: 'Otro apartamento', fn: function(){
           addMsg('Quiero ver otro apartamento', 'user');
@@ -5146,13 +5155,13 @@ body{background:var(--surface)}
     if (echo) addMsg('Quiero información del apartamento de Punta Cana', 'user');
     botSay('Este es nuestro apartamento en Punta Cana: apartamento con piscina en Costa Bávaro, en Villa del Sol junto a Cocotal. Tiene 1 habitación y 1 baño, y recibe hasta 4 personas.\n\n' +
       'Incluye piscina, WiFi, Netflix, 2 aires acondicionados, parqueo y lavadora.\n\n' +
-      'Cuesta US$65 por noche más US$35 de limpieza, una sola vez, con estadía mínima de 7 noches. Escríbeme tus fechas —por ejemplo «1 al 15 de febrero, somos 2»— y te cotizo el total, o toca el botón y seguimos por WhatsApp.', pcActions(null));
+      'Cuesta US$65 por noche más US$35 de limpieza, una sola vez, con estadía mínima de 2 noches. Escríbeme tus fechas —por ejemplo «1 al 15 de febrero, somos 2»— y te cotizo el total, o toca el botón y seguimos por WhatsApp.', pcActions(null));
     setChips(pcChips());
   }
   function pcQuoteTrip(trip, overCap){
-    if (trip.nights < 7) {
-      botSay('Ese apartamento pide una estadía mínima de 7 noches, y tus fechas suman ' + trip.nights +
-        ' noches. Con 7 noches el total estimado sería US$490 (US$65 por noche más US$35 de limpieza). Escríbeme fechas de 7 noches o más, o cuéntanos por WhatsApp qué necesitas.', pcActions(null));
+    if (trip.nights < 2) {
+      botSay('Ese apartamento pide una estadía mínima de 2 noches, y tus fechas suman ' + trip.nights +
+        ' noches. Con 2 noches el total estimado sería US$165 (US$65 por noche más US$35 de limpieza). Escríbeme fechas de 2 noches o más, o cuéntanos por WhatsApp qué necesitas.', pcActions(null));
       setChips(pcChips()); return;
     }
     var text = 'Tu estadía en el apartamento de Punta Cana ' + tripSummary(trip) + ' serían US$' + (65 * trip.nights + 35) +
@@ -5166,9 +5175,9 @@ body{background:var(--surface)}
     selectedPC = true; selected = null;
     if (!parsed) { pcInfo(false); return; }
     if (parsed.kind === 'nights') {
-      if (parsed.nights < 7) {
-        botSay('Ese apartamento pide una estadía mínima de 7 noches, y tus fechas suman ' + parsed.nights +
-          ' noches. Con 7 noches el total estimado sería US$490 (US$65 por noche más US$35 de limpieza). Escríbeme fechas de 7 noches o más, o cuéntanos por WhatsApp qué necesitas.', pcActions(null));
+      if (parsed.nights < 2) {
+        botSay('Ese apartamento pide una estadía mínima de 2 noches, y tus fechas suman ' + parsed.nights +
+          ' noches. Con 2 noches el total estimado sería US$165 (US$65 por noche más US$35 de limpieza). Escríbeme fechas de 2 noches o más, o cuéntanos por WhatsApp qué necesitas.', pcActions(null));
       } else {
         botSay(parsed.nights + ' noches en el apartamento de Punta Cana serían US$' + (65 * parsed.nights + 35) +
           ' en total estimado: US$65 por noche × ' + parsed.nights + ' noches + US$35 de limpieza, una sola vez.\n\n' +
@@ -5187,7 +5196,7 @@ body{background:var(--surface)}
       } else if (parsed.nights) {
         end = new Date(st.date.getFullYear(), st.date.getMonth(), st.date.getDate() + parsed.nights);
       } else {
-        botSay('¿Y hasta cuándo te quedarías? Recuerda que la estadía mínima es de 7 noches, a US$65 por noche más US$35 de limpieza. Escríbeme el rango completo, por ejemplo «1 al 15 de febrero, somos 2».', pcActions(null));
+        botSay('¿Y hasta cuándo te quedarías? Recuerda que la estadía mínima es de 2 noches, a US$65 por noche más US$35 de limpieza. Escríbeme el rango completo, por ejemplo «1 al 15 de febrero, somos 2».', pcActions(null));
         setChips(pcChips()); return;
       }
       var trip = makeTrip(st.date, end, parsed.adults, false);
@@ -5989,7 +5998,7 @@ body{background:var(--surface)}
     if (!mentioned && (selectedPC || has(t, ['punta cana', 'bavaro', 'cocotal', 'villa del sol']))) {
       if (has(t, ['limpieza', 'cleaning', 'pulizia', 'menage', 'limpeza'])) {
         selectedPC = true; selected = null;
-        botSay('En el apartamento de Punta Cana la limpieza es US$35, una sola vez por estadía. El precio es US$65 por noche, con estadía mínima de 7 noches: 7 noches serían US$490 en total estimado. Escríbeme tus fechas y te cotizo el total de una vez.', pcActions(null));
+        botSay('En el apartamento de Punta Cana la limpieza es US$35, una sola vez por estadía. El precio es US$65 por noche, con estadía mínima de 2 noches: 2 noches serían US$165 en total estimado. Escríbeme tus fechas y te cotizo el total de una vez.', pcActions(null));
         setChips(pcChips()); return;
       }
       handlePC(parsed); return;
@@ -6059,7 +6068,7 @@ body{background:var(--surface)}
     if (has(t, ['cargo de limpieza', 'cobran limpieza', 'deposito por danos', 'deposito de garantia', 'muy sucio', 'queda sucio', 'dejar sucio', 'ensuciamos'])) {
       botSay(apt
         ? 'No hay cargo de limpieza ni depósito por daños. Y si el apartamento queda muy sucio, no pasa nada: sin cargo extra por eso.'
-        : 'En Boca Chica no hay cargo de limpieza ni depósito por daños, y si el apartamento queda muy sucio no pasa nada. En el apartamento de Punta Cana la limpieza es US$35, una sola vez por estadía, a US$65 por noche con mínimo de 7 noches.', acts);
+        : 'En Boca Chica no hay cargo de limpieza ni depósito por daños, y si el apartamento queda muy sucio no pasa nada. En el apartamento de Punta Cana la limpieza es US$35, una sola vez por estadía, a US$65 por noche con mínimo de 2 noches.', acts);
       return;
     }
     if (wayMentioned === 'direct' || has(t, ['reserva directa', 'directo por whatsapp', 'reservar directo', 'deposito', 'depositar', 'anticipo', 'fuera de airbnb', 'pago directo', 'pagar directo', 'directo con ustedes', 'transferencia', 'efectivo', 'sin airbnb'])) {
@@ -6483,7 +6492,7 @@ body{background:var(--surface)}
   });
   Array.prototype.forEach.call(document.querySelectorAll('[data-listing]'), function(card){
     card.addEventListener('click', function(e){
-      if (e.target.closest && e.target.closest('button')) return;
+      if (e.target.closest && e.target.closest('button, [data-airbnb-card]')) return;
       e.preventDefault();
       detailLastFocus = card.querySelector('.listing-title a');
       openListingDetail(card.getAttribute('data-listing'));
@@ -6546,7 +6555,7 @@ body{background:var(--surface)}
     }
     var base = data.flat || data.base;
     return { pill: (data.currency || 'US$') + ' ' + detailMoney(base),
-      line: '<b>' + (data.currency || 'US$') + ' ' + detailMoney(base) + '</b>' + tr(' por noche') + (data.currency ? tr(' · directo') : '') + (data.cleaning ? tr(' · mínimo 7 noches · limpieza US$35') : '') };
+      line: '<b>' + (data.currency || 'US$') + ' ' + detailMoney(base) + '</b>' + tr(' por noche') + (data.currency ? tr(' · directo') : '') + (data.cleaning ? tr(' · mínimo 2 noches · limpieza US$35') : '') };
   }
   function renderMap(){
     if (!mapZonesEl) return;
