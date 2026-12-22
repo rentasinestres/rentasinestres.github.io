@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fffdf7" />
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#102a20" />
-<meta name="description" content="Renta Sin Estrés — alojamientos en Boca Chica, Punta Cana y el Hotel Salamar en Barahona, y publicación profesional de propiedades en Airbnb, Booking, Vrbo y más. Sin contratos que te aten." />
+<meta name="description" content="Renta Sin Estrés — alojamientos en Boca Chica, Punta Cana y el Hotel Salamar en Barahona, apartamentos en renta larga por mes y publicación profesional de propiedades. Sin contratos que te aten." />
 <link rel="icon" href="data:," />
 <title>Renta Sin Estrés · Boca Chica</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -875,7 +875,7 @@ body{background:var(--surface)}
      siempre a mano. El detalle, la búsqueda y el chat la cubren
      cuando se abren, igual que en las aplicaciones grandes. */
   body{padding-bottom:calc(66px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
-  .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:1fr 1fr 1fr;
+  .bottom-nav{position:fixed;left:0;right:0;bottom:0;z-index:55;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;
     background:var(--surface);border-top:1px solid var(--line);
     padding:6px 8px calc(6px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
     box-shadow:0 -6px 24px rgba(3,17,11,.08)}
@@ -997,6 +997,63 @@ body{background:var(--surface)}
 @media (prefers-color-scheme: dark){
   .map-frame img{filter:brightness(.92)}
 }
+
+/* ===== Renta larga: apartamentos por mes, no por noche =====
+   Precio mensual grande y claro, lo que falta por confirmar dicho
+   de frente, y la búsqueda del inquilino lista para WhatsApp. */
+.longterm{background:var(--bg);scroll-margin-top:150px}
+.lt-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:26px;margin-top:40px;align-items:start}
+.lt-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.lt-card-top{background:linear-gradient(150deg,var(--green2),var(--green));color:#f5efdd;padding:30px 32px 28px}
+.lt-badge{display:inline-block;border:1px solid rgba(227,201,143,.75);color:#ffe9b8;border-radius:999px;
+  padding:6px 15px;font-size:.92rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.lt-place{margin:20px 0 0;color:#cfe3cf;font-weight:700;letter-spacing:.09em;text-transform:uppercase;font-size:.95rem}
+.lt-card-top h3{font-size:2.2rem;margin-top:6px;color:#ffffff}
+.lt-specs{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.lt-specs span{border:1px solid rgba(253,249,238,.45);border-radius:999px;padding:7px 16px;font-weight:600;font-size:1rem;color:#fdf9ee}
+.lt-body{padding:26px 32px 30px}
+.lt-price{margin:0}
+.lt-price b{font-family:"Marcellus",Georgia,serif;font-weight:400;font-size:2.9rem;line-height:1.05}
+.lt-price span{color:var(--muted);font-size:1.18rem;font-weight:600}
+.lt-rows{list-style:none;margin:18px 0 0;padding:0}
+.lt-rows li{display:flex;justify-content:space-between;align-items:baseline;gap:18px;
+  padding:12px 0;border-bottom:1px solid var(--line);font-size:1.08rem}
+.lt-rows li span{color:var(--muted)}
+.lt-rows b{text-align:right}
+.lt-body .btn{width:100%;margin-top:22px}
+.lt-note{color:var(--muted);font-size:1.07rem;line-height:1.6;margin:20px 4px 0}
+.lt-form{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:30px 32px}
+.lt-form h3{font-family:"Source Sans 3",system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;font-size:1.6rem}
+.lt-form>p{color:var(--muted);margin:10px 0 22px;font-size:1.08rem;line-height:1.6}
+.lt-fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.lt-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+.lt-field.wide{grid-column:1/-1}
+.lt-field label{font-weight:700;font-size:1rem}
+.lt-field input,.lt-field select{font:inherit;font-size:1.06rem;min-height:54px;padding:12px 15px;
+  border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);width:100%;min-width:0}
+.lt-field input:focus,.lt-field select:focus{border-color:var(--gold-ink);outline:2px solid var(--gold);outline-offset:1px}
+.lt-form .btn{width:100%;margin-top:20px}
+.lt-owner{margin-top:26px;border:1px solid var(--line);border-radius:24px;padding:28px 32px;
+  display:flex;align-items:center;justify-content:space-between;gap:20px 36px;flex-wrap:wrap;background:var(--surface)}
+.lt-owner h3{font-size:1.55rem}
+.lt-owner p{margin:8px 0 0;color:var(--muted);font-size:1.08rem;max-width:620px}
+.lt-owner .btn{flex:none}
+.lt-inline-link{color:var(--gold2);font-weight:700;text-decoration:none;white-space:nowrap}
+.lt-inline-link:hover{text-decoration:underline;text-underline-offset:3px}
+.sheet-longterm{display:block;background:linear-gradient(150deg,var(--green2),var(--green));color:#fdf9ee;
+  border-radius:24px;padding:22px;margin-bottom:12px;text-decoration:none}
+.sheet-longterm b{display:block;font-size:1.22rem;line-height:1.35}
+.sheet-longterm span{display:block;margin-top:5px;color:#ffe9b8;font-weight:700;font-size:1.08rem}
+.owner-line a{margin:0 4px}
+@media (max-width:900px){.lt-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){
+  .owner-line span{display:none}
+  .owner-line a{display:block;padding:3px 0}
+  .lt-card-top,.lt-body,.lt-form,.lt-owner{padding-left:22px;padding-right:22px}
+  .lt-fields{grid-template-columns:minmax(0,1fr)}
+  .lt-owner .btn{flex:1 1 100%}
+  .lt-price b{font-size:2.5rem}
+}
 </style>
 </head>
 <body>
@@ -1012,6 +1069,7 @@ body{background:var(--surface)}
       </a>
       <div class="navlinks">
         <a href="#apartamentos">Apartamentos</a>
+        <a href="#renta-larga">Renta larga</a>
         <a href="#duenos">Para dueños</a>
         <a href="#contacto">Contacto</a>
         <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20informaci%C3%B3n%20de%20Renta%20Sin%20Estr%C3%A9s." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp al +1 849-591-9771">Escríbenos</a>
@@ -1044,7 +1102,7 @@ body{background:var(--surface)}
       <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
       <span id="searchPillText">Empieza la búsqueda</span>
     </button>
-    <p class="owner-line"><a href="#duenos">¿Tienes una propiedad? La publicamos →</a></p>
+    <p class="owner-line"><a href="#renta-larga">¿Buscas por mes? Renta larga →</a> <span aria-hidden="true">·</span> <a href="#duenos">¿Tienes una propiedad? La publicamos →</a></p>
   </div>
 </div>
 
@@ -1097,6 +1155,10 @@ body{background:var(--surface)}
           </select>
         </div>
       </div>
+      <a class="sheet-longterm" id="sheetLongterm" href="#renta-larga">
+        <b>¿Buscas apartamento por mes, no por noche?</b>
+        <span>Ver renta larga →</span>
+      </a>
       <p class="search-error" id="searchError" role="alert" hidden></p>
       <div class="sheet-foot">
         <button type="button" class="sheet-clear" id="sheetClear">Limpiar todo</button>
@@ -1373,6 +1435,96 @@ body{background:var(--surface)}
   </section>
 
 
+  <section class="longterm" id="renta-larga">
+    <div class="wrap">
+      <p class="kicker">Renta larga · por mes</p>
+      <h2>¿Buscas apartamento para vivir?</h2>
+      <p class="lead">Apartamentos en renta fija mensual, con el precio por mes claro desde el principio: sin pagar por noche y con trato directo por WhatsApp. Mira lo que ya está publicado o dinos qué buscas y te avisamos cuando entre algo en tu zona.</p>
+
+      <div class="lt-grid">
+        <div>
+          <article class="lt-card">
+            <div class="lt-card-top">
+              <span class="lt-badge">Publicado en renta fija</span>
+              <p class="lt-place">Naco · Santo Domingo</p>
+              <h3>Apartamento en Naco</h3>
+              <div class="lt-specs"><span>135 m²</span><span>Fotos y detalles completos por WhatsApp</span></div>
+            </div>
+            <div class="lt-body">
+              <p class="lt-price"><b>US$1,300</b> <span>por mes</span></p>
+              <ul class="lt-rows">
+                <li><span>Precio mensual</span><b>US$1,300</b></li>
+                <li><span>Fecha de entrada</span><b>Por confirmar</b></li>
+                <li><span>Depósito</span><b>Por confirmar</b></li>
+              </ul>
+              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20apartamento%20en%20Naco%20en%20renta%20larga%20por%20US%241%2C300%20al%20mes.%20%C2%BFMe%20env%C3%ADan%20las%20fotos%2C%20cu%C3%A1ntas%20habitaciones%20y%20ba%C3%B1os%20tiene%2C%20la%20fecha%20de%20entrada%20y%20el%20dep%C3%B3sito%3F" target="_blank" rel="noopener">Quiero este apartamento</a>
+            </div>
+          </article>
+          <p class="lt-note">Estamos sumando apartamentos de renta larga en más zonas. Si la tuya todavía no aparece, deja tu búsqueda aquí mismo y te escribimos cuando entre uno que encaje.</p>
+        </div>
+
+        <div class="lt-form">
+          <h3>Dinos qué buscas</h3>
+          <p>Al tocar el botón se abre WhatsApp con tu búsqueda ya escrita. Solo tienes que enviarla y quedas en nuestra lista para tu zona.</p>
+          <div class="lt-fields">
+            <div class="lt-field wide">
+              <label for="ltZone">Zona o ciudad</label>
+              <input type="text" id="ltZone" placeholder="Ej.: Naco, Boca Chica, Punta Cana…" autocomplete="off" maxlength="80">
+            </div>
+            <div class="lt-field">
+              <label for="ltBudget">Presupuesto mensual</label>
+              <select id="ltBudget">
+                <option value="Hasta US$500">Hasta US$500</option>
+                <option value="US$500 – US$800">US$500 – US$800</option>
+                <option value="US$800 – US$1,200">US$800 – US$1,200</option>
+                <option value="US$1,200 – US$1,800">US$1,200 – US$1,800</option>
+                <option value="Más de US$1,800">Más de US$1,800</option>
+                <option value="Aún no lo sé" selected>Aún no lo sé</option>
+              </select>
+            </div>
+            <div class="lt-field">
+              <label for="ltRooms">Habitaciones</label>
+              <select id="ltRooms">
+                <option value="1 habitación">1 habitación</option>
+                <option value="2 habitaciones">2 habitaciones</option>
+                <option value="3 habitaciones">3 habitaciones</option>
+                <option value="4 o más habitaciones">4 o más habitaciones</option>
+                <option value="Sin preferencia" selected>Sin preferencia</option>
+              </select>
+            </div>
+            <div class="lt-field">
+              <label for="ltWhen">¿Cuándo te mudas?</label>
+              <select id="ltWhen">
+                <option value="Lo antes posible">Lo antes posible</option>
+                <option value="En 1 a 3 meses">En 1 a 3 meses</option>
+                <option value="Más adelante">Más adelante</option>
+                <option value="Solo estoy mirando" selected>Solo estoy mirando</option>
+              </select>
+            </div>
+            <div class="lt-field">
+              <label for="ltHowLong">¿Por cuánto tiempo?</label>
+              <select id="ltHowLong">
+                <option value="6 meses">6 meses</option>
+                <option value="12 meses">12 meses</option>
+                <option value="Más de un año">Más de un año</option>
+                <option value="Aún no lo sé" selected>Aún no lo sé</option>
+              </select>
+            </div>
+          </div>
+          <a class="btn btn-wa" id="ltSend" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Busco%20apartamento%20en%20renta%20larga%20(por%20mes)." target="_blank" rel="noopener">Enviar mi búsqueda por WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="lt-owner">
+        <div>
+          <h3>¿Tienes un apartamento para renta fija?</h3>
+          <p>También lo publicamos aquí y te traemos inquilinos, sin pago inicial y sin contrato que te ate.</p>
+        </div>
+        <a class="btn btn-green" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Tengo%20un%20apartamento%20para%20renta%20fija%20mensual%20y%20quiero%20publicarlo%20con%20Renta%20Sin%20Estr%C3%A9s.%20Est%C3%A1%20en%3A" target="_blank" rel="noopener">Publicar mi apartamento en renta fija</a>
+      </div>
+    </div>
+  </section>
+
   <section class="owners" id="duenos">
     <div class="wrap">
       <div class="owners-grid">
@@ -1385,7 +1537,7 @@ body{background:var(--surface)}
             <li><span class="n">02</span><div><b>Precios que se ajustan solos</b><span>Tarifas por temporada y fin de semana, descuentos por estadía larga y ofertas que llenan tus fechas vacías.</span></div></li>
             <li><span class="n">03</span><div><b>Atención a huéspedes</b><span>Respondemos consultas y solicitudes rápido, para que ninguna reserva se pierda por tardar en contestar.</span></div></li>
             <li><span class="n">04</span><div><b>Términos claros desde el inicio</b><span>Nosotros publicamos, cuidamos precios, respondemos consultas y traemos reservas. Tú mantienes la limpieza y la operación diaria de tu propiedad, lista para cada huésped.</span></div></li>
-            <li><span class="n">05</span><div><b>También renta fija</b><span>Si prefieres un inquilino a largo plazo, también publicamos tu propiedad en renta mensual.</span></div></li>
+            <li><span class="n">05</span><div><b>También renta fija</b><span>Si prefieres un inquilino a largo plazo, también publicamos tu propiedad en renta mensual. <a class="lt-inline-link" href="#renta-larga">Ver renta larga →</a></span></div></li>
           </ul>
           <div class="platforms" aria-label="Plataformas donde publicamos">
             <span>Airbnb</span><span>Booking.com</span><span>Vrbo</span><span>Expedia</span><span>Facebook Marketplace</span>
@@ -2238,6 +2390,7 @@ body{background:var(--surface)}
 <nav class="bottom-nav" aria-label="Navegación principal">
   <button type="button" id="navExplore" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4-4"/></svg><span>Explora</span></button>
   <button type="button" id="navFavs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg><span>Favoritos</span><span class="nav-badge" id="favBadge" hidden></span></button>
+  <a href="#renta-larga"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15.5" r="4.5"/><path d="m11.2 12.3 8.3-8.3"/><path d="M16 7.5l3 3M13 10.5l2.5 2.5"/></svg><span>Renta larga</span></a>
   <a class="nav-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20informaci%C3%B3n%20de%20Renta%20Sin%20Estr%C3%A9s." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp al +1 849-591-9771"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2.2-1-1 .8a6.5 6.5 0 0 1-2-2l.8-1-1-2.2z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></a>
 </nav>
 
@@ -3622,6 +3775,58 @@ body{background:var(--surface)}
   ,[" serían RD$", " would be RD$", " sarebbero RD$", " ferait RD$", " seria RD$"]
   ,[" en total directo: RD$", " in total, booking direct: RD$", " in totale, con prenotazione diretta: RD$", " au total en direct : RD$", " no total direto: RD$"]
   ,["En diciembre los precios del Hotel Salamar no incluyen desayuno: son los precios de su oferta de diciembre. Para otras fechas, escríbeme tus fechas y cuántos vienen, y te confirmamos con el hotel si esa tarifa lo incluye antes de reservar.", "In December, Hotel Salamar's prices don't include breakfast: they're the hotel's December offer prices. For other dates, send me your dates and how many of you are coming, and we'll confirm with the hotel whether that rate includes it before you book.", "A dicembre i prezzi dell'Hotel Salamar non includono la colazione: sono i prezzi della sua offerta di dicembre. Per altre date, scrivimi le tue date e in quanti venite, e confermiamo con l'hotel se quella tariffa la include prima di prenotare.", "En décembre, les prix de l'Hotel Salamar n'incluent pas le petit déjeuner : ce sont les prix de son offre de décembre. Pour d'autres dates, écrivez-moi vos dates et combien vous êtes, et nous confirmerons avec l'hôtel si ce tarif l'inclut avant de réserver.", "Em dezembro os preços do Hotel Salamar não incluem café da manhã: são os preços da oferta de dezembro do hotel. Para outras datas, envie suas datas e quantos vêm, e confirmamos com o hotel se essa tarifa inclui antes de reservar."]
+  ,["Renta Sin Estrés — alojamientos en Boca Chica, Punta Cana y el Hotel Salamar en Barahona, apartamentos en renta larga por mes y publicación profesional de propiedades. Sin contratos que te aten.", "Renta Sin Estrés — stays in Boca Chica, Punta Cana and Hotel Salamar in Barahona, long-term apartments by the month and professional listing of properties. No contracts tying you down.", "Renta Sin Estrés — soggiorni a Boca Chica, Punta Cana e all'Hotel Salamar a Barahona, appartamenti in affitto a lungo termine al mese e pubblicazione professionale di proprietà. Nessun contratto che ti leghi.", "Renta Sin Estrés — séjours à Boca Chica, Punta Cana et à l'Hotel Salamar à Barahona, appartements en location longue durée au mois et publication professionnelle de biens. Sans contrat qui vous engage.", "Renta Sin Estrés — hospedagens em Boca Chica, Punta Cana e no Hotel Salamar em Barahona, apartamentos em aluguel de longa temporada por mês e publicação profissional de imóveis. Sem contratos que prendam você."]
+  ,["Renta larga", "Long-term rent", "Affitto a lungo termine", "Location longue durée", "Aluguel de longa temporada"]
+  ,["¿Buscas por mes? Renta larga →", "Looking by the month? Long-term rent →", "Cerchi per mese? Affitto a lungo termine →", "Vous cherchez au mois ? Location longue durée →", "Procurando por mês? Aluguel de longa temporada →"]
+  ,["¿Buscas apartamento por mes, no por noche?", "Looking for an apartment by the month, not by the night?", "Cerchi un appartamento per mese, non a notte?", "Vous cherchez un appartement au mois, pas à la nuit ?", "Procurando apartamento por mês, não por noite?"]
+  ,["Ver renta larga →", "See long-term rentals →", "Vedi affitti a lungo termine →", "Voir les locations longue durée →", "Ver aluguéis de longa temporada →"]
+  ,["Ver renta larga", "See long-term rentals", "Vedi affitti a lungo termine", "Voir les locations longue durée", "Ver aluguéis de longa temporada"]
+  ,["Renta larga · por mes", "Long-term rent · by the month", "Affitto a lungo termine · al mese", "Location longue durée · au mois", "Aluguel de longa temporada · por mês"]
+  ,["¿Buscas apartamento para vivir?", "Looking for an apartment to live in?", "Cerchi un appartamento in cui vivere?", "Vous cherchez un appartement pour y vivre ?", "Procurando um apartamento para morar?"]
+  ,["Apartamentos en renta fija mensual, con el precio por mes claro desde el principio: sin pagar por noche y con trato directo por WhatsApp. Mira lo que ya está publicado o dinos qué buscas y te avisamos cuando entre algo en tu zona.", "Monthly fixed-rent apartments, with the monthly price clear from the start: no paying by the night, and direct contact on WhatsApp. See what's already listed, or tell us what you're looking for and we'll let you know when something comes up in your area.", "Appartamenti in affitto mensile fisso, con il prezzo al mese chiaro fin dall'inizio: senza pagare a notte e con contatto diretto su WhatsApp. Guarda quelli già pubblicati o dicci cosa cerchi e ti avvisiamo quando arriva qualcosa nella tua zona.", "Appartements en location mensuelle fixe, avec le prix au mois clair dès le départ : sans payer à la nuit, et en contact direct par WhatsApp. Voyez ce qui est déjà publié, ou dites-nous ce que vous cherchez et nous vous préviendrons quand quelque chose arrivera dans votre secteur.", "Apartamentos em aluguel mensal fixo, com o preço por mês claro desde o início: sem pagar por noite e com contato direto no WhatsApp. Veja o que já está publicado ou diga o que procura e avisamos quando entrar algo na sua região."]
+  ,["Publicado en renta fija", "Listed for fixed rent", "Pubblicato in affitto fisso", "Publié en location fixe", "Publicado em aluguel fixo"]
+  ,["Apartamento en Naco", "Apartment in Naco", "Appartamento a Naco", "Appartement à Naco", "Apartamento no Naco"]
+  ,["Fotos y detalles completos por WhatsApp", "Full photos and details on WhatsApp", "Foto e dettagli completi su WhatsApp", "Photos et détails complets par WhatsApp", "Fotos e detalhes completos no WhatsApp"]
+  ,["por mes", "per month", "al mese", "par mois", "por mês"]
+  ,["Precio mensual", "Monthly price", "Prezzo mensile", "Prix mensuel", "Preço mensal"]
+  ,["Fecha de entrada", "Move-in date", "Data di ingresso", "Date d'entrée", "Data de entrada"]
+  ,["Depósito", "Deposit", "Deposito", "Dépôt", "Depósito"]
+  ,["Por confirmar", "To be confirmed", "Da confermare", "À confirmer", "A confirmar"]
+  ,["Quiero este apartamento", "I want this apartment", "Voglio questo appartamento", "Je veux cet appartement", "Quero este apartamento"]
+  ,["Hola, vengo de la página web. Me interesa el apartamento en Naco en renta larga por US$1,300 al mes. ¿Me envían las fotos, cuántas habitaciones y baños tiene, la fecha de entrada y el depósito?", "Hi, I'm coming from the website. I'm interested in the apartment in Naco for long-term rent at US$1,300 a month. Could you send me the photos, how many bedrooms and bathrooms it has, the move-in date and the deposit?", "Ciao, vengo dal sito web. Mi interessa l'appartamento a Naco in affitto a lungo termine a US$1,300 al mese. Potete inviarmi le foto, quante camere e bagni ha, la data di ingresso e il deposito?", "Bonjour, je viens du site web. L'appartement à Naco en location longue durée à US$1,300 par mois m'intéresse. Pouvez-vous m'envoyer les photos, le nombre de chambres et de salles de bain, la date d'entrée et le dépôt ?", "Olá, venho do site. Tenho interesse no apartamento no Naco em aluguel de longa temporada por US$1,300 por mês. Podem me enviar as fotos, quantos quartos e banheiros tem, a data de entrada e o depósito?"]
+  ,["Estamos sumando apartamentos de renta larga en más zonas. Si la tuya todavía no aparece, deja tu búsqueda aquí mismo y te escribimos cuando entre uno que encaje.", "We're adding long-term rental apartments in more areas. If yours doesn't show up yet, leave your search right here and we'll write to you when one that fits comes in.", "Stiamo aggiungendo appartamenti in affitto a lungo termine in altre zone. Se la tua non compare ancora, lascia qui la tua ricerca e ti scriviamo quando ne arriva uno adatto.", "Nous ajoutons des appartements en location longue durée dans d'autres secteurs. Si le vôtre n'apparaît pas encore, laissez votre recherche ici et nous vous écrirons quand un logement adapté arrivera.", "Estamos somando apartamentos de aluguel de longa temporada em mais regiões. Se a sua ainda não aparece, deixe sua busca aqui mesmo e escrevemos quando entrar um que encaixe."]
+  ,["Dinos qué buscas", "Tell us what you're looking for", "Dicci cosa cerchi", "Dites-nous ce que vous cherchez", "Diga o que você procura"]
+  ,["Al tocar el botón se abre WhatsApp con tu búsqueda ya escrita. Solo tienes que enviarla y quedas en nuestra lista para tu zona.", "Tap the button and WhatsApp opens with your search already written. Just send it and you're on our list for your area.", "Tocca il pulsante e WhatsApp si apre con la tua ricerca già scritta. Devi solo inviarla e resti nella nostra lista per la tua zona.", "Touchez le bouton et WhatsApp s'ouvre avec votre recherche déjà écrite. Envoyez-la et vous êtes sur notre liste pour votre secteur.", "Toque no botão e o WhatsApp abre com sua busca já escrita. É só enviar e você fica na nossa lista para a sua região."]
+  ,["Zona o ciudad", "Area or city", "Zona o città", "Secteur ou ville", "Região ou cidade"]
+  ,["Ej.: Naco, Boca Chica, Punta Cana…", "E.g.: Naco, Boca Chica, Punta Cana…", "Es.: Naco, Boca Chica, Punta Cana…", "Ex. : Naco, Boca Chica, Punta Cana…", "Ex.: Naco, Boca Chica, Punta Cana…"]
+  ,["Presupuesto mensual", "Monthly budget", "Budget mensile", "Budget mensuel", "Orçamento mensal"]
+  ,["Hasta US$500", "Up to US$500", "Fino a US$500", "Jusqu'à US$500", "Até US$500"]
+  ,["Más de US$1,800", "More than US$1,800", "Più di US$1,800", "Plus de US$1,800", "Mais de US$1,800"]
+  ,["Aún no lo sé", "I don't know yet", "Non lo so ancora", "Je ne sais pas encore", "Ainda não sei"]
+  ,["Habitaciones", "Bedrooms", "Camere da letto", "Chambres", "Quartos"]
+  ,["1 habitación", "1 bedroom", "1 camera da letto", "1 chambre", "1 quarto"]
+  ,["2 habitaciones", "2 bedrooms", "2 camere da letto", "2 chambres", "2 quartos"]
+  ,["3 habitaciones", "3 bedrooms", "3 camere da letto", "3 chambres", "3 quartos"]
+  ,["4 o más habitaciones", "4 or more bedrooms", "4 o più camere da letto", "4 chambres ou plus", "4 ou mais quartos"]
+  ,["Sin preferencia", "No preference", "Nessuna preferenza", "Sans préférence", "Sem preferência"]
+  ,["¿Cuándo te mudas?", "When are you moving?", "Quando ti trasferisci?", "Quand déménagez-vous ?", "Quando você se muda?"]
+  ,["Lo antes posible", "As soon as possible", "Il prima possibile", "Le plus tôt possible", "O quanto antes"]
+  ,["En 1 a 3 meses", "In 1 to 3 months", "Tra 1 e 3 mesi", "Dans 1 à 3 mois", "Em 1 a 3 meses"]
+  ,["Más adelante", "Later on", "Più avanti", "Plus tard", "Mais adiante"]
+  ,["Solo estoy mirando", "I'm just looking", "Sto solo guardando", "Je regarde seulement", "Só estou olhando"]
+  ,["¿Por cuánto tiempo?", "For how long?", "Per quanto tempo?", "Pour combien de temps ?", "Por quanto tempo?"]
+  ,["6 meses", "6 months", "6 mesi", "6 mois", "6 meses"]
+  ,["12 meses", "12 months", "12 mesi", "12 mois", "12 meses"]
+  ,["Más de un año", "More than a year", "Più di un anno", "Plus d'un an", "Mais de um ano"]
+  ,["Enviar mi búsqueda por WhatsApp", "Send my search on WhatsApp", "Invia la mia ricerca su WhatsApp", "Envoyer ma recherche par WhatsApp", "Enviar minha busca pelo WhatsApp"]
+  ,["Hola, vengo de la página web. Busco apartamento en renta larga (por mes).", "Hi, I'm coming from the website. I'm looking for an apartment for long-term rent (by the month).", "Ciao, vengo dal sito web. Cerco un appartamento in affitto a lungo termine (al mese).", "Bonjour, je viens du site web. Je cherche un appartement en location longue durée (au mois).", "Olá, venho do site. Procuro um apartamento em aluguel de longa temporada (por mês)."]
+  ,["¿Tienes un apartamento para renta fija?", "Do you have an apartment for fixed rent?", "Hai un appartamento per affitto fisso?", "Vous avez un appartement en location fixe ?", "Você tem um apartamento para aluguel fixo?"]
+  ,["También lo publicamos aquí y te traemos inquilinos, sin pago inicial y sin contrato que te ate.", "We list it here too and bring you tenants, with no upfront payment and no contract tying you down.", "Lo pubblichiamo anche qui e ti portiamo inquilini, senza pagamento iniziale e senza contratto che ti leghi.", "Nous le publions aussi ici et vous amenons des locataires, sans paiement initial et sans contrat qui vous engage.", "Também publicamos aqui e trazemos inquilinos, sem pagamento inicial e sem contrato que prenda você."]
+  ,["Publicar mi apartamento en renta fija", "List my apartment for fixed rent", "Pubblica il mio appartamento in affitto fisso", "Publier mon appartement en location fixe", "Publicar meu apartamento em aluguel fixo"]
+  ,["Hola, vengo de la página web. Tengo un apartamento para renta fija mensual y quiero publicarlo con Renta Sin Estrés. Está en:", "Hi, I'm coming from the website. I have an apartment for monthly fixed rent and I want to list it with Renta Sin Estrés. It's in:", "Ciao, vengo dal sito web. Ho un appartamento per affitto mensile fisso e voglio pubblicarlo con Renta Sin Estrés. Si trova a:", "Bonjour, je viens du site web. J'ai un appartement en location mensuelle fixe et je veux le publier avec Renta Sin Estrés. Il se trouve à :", "Olá, venho do site. Tenho um apartamento para aluguel mensal fixo e quero publicá-lo com a Renta Sin Estrés. Fica em:"]
+  ,["Busco renta larga", "I'm looking for a long-term rental", "Cerco un affitto a lungo termine", "Je cherche une location longue durée", "Procuro aluguel de longa temporada"]
+  ,["Si buscas apartamento por mes, toca «Busco renta larga» o escríbelo aquí mismo.", "If you're looking for an apartment by the month, tap “I'm looking for a long-term rental” or write it right here.", "Se cerchi un appartamento per mese, tocca «Cerco un affitto a lungo termine» o scrivilo qui.", "Si vous cherchez un appartement au mois, touchez « Je cherche une location longue durée » ou écrivez-le ici.", "Se procura um apartamento por mês, toque em «Procuro aluguel de longa temporada» ou escreva aqui mesmo."]
+  ,["Sí: tenemos una sección de renta larga en esta misma página, con apartamentos en renta fija mensual y el precio por mes claro. Ahora mismo está publicado un apartamento en Naco, Santo Domingo, de 135 m² por US$1,300 al mes; la fecha de entrada y el depósito están por confirmar con la propietaria. Si buscas otra zona, dinos zona, presupuesto y fecha de mudanza por WhatsApp y te avisamos cuando entre uno que encaje. Y si eres propietario, también publicamos tu apartamento en renta fija.", "Yes: we have a long-term rent section on this very page, with monthly fixed-rent apartments and the monthly price clear. Right now there's an apartment listed in Naco, Santo Domingo, 135 m² for US$1,300 a month; the move-in date and deposit are still to be confirmed with the owner. If you're looking in another area, tell us your area, budget and move-in date on WhatsApp and we'll let you know when one that fits comes in. And if you're an owner, we list your apartment for fixed rent too.", "Sì: abbiamo una sezione di affitto a lungo termine in questa stessa pagina, con appartamenti in affitto mensile fisso e il prezzo al mese chiaro. In questo momento è pubblicato un appartamento a Naco, Santo Domingo, di 135 m² a US$1,300 al mese; la data di ingresso e il deposito sono da confermare con la proprietaria. Se cerchi un'altra zona, dicci zona, budget e data di trasferimento su WhatsApp e ti avvisiamo quando ne arriva uno adatto. E se sei proprietario, pubblichiamo anche il tuo appartamento in affitto fisso.", "Oui : nous avons une section location longue durée sur cette même page, avec des appartements en location mensuelle fixe et le prix au mois clair. En ce moment, un appartement est publié à Naco, Saint-Domingue, de 135 m² pour US$1,300 par mois ; la date d'entrée et le dépôt restent à confirmer avec la propriétaire. Si vous cherchez un autre secteur, dites-nous secteur, budget et date d'emménagement par WhatsApp et nous vous préviendrons quand un logement adapté arrivera. Et si vous êtes propriétaire, nous publions aussi votre appartement en location fixe.", "Sim: temos uma seção de aluguel de longa temporada nesta mesma página, com apartamentos em aluguel mensal fixo e o preço por mês claro. Agora está publicado um apartamento no Naco, Santo Domingo, de 135 m² por US$1,300 por mês; a data de entrada e o depósito estão por confirmar com a proprietária. Se procura outra região, diga região, orçamento e data de mudança pelo WhatsApp e avisamos quando entrar um que encaixe. E se você é proprietário, também publicamos seu apartamento em aluguel fixo."]
   ];
   var I18N = { en:{}, it:{}, fr:{}, pt:{} };
   I18N_ROWS.forEach(function(row){
@@ -4279,6 +4484,8 @@ body{background:var(--surface)}
       document.body.style.overflow = (detailEl && !detailEl.hidden) ? 'hidden' : '';
     }
     searchPill.addEventListener('click', openSearchSheet);
+    var sheetLongterm = document.getElementById('sheetLongterm');
+    if (sheetLongterm) sheetLongterm.addEventListener('click', closeSearchSheet);
     document.getElementById('sheetClose').addEventListener('click', function(){
       closeSearchSheet(); searchPill.focus();
     });
@@ -4619,8 +4826,14 @@ body{background:var(--surface)}
         link.href = a.href;
       }
       link.className = a.cls || 'plain';
-      link.target = '_blank';
-      link.rel = 'noopener';
+      if (a.href.charAt(0) === '#') {
+        link.addEventListener('click', function(){
+          document.getElementById('chatPanel').classList.remove('open');
+        });
+      } else {
+        link.target = '_blank';
+        link.rel = 'noopener';
+      }
       row.appendChild(link);
     });
     msgs.appendChild(row);
@@ -4712,6 +4925,7 @@ body{background:var(--surface)}
       return { label: APTS[k].name, fn: function(){ chooseApt(k, true); } };
     }).concat([{ label: 'Punta Cana · Costa Bávaro', fn: function(){ pcInfo(true); } },
       { label: 'Hotel Salamar · Barahona', fn: function(){ salInfo(true); } },
+      { label: 'Busco renta larga', fn: function(){ ask('Busco renta larga'); } },
       { label: 'Tengo una propiedad', fn: function(){ ownerInfo(true); } }]);
   }
   function faqChips(){
@@ -5757,9 +5971,10 @@ body{background:var(--surface)}
       setChips(aptChips());
       return;
     }
-    if (has(t, ['renta fija', 'largo plazo', 'mensual', 'por mes', 'alquiler fijo'])) {
-      botSay('Sí, también rentamos a largo plazo (renta fija mensual), y para propietarios también publicamos en renta fija. Escríbenos por WhatsApp con el apartamento que te interesa y te cotizamos el mes. Ojo: la renta fija se cotiza aparte de los precios directos por noche/semana/mes de estadía.',
-        [{ label: 'Cotizar renta fija por WhatsApp', href: waLink('Hola, quiero información de la renta fija mensual'), cls: 'wa' }]);
+    if (has(t, ['renta larga', 'renta fija', 'largo plazo', 'mensual', 'por mes', 'alquiler fijo', 'alquiler mensual', 'apartamento fijo', 'vivir por mes', 'naco'])) {
+      botSay('Sí: tenemos una sección de renta larga en esta misma página, con apartamentos en renta fija mensual y el precio por mes claro. Ahora mismo está publicado un apartamento en Naco, Santo Domingo, de 135 m² por US$1,300 al mes; la fecha de entrada y el depósito están por confirmar con la propietaria. Si buscas otra zona, dinos zona, presupuesto y fecha de mudanza por WhatsApp y te avisamos cuando entre uno que encaje. Y si eres propietario, también publicamos tu apartamento en renta fija.',
+        [{ label: 'Ver renta larga', href: '#renta-larga', cls: 'plain' },
+         { label: 'Cotizar renta fija por WhatsApp', href: waLink('Hola, quiero información de la renta fija mensual'), cls: 'wa' }]);
       return;
     }
     if (has(t, ['traslado', 'recogen', 'recogerme', 'buscarme', 'llevarme', 'buscar al aeropuerto', 'llevar al aeropuerto', 'transporte al aeropuerto', 'taxi al aeropuerto'])) {
@@ -5930,7 +6145,7 @@ body{background:var(--surface)}
     panel.classList.add('open');
     if (!greeted) {
       greeted = true;
-      botSay('¡Hola! Soy el asistente de Renta Sin Estrés. Te atendemos por esta página y por WhatsApp, ambos canales principales, seas huésped o propietario.\n\nSi buscas estadía, primero elige el apartamento del catálogo, luego cómo reservar —directo o por Airbnb— y solo entonces te doy el precio que pagarás según esa vía. También puedes escribirme tus fechas: «quiero el B302 del 20 al 22 de enero, somos 2».\n\nSi tienes un apartamento para ofrecer, toca «Tengo una propiedad» o escríbelo aquí mismo y te explico el diagnóstico gratis y nuestros términos.');
+      botSay('¡Hola! Soy el asistente de Renta Sin Estrés. Te atendemos por esta página y por WhatsApp, ambos canales principales, seas huésped o propietario.\n\nSi buscas estadía, primero elige el apartamento del catálogo, luego cómo reservar —directo o por Airbnb— y solo entonces te doy el precio que pagarás según esa vía. También puedes escribirme tus fechas: «quiero el B302 del 20 al 22 de enero, somos 2».\n\nSi tienes un apartamento para ofrecer, toca «Tengo una propiedad» o escríbelo aquí mismo y te explico el diagnóstico gratis y nuestros términos.\n\nSi buscas apartamento por mes, toca «Busco renta larga» o escríbelo aquí mismo.');
       setChips(aptChips());
     }
     setTimeout(function(){ input.focus(); }, 60);
@@ -6341,6 +6556,35 @@ body{background:var(--surface)}
     if (e.key === 'Escape' && mapEl && !mapEl.hidden) closeMap();
   }, true);
   onLangChange(function(){ if (mapEl && !mapEl.hidden) renderMap(); });
+
+  /* Renta larga: la búsqueda del inquilino se arma con sus respuestas
+     y sale lista por WhatsApp; no se guarda nada en la página. Los
+     valores de cada lista viajan en español canónico y tr() los pasa
+     al idioma elegido, igual que el resto de la página. */
+  (function(){
+    var send = document.getElementById('ltSend');
+    if (!send) return;
+    var fields = ['ltZone', 'ltBudget', 'ltRooms', 'ltWhen', 'ltHowLong'].map(function(id){
+      return document.getElementById(id);
+    });
+    function value(el){ return el ? String(el.value || '').trim() : ''; }
+    function update(){
+      var msg = 'Hola, vengo de la página web. Busco apartamento en renta larga (por mes).';
+      if (value(fields[0])) msg += '\nZona o ciudad: ' + value(fields[0]);
+      msg += '\nPresupuesto mensual: ' + value(fields[1]);
+      msg += '\nHabitaciones: ' + value(fields[2]);
+      msg += '\n¿Cuándo te mudas? ' + value(fields[3]);
+      msg += '\n¿Por cuánto tiempo? ' + value(fields[4]);
+      send.href = 'https://wa.me/18495919771?text=' + encodeURIComponent(tr(msg));
+    }
+    fields.forEach(function(el){
+      if (!el) return;
+      el.addEventListener('input', update);
+      el.addEventListener('change', update);
+    });
+    onLangChange(update);
+    update();
+  })();
 
   /* Compartir un alojamiento con la familia: la hoja de compartir
      del teléfono cuando existe y, si no, el enlace copiado con un
