@@ -1160,6 +1160,41 @@ body{background:var(--surface)}
   .lt-owner .btn{flex:1 1 100%}
   .lt-price b{font-size:2.5rem}
 }
+
+/* Correcciones aprobadas 23 dic 2026: barra compacta y lectura fácil */
+html{scroll-padding-top:178px}
+section,[id]{scroll-margin-top:178px}
+.topbar nav{padding:8px 0 6px;gap:14px}
+.topbar .seal{width:38px;height:38px}
+.topbar .brand{gap:9px;flex:none}
+.topbar .brand b{font-size:1.12rem;white-space:nowrap}
+.topbar .brand>span>span{font-size:.68rem;letter-spacing:.16em;white-space:nowrap}
+.topbar .navlinks{gap:17px;flex-wrap:nowrap}
+.topbar .navlinks a{white-space:nowrap;font-size:.98rem;padding:7px 1px}
+.topbar .navlinks .btn{min-height:42px;padding:8px 17px}
+.topbar .lang-btn{min-height:42px;padding:7px 13px}
+.welcome-line{margin:0;padding:14px 22px 2px;text-align:center;font-size:1.14rem;font-weight:600;color:var(--muted)}
+.search-sticky{padding:8px 0 10px}
+.rent-actions{margin-bottom:8px}
+.rent-main-btn{min-height:52px;padding:10px 18px;font-size:1.12rem}
+.search-pill-btn{min-height:54px;padding:10px 22px;font-size:1.08rem}
+.owner-line{margin-top:7px;font-size:.97rem}
+.verified-badge{align-self:flex-start;width:fit-content;max-width:100%;gap:4px;margin:3px 0 4px;padding:2px 8px;font-size:.8rem;font-weight:700}
+.verified-badge svg{width:13px;height:13px}
+.listing-info .listing-specs{font-size:.98rem;line-height:1.4;margin:1px 0 2px}
+.listing-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.listing-info .listing-actions .btn{margin-top:0;min-height:44px;padding:10px 16px;font-size:.95rem}
+.footer-legal-grid details{border-top:1px solid rgba(227,201,143,.3);padding:10px 0}
+.footer-legal summary{cursor:pointer;color:#f5efdd;font-weight:700;font-size:1.05rem}
+.footer-legal details:target p{display:block}
+.chat-launcher{bottom:calc(94px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+@media (max-width:760px){
+ html{scroll-padding-top:196px} section,[id]{scroll-margin-top:196px}
+ .welcome-line{font-size:1.02rem;padding:11px 18px 0}
+ .rent-main-btn{min-height:50px;font-size:1.02rem}
+ .search-pill-btn{min-height:52px}
+ .chat-launcher{bottom:calc(80px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
 </style>
 <script type="application/ld+json">
 {
@@ -1254,6 +1289,7 @@ body{background:var(--surface)}
   </div>
 </div>
 
+<p class="welcome-line">Apartamentos, villas, carros y yates en República Dominicana — reserva fácil por WhatsApp.</p>
 <div class="search-sticky">
   <div class="wrap">
     <div class="rent-actions">
@@ -1437,6 +1473,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#a103">Apartamento en Boca Chica · A103</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
+            <p class="listing-specs">Hasta 6 huéspedes · 2 habitaciones · 2.5 baños</p>
             <p class="listing-total" data-listing-total><b>US$66</b> por noche</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a103" href="https://www.airbnb.com/rooms/1773255759552724708" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1463,6 +1500,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#b302">Apartamento en Boca Chica · B302</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
+            <p class="listing-specs">Hasta 4 huéspedes · 2 habitaciones · 2.5 baños</p>
             <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="b302" href="https://www.airbnb.com/rooms/1777625529355805770" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1489,6 +1527,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#a301">Apartamento en Boca Chica · A301</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
+            <p class="listing-specs">Hasta 4 huéspedes · 2 habitaciones · 2.5 baños</p>
             <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a301" href="https://www.airbnb.com/rooms/1777629428289914845" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1523,6 +1562,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#costa-bavaro">Apartamento en Punta Cana</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
+            <p class="listing-specs">1 habitación · 1 baño · máximo 4 personas</p>
             <p class="listing-total" data-listing-total><b>US$65</b> por noche · mínimo 2 noches · limpieza US$35</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="pc" href="https://es.airbnb.com/rooms/1844585153792258549" target="_blank" rel="noopener">Reservar en Airbnb</a>
   
@@ -1556,6 +1596,7 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#tanama-lodge">Apartamento en Cap Cana</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
+            <p class="listing-specs">2 habitaciones · 2 baños · máximo 4 personas</p>
             <p class="listing-total" data-listing-total><b>US$120</b> por noche · mínimo 2 noches · limpieza US$50</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="cap" href="https://es.airbnb.com/rooms/1846439605029847989" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1587,8 +1628,9 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-sencilla">Hotel Salamar · Habitación Sencilla</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
-            <p class="listing-total" data-listing-total><b>RD$1,300</b> por noche · directo</p>
-            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-sencilla" href="https://es.airbnb.com/rooms/1845215334136001821" target="_blank" rel="noopener">Reservar en Airbnb</a>
+            <p class="listing-specs">1 habitación · 1 cama · 1 baño privado · máximo 2 personas</p>
+            <p class="listing-total" data-listing-total><b>US$22</b> por noche · directo</p>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-sencilla" href="https://es.airbnb.com/rooms/1845215334136001821" target="_blank" rel="noopener">Reservar en Airbnb</a><a class="btn btn-wa listing-direct" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20reserva%20directa%20de%20la%20habitaci%C3%B3n%20sencilla%20del%20Hotel%20Salamar.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Directo por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1613,8 +1655,9 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-standard">Hotel Salamar · Habitación Standard</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
-            <p class="listing-total" data-listing-total><b>RD$1,800</b> por noche · directo</p>
-            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-standard" href="https://es.airbnb.com/rooms/1845211845977776074" target="_blank" rel="noopener">Reservar en Airbnb</a>
+            <p class="listing-specs">1 habitación · 1 cama · 1 baño privado · máximo 2 personas</p>
+            <p class="listing-total" data-listing-total><b>US$30</b> por noche · directo</p>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-standard" href="https://es.airbnb.com/rooms/1845211845977776074" target="_blank" rel="noopener">Reservar en Airbnb</a><a class="btn btn-wa listing-direct" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20reserva%20directa%20de%20la%20habitaci%C3%B3n%20standard%20del%20Hotel%20Salamar.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Directo por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1639,8 +1682,9 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-doble">Hotel Salamar · Habitación Doble</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
-            <p class="listing-total" data-listing-total><b>RD$2,300</b> por noche · directo</p>
-            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-doble" href="https://es.airbnb.com/rooms/1845213698917792014" target="_blank" rel="noopener">Reservar en Airbnb</a>
+            <p class="listing-specs">1 habitación · 2 camas · 1 baño privado · máximo 4 personas</p>
+            <p class="listing-total" data-listing-total><b>US$38</b> por noche · directo</p>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-doble" href="https://es.airbnb.com/rooms/1845213698917792014" target="_blank" rel="noopener">Reservar en Airbnb</a><a class="btn btn-wa listing-direct" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20reserva%20directa%20de%20la%20habitaci%C3%B3n%20doble%20del%20Hotel%20Salamar.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Directo por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1665,8 +1709,9 @@ body{background:var(--surface)}
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-triple">Hotel Salamar · Habitación Triple</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
-            <p class="listing-total" data-listing-total><b>RD$2,800</b> por noche · directo</p>
-            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-triple" href="https://es.airbnb.com/rooms/1845214571695420700" target="_blank" rel="noopener">Reservar en Airbnb</a>
+            <p class="listing-specs">1 habitación · 3 camas · 1 baño privado · máximo 6 personas</p>
+            <p class="listing-total" data-listing-total><b>US$47</b> por noche · directo</p>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-triple" href="https://es.airbnb.com/rooms/1845214571695420700" target="_blank" rel="noopener">Reservar en Airbnb</a><a class="btn btn-wa listing-direct" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20reserva%20directa%20de%20la%20habitaci%C3%B3n%20triple%20del%20Hotel%20Salamar.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Directo por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1785,7 +1830,7 @@ body{background:var(--surface)}
       <div class="lt-owner">
         <div>
           <h3>¿Tienes un apartamento para renta fija?</h3>
-          <p>También lo publicamos aquí y te traemos inquilinos, sin pago inicial y sin contrato que te ate.</p>
+          <p>También lo publicamos aquí y te traemos inquilinos.</p>
         </div>
         <a class="btn btn-green" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Tengo%20un%20apartamento%20para%20renta%20fija%20mensual%20y%20quiero%20publicarlo%20con%20Renta%20Sin%20Estr%C3%A9s.%20Est%C3%A1%20en%3A" target="_blank" rel="noopener">Publicar mi apartamento en renta fija</a>
       </div>
@@ -1814,7 +1859,7 @@ body{background:var(--surface)}
       <div class="rental-cta">
         <div>
           <h3>¿Tienes un vehículo para rentar?</h3>
-          <p>Lo publicamos gratis y te traemos clientes. Sin pago inicial, sin mensualidad y sin contrato que te ate: solo ganamos si tú ganas.</p>
+          <p>Lo publicamos gratis y te traemos clientes.</p>
         </div>
         <div class="rental-actions">
           <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Tengo%20un%20veh%C3%ADculo%20para%20rentar%20y%20quiero%20publicarlo%20gratis%20con%20Renta%20Sin%20Estr%C3%A9s.%20Es%20un%3A" target="_blank" rel="noopener">Publicar mi vehículo</a>
@@ -1845,7 +1890,7 @@ body{background:var(--surface)}
       <div class="rental-cta">
         <div>
           <h3>¿Tienes un yate o haces salidas?</h3>
-          <p>Lo publicamos gratis y te traemos clientes. Sin pago inicial, sin mensualidad y sin contrato que te ate: solo ganamos si tú ganas.</p>
+          <p>Lo publicamos gratis y te traemos clientes.</p>
         </div>
         <div class="rental-actions">
           <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Tengo%20un%20yate%20/%20hago%20salidas%20y%20quiero%20publicarlo%20gratis%20con%20Renta%20Sin%20Estr%C3%A9s.%20Mi%20yate%20es%3A" target="_blank" rel="noopener">Publicar mi yate</a>
@@ -1866,7 +1911,7 @@ body{background:var(--surface)}
             <li><span class="n">01</span><div><b>Publicación en todas las plataformas</b><span>Airbnb, Booking.com, Vrbo, Expedia y Facebook Marketplace, con un solo calendario cuidado a mano.</span></div></li>
             <li><span class="n">02</span><div><b>Precios que se ajustan solos</b><span>Tarifas por temporada y fin de semana, descuentos por estadía larga y ofertas que llenan tus fechas vacías.</span></div></li>
             <li><span class="n">03</span><div><b>Atención a huéspedes</b><span>Respondemos consultas y solicitudes rápido, para que ninguna reserva se pierda por tardar en contestar.</span></div></li>
-            <li><span class="n">04</span><div><b>Términos claros desde el inicio</b><span>Nosotros publicamos, cuidamos precios, respondemos consultas y traemos reservas. Tú mantienes la limpieza y la operación diaria de tu propiedad, lista para cada huésped.</span></div></li>
+            <li><span class="n">04</span><div><b>Términos claros desde el inicio</b><span>Tú mantienes la limpieza y la operación diaria; nosotros traemos las reservas.</span></div></li>
             <li><span class="n">05</span><div><b>También renta fija</b><span>Si prefieres un inquilino a largo plazo, también publicamos tu propiedad en renta mensual. <a class="lt-inline-link" href="#renta-larga">Ver renta larga →</a></span></div></li>
           </ul>
           <div class="platforms" aria-label="Plataformas donde publicamos">
@@ -1916,26 +1961,14 @@ body{background:var(--surface)}
     </div>
   </section>
 
-  <section>
-    <div class="wrap">
-      <p class="kicker">Así de simple</p>
-      <h2>Empezar toma tres pasos</h2>
-      <div class="steps">
-        <div class="step"><span class="n">1</span><h3>Escríbenos</h3><p>Cuéntanos de tu propiedad o las fechas que buscas, por esta página o por WhatsApp al +1 849-591-9771. Ambas vías están atendidas.</p></div>
-        <div class="step"><span class="n">2</span><h3>Lo dejamos listo</h3><p>Publicamos tu propiedad con fotos y precios cuidados, o confirmamos tu apartamento y tus fechas por Airbnb o en reserva directa.</p></div>
-        <div class="step"><span class="n">3</span><h3>Recibe sin estrés</h3><p>Llegan las reservas — o llegas tú a Boca Chica — y nosotros nos ocupamos del resto.</p></div>
-      </div>
-    </div>
-  </section>
-
   <section class="faq" id="preguntas">
     <div class="wrap">
       <h2>Preguntas frecuentes</h2>
       <div class="faq-grid">
         <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg><h3>¿A qué hora llego?</h3><p>En Boca Chica desde las 3:00 p. m.; en el Hotel Salamar, Barahona, desde las 12:00 p. m.</p></article>
         <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5H8.5"/></svg><h3>¿Y la salida?</h3><p>En Boca Chica a las 11:00 a. m., con una hora extra sin problema; en el Hotel Salamar a la 1:00 p. m.</p></article>
-        <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13V6a2.5 2.5 0 0 1 5 0"/><path d="M12 13V6a2.5 2.5 0 0 1 5 0v1"/><path d="M7 9.5h5"/><path d="M2.5 16.5c1.8-1.4 3.7-1.4 5.5 0s3.7 1.4 5.5 0 3.7-1.4 5.5 0 1.9 1 2.5.6"/><path d="M2.5 20.5c1.8-1.4 3.7-1.4 5.5 0s3.7 1.4 5.5 0 3.7-1.4 5.5 0 1.9 1 2.5.6"/></svg><h3>¿Hay piscina?</h3><p>Sí, en todos nuestros alojamientos.</p></article>
-        <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M9.5 17.5v-11h3.4a3.1 3.1 0 0 1 0 6.2H9.5"/></svg><h3>¿Hay parqueo?</h3><p>Sí, parqueo incluido en la estadía.</p></article>
+        <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13V6a2.5 2.5 0 0 1 5 0"/><path d="M12 13V6a2.5 2.5 0 0 1 5 0v1"/><path d="M7 9.5h5"/><path d="M2.5 16.5c1.8-1.4 3.7-1.4 5.5 0s3.7 1.4 5.5 0 3.7-1.4 5.5 0 1.9 1 2.5.6"/><path d="M2.5 20.5c1.8-1.4 3.7-1.4 5.5 0s3.7 1.4 5.5 0 3.7-1.4 5.5 0 1.9 1 2.5.6"/></svg><h3>¿Hay piscina?</h3><p>Según el anuncio: revisa la ficha de cada alojamiento.</p></article>
+        <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M9.5 17.5v-11h3.4a3.1 3.1 0 0 1 0 6.2H9.5"/></svg><h3>¿Hay parqueo?</h3><p>Según el anuncio: revisa la ficha de cada alojamiento.</p></article>
       </div>
     </div>
   </section>
@@ -1996,18 +2029,18 @@ body{background:var(--surface)}
         <a href="#cancelacion">Cancelación</a>
       </nav>
       <div class="footer-legal-grid">
-        <div id="terminos">
-          <h3>Términos</h3>
+        <details id="terminos">
+          <summary>Términos</summary>
           <p>La disponibilidad y el precio final se confirman antes de reservar. Una reserva queda confirmada solo cuando la plataforma la confirma o, en reserva directa, cuando confirmamos el anticipo. En vehículos y yates, las condiciones de seguro, depósito, licencia o capitán se confirman antes de pagar.</p>
-        </div>
-        <div id="privacidad">
-          <h3>Privacidad</h3>
+        </details>
+        <details id="privacidad">
+          <summary>Privacidad</summary>
           <p>Usamos los datos que nos envías solo para responderte, cotizar y coordinar tu reserva. Tus favoritos, idioma y última búsqueda se guardan en tu navegador. No compartimos tus datos con terceros salvo lo necesario para completar la reserva que pediste.</p>
-        </div>
-        <div id="cancelacion">
-          <h3>Cancelación</h3>
+        </details>
+        <details id="cancelacion">
+          <summary>Cancelación</summary>
           <p>En Airbnb rige la política mostrada en el anuncio al pagar. En reserva directa de alojamiento, si cancelas con menos de 3 días pierdes el anticipo de US$50; con 3 días o más, te lo devolvemos o cambiamos la fecha. En vehículos y yates, la cancelación se confirma por escrito antes de pagar; en salidas en yate incluye qué pasa si el clima impide salir.</p>
-        </div>
+        </details>
       </div>
     </div>
   </div>
@@ -2494,7 +2527,7 @@ body{background:var(--surface)}
             <div class="detail-sec">
               <h3>Precio</h3>
               <ul class="price-rows">
-                <li><span>Precio directo por noche</span><b>RD$1,300</b></li>
+                <li><span>Precio directo por noche</span><b>US$22</b></li>
                 <li><span>Precio por noche en Airbnb</span><b>US$26</b></li>
                 <li><span>Entrada</span><b>12:00 p. m.</b></li>
                 <li><span>Salida</span><b>1:00 p. m.</b></li>
@@ -2514,7 +2547,7 @@ body{background:var(--surface)}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>RD$1,300</b><span> por noche · directo</span></p>
+            <p class="booking-price"><b>US$22</b><span> por noche · directo</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Entrada 12:00 p. m. · salida 1:00 p. m.</p>
               <p class="booking-line">Piscina y gazebos del hotel</p>
@@ -2571,7 +2604,7 @@ body{background:var(--surface)}
             <div class="detail-sec">
               <h3>Precio</h3>
               <ul class="price-rows">
-                <li><span>Precio directo por noche</span><b>RD$1,800</b></li>
+                <li><span>Precio directo por noche</span><b>US$30</b></li>
                 <li><span>Precio por noche en Airbnb</span><b>US$36</b></li>
                 <li><span>Entrada</span><b>12:00 p. m.</b></li>
                 <li><span>Salida</span><b>1:00 p. m.</b></li>
@@ -2591,7 +2624,7 @@ body{background:var(--surface)}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>RD$1,800</b><span> por noche · directo</span></p>
+            <p class="booking-price"><b>US$30</b><span> por noche · directo</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Entrada 12:00 p. m. · salida 1:00 p. m.</p>
               <p class="booking-line">Piscina y gazebos del hotel</p>
@@ -2648,7 +2681,7 @@ body{background:var(--surface)}
             <div class="detail-sec">
               <h3>Precio</h3>
               <ul class="price-rows">
-                <li><span>Precio directo por noche</span><b>RD$2,300</b></li>
+                <li><span>Precio directo por noche</span><b>US$38</b></li>
                 <li><span>Precio por noche en Airbnb</span><b>US$46</b></li>
                 <li><span>Entrada</span><b>12:00 p. m.</b></li>
                 <li><span>Salida</span><b>1:00 p. m.</b></li>
@@ -2668,7 +2701,7 @@ body{background:var(--surface)}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>RD$2,300</b><span> por noche · directo</span></p>
+            <p class="booking-price"><b>US$38</b><span> por noche · directo</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Entrada 12:00 p. m. · salida 1:00 p. m.</p>
               <p class="booking-line">Piscina y gazebos del hotel</p>
@@ -2725,7 +2758,7 @@ body{background:var(--surface)}
             <div class="detail-sec">
               <h3>Precio</h3>
               <ul class="price-rows">
-                <li><span>Precio directo por noche</span><b>RD$2,800</b></li>
+                <li><span>Precio directo por noche</span><b>US$47</b></li>
                 <li><span>Precio por noche en Airbnb</span><b>US$56</b></li>
                 <li><span>Entrada</span><b>12:00 p. m.</b></li>
                 <li><span>Salida</span><b>1:00 p. m.</b></li>
@@ -2745,7 +2778,7 @@ body{background:var(--surface)}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>RD$2,800</b><span> por noche · directo</span></p>
+            <p class="booking-price"><b>US$47</b><span> por noche · directo</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Entrada 12:00 p. m. · salida 1:00 p. m.</p>
               <p class="booking-line">Piscina y gazebos del hotel</p>
@@ -4311,16 +4344,16 @@ body{background:var(--surface)}
   ,[" directo", " direct", " diretto", " direct", " direto"]
   ,[" · precio directo · se confirma con el hotel", " · direct price · confirmed with the hotel", " · prezzo diretto · confermato con l'hotel", " · prix direct · confirmé avec l'hôtel", " · preço direto · confirmado com o hotel"]
   ,["En diciembre estos precios no incluyen desayuno. Por Airbnb el precio es en US$ y el total final lo confirma Airbnb.", "In December these prices don't include breakfast. On Airbnb the price is in US$ and Airbnb confirms the final total.", "A dicembre questi prezzi non includono la colazione. Su Airbnb il prezzo è in US$ e Airbnb conferma il totale finale.", "En décembre, ces prix n'incluent pas le petit déjeuner. Sur Airbnb, le prix est en US$ et Airbnb confirme le total final.", "Em dezembro estes preços não incluem café da manhã. No Airbnb o preço é em US$ e o Airbnb confirma o total final."]
-  ,["En diciembre estos precios no incluyen desayuno. Por Airbnb el precio es en US$ (26/36/46/56 según la habitación). ", "In December these prices don't include breakfast. On Airbnb the price is in US$ (26/36/46/56 depending on the room). ", "A dicembre questi prezzi non includono la colazione. Su Airbnb il prezzo è in US$ (26/36/46/56 a seconda della camera). ", "En décembre, ces prix n'incluent pas le petit déjeuner. Sur Airbnb, le prix est en US$ (26/36/46/56 selon la chambre). ", "Em dezembro estes preços não incluem café da manhã. No Airbnb o preço é em US$ (26/36/46/56 conforme o quarto). "]
+  ,["En diciembre estos precios no incluyen desayuno. Por Airbnb el precio es US$26/36/46/56 según la habitación. ", "In December these prices don't include breakfast. On Airbnb the price is in US$ (26/36/46/56 depending on the room). ", "A dicembre questi prezzi non includono la colazione. Su Airbnb il prezzo è in US$ (26/36/46/56 a seconda della camera). ", "En décembre, ces prix n'incluent pas le petit déjeuner. Sur Airbnb, le prix est en US$ (26/36/46/56 selon la chambre). ", "Em dezembro estes preços não incluem café da manhã. No Airbnb o preço é em US$ (26/36/46/56 conforme o quarto). "]
   ,["En diciembre este precio no incluye desayuno.", "In December this price doesn't include breakfast.", "A dicembre questo prezzo non include la colazione.", "En décembre, ce prix n'inclut pas le petit déjeuner.", "Em dezembro este preço não inclui café da manhã."]
-  ,["• Sencilla RD$1,300/noche directo · hasta 2 personas · abanico", "• Single RD$1,300/night direct · up to 2 guests · fan", "• Singola RD$1,300/notte diretto · fino a 2 persone · ventilatore", "• Simple RD$1,300/nuit direct · jusqu'à 2 personnes · ventilateur", "• Simples RD$1,300/noite direto · até 2 pessoas · ventilador"]
-  ,["• Standard RD$1,800/noche directo · hasta 2 personas · aire acondicionado", "• Standard RD$1,800/night direct · up to 2 guests · air conditioning", "• Standard RD$1,800/notte diretto · fino a 2 persone · aria condizionata", "• Standard RD$1,800/nuit direct · jusqu'à 2 personnes · climatisation", "• Standard RD$1,800/noite direto · até 2 pessoas · ar-condicionado"]
-  ,["• Doble RD$2,300/noche directo · 2 camas, hasta 4 personas", "• Double RD$2,300/night direct · 2 beds, up to 4 guests", "• Doppia RD$2,300/notte diretto · 2 letti, fino a 4 persone", "• Double RD$2,300/nuit direct · 2 lits, jusqu'à 4 personnes", "• Duplo RD$2,300/noite direto · 2 camas, até 4 pessoas"]
-  ,["• Triple RD$2,800/noche directo · 3 camas, hasta 6 personas", "• Triple RD$2,800/night direct · 3 beds, up to 6 guests", "• Tripla RD$2,800/notte diretto · 3 letti, fino a 6 persone", "• Triple RD$2,800/nuit direct · 3 lits, jusqu'à 6 personnes", "• Triplo RD$2,800/noite direto · 3 camas, até 6 pessoas"]
-  ,[" del Hotel Salamar cuesta RD$", " at Hotel Salamar costs RD$", " dell'Hotel Salamar costa RD$", " de l'Hotel Salamar coûte RD$", " do Hotel Salamar custa RD$"]
+  ,["• Sencilla US$22/noche directo · hasta 2 personas · abanico", "• Single US$22/night direct · up to 2 guests · fan", "• Singola US$22/notte diretto · fino a 2 persone · ventilatore", "• Simple US$22/nuit direct · jusqu'à 2 personnes · ventilateur", "• Simples US$22/noite direto · até 2 pessoas · ventilador"]
+  ,["• Standard US$30/noche directo · hasta 2 personas · aire acondicionado", "• Standard US$30/night direct · up to 2 guests · air conditioning", "• Standard US$30/notte diretto · fino a 2 persone · aria condizionata", "• Standard US$30/nuit direct · jusqu'à 2 personnes · climatisation", "• Standard US$30/noite direto · até 2 pessoas · ar-condicionado"]
+  ,["• Doble US$38/noche directo · 2 camas, hasta 4 personas", "• Double US$38/night direct · 2 beds, up to 4 guests", "• Doppia US$38/notte diretto · 2 letti, fino a 4 persone", "• Double US$38/nuit direct · 2 lits, jusqu'à 4 personnes", "• Duplo US$38/noite direto · 2 camas, até 4 pessoas"]
+  ,["• Triple US$47/noche directo · 3 camas, hasta 6 personas", "• Triple US$47/night direct · 3 beds, up to 6 guests", "• Tripla US$47/notte diretto · 3 letti, fino a 6 persone", "• Triple US$47/nuit direct · 3 lits, jusqu'à 6 personnes", "• Triplo US$47/noite direto · 3 camas, até 6 pessoas"]
+  ,[" del Hotel Salamar cuesta US$", " at Hotel Salamar costs US$", " dell'Hotel Salamar costa US$", " de l'Hotel Salamar coûte US$", " do Hotel Salamar custa US$"]
   ,[" por noche en reserva directa (en Airbnb, US$", " per night booking direct (on Airbnb, US$", " a notte con prenotazione diretta (su Airbnb, US$", " par nuit en réservation directe (sur Airbnb, US$", " por noite na reserva direta (no Airbnb, US$"]
-  ,[" serían RD$", " would be RD$", " sarebbero RD$", " ferait RD$", " seria RD$"]
-  ,[" en total directo: RD$", " in total, booking direct: RD$", " in totale, con prenotazione diretta: RD$", " au total en direct : RD$", " no total direto: RD$"]
+  ,[" serían US$", " would be US$", " sarebbero US$", " ferait US$", " seria US$"]
+  ,[" en total directo: US$", " in total, booking direct: US$", " in totale, con prenotazione diretta: US$", " au total en direct : US$", " no total direto: US$"]
   ,["En diciembre los precios del Hotel Salamar no incluyen desayuno: son los precios de su oferta de diciembre. Para otras fechas, escríbeme tus fechas y cuántos vienen, y te confirmamos con el hotel si esa tarifa lo incluye antes de reservar.", "In December, Hotel Salamar's prices don't include breakfast: they're the hotel's December offer prices. For other dates, send me your dates and how many of you are coming, and we'll confirm with the hotel whether that rate includes it before you book.", "A dicembre i prezzi dell'Hotel Salamar non includono la colazione: sono i prezzi della sua offerta di dicembre. Per altre date, scrivimi le tue date e in quanti venite, e confermiamo con l'hotel se quella tariffa la include prima di prenotare.", "En décembre, les prix de l'Hotel Salamar n'incluent pas le petit déjeuner : ce sont les prix de son offre de décembre. Pour d'autres dates, écrivez-moi vos dates et combien vous êtes, et nous confirmerons avec l'hôtel si ce tarif l'inclut avant de réserver.", "Em dezembro os preços do Hotel Salamar não incluem café da manhã: são os preços da oferta de dezembro do hotel. Para outras datas, envie suas datas e quantos vêm, e confirmamos com o hotel se essa tarifa inclui antes de reservar."]
   ,["Renta Sin Estrés — alojamientos en Boca Chica, Punta Cana y el Hotel Salamar en Barahona, apartamentos en renta larga por mes y publicación profesional de propiedades. Sin contratos que te aten.", "Renta Sin Estrés — stays in Boca Chica, Punta Cana and Hotel Salamar in Barahona, long-term apartments by the month and professional listing of properties. No contracts tying you down.", "Renta Sin Estrés — soggiorni a Boca Chica, Punta Cana e all'Hotel Salamar a Barahona, appartamenti in affitto a lungo termine al mese e pubblicazione professionale di proprietà. Nessun contratto che ti leghi.", "Renta Sin Estrés — séjours à Boca Chica, Punta Cana et à l'Hotel Salamar à Barahona, appartements en location longue durée au mois et publication professionnelle de biens. Sans contrat qui vous engage.", "Renta Sin Estrés — hospedagens em Boca Chica, Punta Cana e no Hotel Salamar em Barahona, apartamentos em aluguel de longa temporada por mês e publicação profissional de imóveis. Sem contratos que prendam você."]
   ,["Renta larga", "Long-term rent", "Affitto a lungo termine", "Location longue durée", "Aluguel de longa temporada"]
@@ -4406,6 +4439,18 @@ body{background:var(--surface)}
   ,["Usamos los datos que nos envías solo para responderte, cotizar y coordinar tu reserva. Tus favoritos, idioma y última búsqueda se guardan en tu navegador. No compartimos tus datos con terceros salvo lo necesario para completar la reserva que pediste.", "We use the information you send us only to reply, quote and coordinate your booking. Your favorites, language and last search are stored in your browser. We do not share your information with third parties except as needed to complete the booking you requested.", "Usiamo i dati che ci invii solo per risponderti, farti un preventivo e coordinare la tua prenotazione. I tuoi preferiti, la lingua e l'ultima ricerca sono salvati nel tuo browser. Non condividiamo i tuoi dati con terzi se non quanto necessario per completare la prenotazione richiesta.", "Nous utilisons les informations que vous nous envoyez uniquement pour vous répondre, établir un devis et coordonner votre réservation. Vos favoris, votre langue et votre dernière recherche sont enregistrés dans votre navigateur. Nous ne partageons pas vos informations avec des tiers, sauf si nécessaire pour finaliser la réservation demandée.", "Usamos os dados que você nos envia apenas para responder, cotar e coordenar sua reserva. Seus favoritos, idioma e última busca ficam salvos no seu navegador. Não compartilhamos seus dados com terceiros, exceto o necessário para concluir a reserva solicitada."]
   ,["En Airbnb rige la política mostrada en el anuncio al pagar. En reserva directa de alojamiento, si cancelas con menos de 3 días pierdes el anticipo de US$50; con 3 días o más, te lo devolvemos o cambiamos la fecha. En vehículos y yates, la cancelación se confirma por escrito antes de pagar; en salidas en yate incluye qué pasa si el clima impide salir.", "On Airbnb, the policy shown in the listing when you pay applies. For direct lodging bookings, if you cancel less than 3 days ahead you lose the US$50 deposit; with 3 days or more, we refund it or change the date. For vehicles and yachts, cancellation is confirmed in writing before payment; yacht trips include what happens if weather prevents departure.", "Su Airbnb vale la politica mostrata nell'annuncio al pagamento. In prenotazione diretta di alloggio, se cancelli con meno di 3 giorni perdi l'acconto di US$50; con 3 giorni o più, te lo rimborsiamo o cambiamo la data. Per veicoli e yacht, la cancellazione viene confermata per iscritto prima del pagamento; le uscite in yacht includono cosa succede se il meteo impedisce la partenza.", "Sur Airbnb, la politique affichée dans l'annonce au moment du paiement s'applique. En réservation directe d'hébergement, si vous annulez moins de 3 jours avant, vous perdez l'acompte de US$50 ; avec 3 jours ou plus, nous le remboursons ou changeons la date. Pour les véhicules et les yachts, l'annulation est confirmée par écrit avant le paiement ; les sorties en yacht précisent ce qui se passe si la météo empêche le départ.", "No Airbnb, vale a política mostrada no anúncio ao pagar. Na reserva direta de hospedagem, se cancelar com menos de 3 dias você perde o sinal de US$50; com 3 dias ou mais, devolvemos ou mudamos a data. Em veículos e iates, o cancelamento é confirmado por escrito antes do pagamento; passeios de iate incluem o que acontece se o clima impedir a saída."]
   ,["Renta Sin Estrés — apartamentos y villas, carros y yates con capitán en República Dominicana. Reserva fácil por WhatsApp y publicación profesional para dueños, sin contratos que te aten.", "Renta Sin Estrés — apartments and villas, cars and yachts with captain in the Dominican Republic. Easy booking on WhatsApp and professional listing for owners, with no contract tying you down.", "Renta Sin Estrés — appartamenti e ville, auto e yacht con capitano nella Repubblica Dominicana. Prenotazione facile su WhatsApp e pubblicazione professionale per proprietari, senza contratti che ti leghino.", "Renta Sin Estrés — appartements et villas, voitures et yachts avec capitaine en République dominicaine. Réservation facile sur WhatsApp et publication professionnelle pour les propriétaires, sans contrat qui vous engage.", "Renta Sin Estrés — apartamentos e vilas, carros e iates com capitão na República Dominicana. Reserva fácil pelo WhatsApp e publicação profissional para proprietários, sem contratos que prendam você."]
+  ,["Apartamentos, villas, carros y yates en República Dominicana — reserva fácil por WhatsApp.", "Apartments, villas, cars and yachts in the Dominican Republic — easy booking on WhatsApp.", "Appartamenti, ville, auto e yacht nella Repubblica Dominicana — prenotazione facile su WhatsApp.", "Appartements, villas, voitures et yachts en République dominicaine — réservation facile sur WhatsApp.", "Apartamentos, vilas, carros e iates na República Dominicana — reserva fácil pelo WhatsApp."]
+  ,["Hasta 6 huéspedes · 2 habitaciones · 2.5 baños", "Up to 6 guests · 2 bedrooms · 2.5 bathrooms", "Fino a 6 ospiti · 2 camere · 2,5 bagni", "Jusqu'à 6 voyageurs · 2 chambres · 2,5 salles de bain", "Até 6 hóspedes · 2 quartos · 2,5 banheiros"]
+  ,["Hasta 4 huéspedes · 2 habitaciones · 2.5 baños", "Up to 4 guests · 2 bedrooms · 2.5 bathrooms", "Fino a 4 ospiti · 2 camere · 2,5 bagni", "Jusqu'à 4 voyageurs · 2 chambres · 2,5 salles de bain", "Até 4 hóspedes · 2 quartos · 2,5 banheiros"]
+  ,["2 habitaciones · 2 baños · máximo 4 personas", "2 bedrooms · 2 bathrooms · up to 4 guests", "2 camere · 2 bagni · massimo 4 persone", "2 chambres · 2 salles de bain · 4 personnes maximum", "2 quartos · 2 banheiros · máximo 4 pessoas"]
+  ,["1 habitación · 2 camas · 1 baño privado · máximo 4 personas", "1 room · 2 beds · 1 private bathroom · up to 4 guests", "1 camera · 2 letti · 1 bagno privato · massimo 4 persone", "1 chambre · 2 lits · 1 salle de bain privée · 4 personnes maximum", "1 quarto · 2 camas · 1 banheiro privado · máximo 4 pessoas"]
+  ,["1 habitación · 3 camas · 1 baño privado · máximo 6 personas", "1 room · 3 beds · 1 private bathroom · up to 6 guests", "1 camera · 3 letti · 1 bagno privato · massimo 6 persone", "1 chambre · 3 lits · 1 salle de bain privée · 6 personnes maximum", "1 quarto · 3 camas · 1 banheiro privado · máximo 6 pessoas"]
+  ,["Directo por WhatsApp", "Direct on WhatsApp", "Diretto su WhatsApp", "En direct sur WhatsApp", "Direto pelo WhatsApp"]
+  ,["Lo publicamos gratis y te traemos clientes.", "We list it for free and bring you clients.", "Lo pubblichiamo gratis e ti portiamo clienti.", "Nous le publions gratuitement et vous amenons des clients.", "Publicamos grátis e trazemos clientes para você."]
+  ,["También lo publicamos aquí y te traemos inquilinos.", "We list it here too and bring you tenants.", "Lo pubblichiamo anche qui e ti portiamo inquilini.", "Nous le publions aussi ici et vous amenons des locataires.", "Também publicamos aqui e trazemos inquilinos."]
+  ,["Tú mantienes la limpieza y la operación diaria; nosotros traemos las reservas.", "You handle cleaning and daily operations; we bring the bookings.", "Tu ti occupi di pulizia e gestione quotidiana; noi portiamo le prenotazioni.", "Vous gérez le ménage et le quotidien ; nous apportons les réservations.", "Você cuida da limpeza e da operação diária; nós trazemos as reservas."]
+  ,["Según el anuncio: revisa la ficha de cada alojamiento.", "It depends on the listing: check each place's details.", "Dipende dall'annuncio: controlla la scheda di ogni alloggio.", "Selon l'annonce : vérifiez la fiche de chaque logement.", "Depende do anúncio: confira a ficha de cada hospedagem."]
+  ,["¡Hola! ¿Qué quieres rentar o publicar? Escríbeme y te ayudo.", "Hi! What do you want to rent or list? Write to me and I'll help.", "Ciao! Cosa vuoi affittare o pubblicare? Scrivimi e ti aiuto.", "Bonjour ! Que voulez-vous louer ou publier ? Écrivez-moi et je vous aide.", "Olá! O que você quer alugar ou publicar? Escreva e eu ajudo."]
   ];
   var I18N = { en:{}, it:{}, fr:{}, pt:{} };
   I18N_ROWS.forEach(function(row){
@@ -4625,15 +4670,7 @@ body{background:var(--surface)}
     var zonePlaces = [
       { name: 'Boca Chica', zone: 'boca-chica', detail: '3 apartamentos · Residencial Randy' },
       { name: 'Punta Cana', zone: 'punta-cana', detail: '2 apartamentos · Costa Bávaro y Cap Cana' },
-      { name: 'Cap Cana', zone: 'punta-cana', detail: 'Punta Cana · Tanama Lodge, Las Canas' },
-      { name: 'Tanama Lodge', zone: 'punta-cana', detail: 'Cap Cana · Las Canas' },
-      { name: 'Las Canas', zone: 'punta-cana', detail: 'Cap Cana · Tanama Lodge' },
-      { name: 'Costa Bávaro', zone: 'punta-cana', detail: 'Punta Cana · Costa Bávaro' },
-      { name: 'Bávaro', zone: 'punta-cana', detail: 'Punta Cana · Costa Bávaro' },
-      { name: 'Cocotal', zone: 'punta-cana', detail: 'Punta Cana · Costa Bávaro' },
-      { name: 'Barahona', zone: 'barahona', detail: 'Hotel Salamar · 4 tipos de habitación' },
-      { name: 'Playa Saladilla', zone: 'barahona', detail: 'Barahona · Hotel Salamar' },
-      { name: 'Hotel Salamar', zone: 'barahona', detail: 'Playa Saladilla, Barahona' }
+      { name: 'Barahona', zone: 'barahona', detail: 'Hotel Salamar · 4 tipos de habitación' }
     ];
     var zoneAliases = {
       'boca-chica': ['boca chica', 'bocachica', 'residencial randy', 'randy', 'modern stay', 'a103', 'b302', 'a301'],
@@ -4680,10 +4717,10 @@ body{background:var(--surface)}
       /* Hotel Salamar: un anuncio por tipo de habitación, precio directo
          en pesos (Airbnb va en US$ en el detalle). Su disponibilidad la confirma el
          hotel, así que no lleva calendario ni se marca libre. */
-      'sal-sencilla': { zone:'barahona', max:2, normalMax:2, min:1, flat:1300, currency:'RD$', airbnb:26, features:['pool','beach','parking'], occupied:[], confirm:true },
-      'sal-standard': { zone:'barahona', max:2, normalMax:2, min:1, flat:1800, currency:'RD$', airbnb:36, features:['pool','beach','parking'], occupied:[], confirm:true },
-      'sal-doble':    { zone:'barahona', max:4, normalMax:4, min:1, flat:2300, currency:'RD$', airbnb:46, features:['pool','beach','parking'], occupied:[], confirm:true },
-      'sal-triple':   { zone:'barahona', max:6, normalMax:6, min:1, flat:2800, currency:'RD$', airbnb:56, features:['pool','beach','parking'], occupied:[], confirm:true }
+      'sal-sencilla': { zone:'barahona', max:2, normalMax:2, min:1, flat:22, currency:'US$', airbnb:26, features:['pool','beach','parking'], occupied:[], confirm:true },
+      'sal-standard': { zone:'barahona', max:2, normalMax:2, min:1, flat:30, currency:'US$', airbnb:36, features:['pool','beach','parking'], occupied:[], confirm:true },
+      'sal-doble':    { zone:'barahona', max:4, normalMax:4, min:1, flat:38, currency:'US$', airbnb:46, features:['pool','beach','parking'], occupied:[], confirm:true },
+      'sal-triple':   { zone:'barahona', max:6, normalMax:6, min:1, flat:47, currency:'US$', airbnb:56, features:['pool','beach','parking'], occupied:[], confirm:true }
     };
     function tripParse(iso){
       var p = String(iso || '').split('-');
@@ -5819,13 +5856,13 @@ body{background:var(--surface)}
      que el chat cotiza y deja el enlace y el WhatsApp listos sin
      prometer que la habitación está libre. */
   var SAL = {
-    'sal-sencilla': { name:'Habitación Sencilla', price:1300, airbnb:26, max:2, beds:1,
+    'sal-sencilla': { name:'Habitación Sencilla', price:22, airbnb:26, max:2, beds:1,
       note:'una cama, baño privado, abanico, TV y nevera', url:'https://es.airbnb.com/rooms/1845215334136001821' },
-    'sal-standard': { name:'Habitación Standard', price:1800, airbnb:36, max:2, beds:1,
+    'sal-standard': { name:'Habitación Standard', price:30, airbnb:36, max:2, beds:1,
       note:'una cama, baño privado, aire acondicionado, TV y nevera', url:'https://es.airbnb.com/rooms/1845211845977776074' },
-    'sal-doble': { name:'Habitación Doble', price:2300, airbnb:46, max:4, beds:2,
+    'sal-doble': { name:'Habitación Doble', price:38, airbnb:46, max:4, beds:2,
       note:'dos camas, baño privado, aire acondicionado, TV y nevera', url:'https://es.airbnb.com/rooms/1845213698917792014' },
-    'sal-triple': { name:'Habitación Triple', price:2800, airbnb:56, max:6, beds:3,
+    'sal-triple': { name:'Habitación Triple', price:47, airbnb:56, max:6, beds:3,
       note:'tres camas, baño privado, aire acondicionado, TV y nevera', url:'https://es.airbnb.com/rooms/1845214571695420700' }
   };
   var SAL_KEYS = ['sal-sencilla','sal-standard','sal-doble','sal-triple'];
@@ -5847,7 +5884,7 @@ body{background:var(--surface)}
   }
   function salChips(){
     return SAL_KEYS.map(function(k){
-      return { label: SAL[k].name + ' · RD$' + salMoney(SAL[k].price), fn: function(){ salRoom(k, true); } };
+      return { label: SAL[k].name + ' · US$' + salMoney(SAL[k].price), fn: function(){ salRoom(k, true); } };
     }).concat([
       { label:'Otro alojamiento', fn: function(){
           addMsg('Quiero ver otro alojamiento', 'user');
@@ -5862,18 +5899,18 @@ body{background:var(--surface)}
     selectedSAL = 'all'; selectedPC = false; selected = null;
     if (echo) addMsg('Quiero información del Hotel Salamar en Barahona', 'user');
     botSay('El Hotel Salamar queda frente a Playa Saladilla, en Barahona, con piscina y 2 gazebos. Tiene 53 habitaciones y publicamos un anuncio por tipo:\n\n' +
-      '• Sencilla RD$1,300/noche directo · hasta 2 personas · abanico\n' +
-      '• Standard RD$1,800/noche directo · hasta 2 personas · aire acondicionado\n' +
-      '• Doble RD$2,300/noche directo · 2 camas, hasta 4 personas\n' +
-      '• Triple RD$2,800/noche directo · 3 camas, hasta 6 personas\n\n' +
-      'En diciembre estos precios no incluyen desayuno. Por Airbnb el precio es en US$ (26/36/46/56 según la habitación). Todas con baño privado, TV, nevera, WiFi y parqueo. La entrada es a las 12:00 p. m. y la salida a la 1:00 p. m. Elige la habitación o escríbeme tus fechas y cuántos vienen, y te cotizo.', salActions(null, null));
+      '• Sencilla US$22/noche directo · hasta 2 personas · abanico\n' +
+      '• Standard US$30/noche directo · hasta 2 personas · aire acondicionado\n' +
+      '• Doble US$38/noche directo · 2 camas, hasta 4 personas\n' +
+      '• Triple US$47/noche directo · 3 camas, hasta 6 personas\n\n' +
+      'En diciembre estos precios no incluyen desayuno. Por Airbnb el precio es US$26/36/46/56 según la habitación. Todas con baño privado, TV, nevera, WiFi y parqueo. La entrada es a las 12:00 p. m. y la salida a la 1:00 p. m. Elige la habitación o escríbeme tus fechas y cuántos vienen, y te cotizo.', salActions(null, null));
     setChips(salChips());
   }
   function salRoom(key, echo){
     selectedSAL = key; selectedPC = false; selected = null;
     var r = SAL[key];
     if (echo) addMsg('Quiero la ' + r.name.toLowerCase() + ' del Hotel Salamar', 'user');
-    botSay('La ' + r.name.toLowerCase() + ' del Hotel Salamar cuesta RD$' + salMoney(r.price) +
+    botSay('La ' + r.name.toLowerCase() + ' del Hotel Salamar cuesta US$' + salMoney(r.price) +
       ' por noche en reserva directa (en Airbnb, US$' + r.airbnb + ') y recibe hasta ' + r.max + ' personas: ' + r.note +
       ', frente a Playa Saladilla, con piscina, gazebos, WiFi y parqueo. En diciembre este precio no incluye desayuno.\n\n' +
       'Entrada 12:00 p. m. y salida 1:00 p. m. Escríbeme tus fechas —por ejemplo «20 al 22 de diciembre, somos 2»— y te dejo el total y el enlace listos. La disponibilidad te la confirmamos con el hotel.', salActions(key, null));
@@ -5882,7 +5919,7 @@ body{background:var(--surface)}
   function salQuote(key, trip, overCap){
     var r = SAL[key];
     var text = 'Tu estadía en la ' + r.name.toLowerCase() + ' del Hotel Salamar ' + tripSummary(trip) +
-      ' serían RD$' + salMoney(r.price * trip.nights) + ' en total directo: RD$' + salMoney(r.price) + ' por noche × ' +
+      ' serían US$' + salMoney(r.price * trip.nights) + ' en total directo: US$' + salMoney(r.price) + ' por noche × ' +
       trip.nights + (trip.nights === 1 ? ' noche' : ' noches') + '.\n\n' +
       'El hotel tiene 53 habitaciones, así que la disponibilidad de esas fechas te la confirmamos con el hotel antes de reservar. Toca Airbnb para ver el anuncio con tus fechas, o WhatsApp y lo confirmamos contigo.';
     if (trip.checkIn.getMonth() === 11) text += ' En diciembre este precio no incluye desayuno.';
@@ -5903,8 +5940,8 @@ body{background:var(--surface)}
     var k = selectedSAL;
     if (parsed.kind === 'nights') {
       botSay(parsed.nights + (parsed.nights === 1 ? ' noche' : ' noches') + ' en la ' +
-        SAL[k].name.toLowerCase() + ' del Hotel Salamar serían RD$' + salMoney(SAL[k].price * parsed.nights) +
-        ' en total directo: RD$' + salMoney(SAL[k].price) + ' por noche.\n\nEscríbeme tus fechas y te lo dejo listo para confirmar con el hotel.', salActions(k, null));
+        SAL[k].name.toLowerCase() + ' del Hotel Salamar serían US$' + salMoney(SAL[k].price * parsed.nights) +
+        ' en total directo: US$' + salMoney(SAL[k].price) + ' por noche.\n\nEscríbeme tus fechas y te lo dejo listo para confirmar con el hotel.', salActions(k, null));
       setChips(salChips()); return;
     }
     if (parsed.kind === 'range' || parsed.kind === 'single') {
@@ -6812,7 +6849,7 @@ body{background:var(--surface)}
     panel.classList.add('open');
     if (!greeted) {
       greeted = true;
-      botSay('¡Hola! Soy el asistente de Renta Sin Estrés. Te atendemos por esta página y por WhatsApp, ambos canales principales, seas huésped o propietario.\n\nSi buscas estadía, primero elige el apartamento del catálogo, luego cómo reservar —directo o por Airbnb— y solo entonces te doy el precio que pagarás según esa vía. También puedes escribirme tus fechas: «quiero el B302 del 20 al 22 de enero, somos 2».\n\nSi tienes un apartamento para ofrecer, toca «Tengo una propiedad» o escríbelo aquí mismo y te explico el diagnóstico gratis y nuestros términos.\n\nSi buscas apartamento por mes, toca «Busco renta larga» o escríbelo aquí mismo.');
+      botSay('¡Hola! ¿Qué quieres rentar o publicar? Escríbeme y te ayudo.');
       setChips(aptChips());
     }
     setTimeout(function(){ input.focus(); }, 60);
@@ -7049,7 +7086,7 @@ body{background:var(--surface)}
       : tr(' · base de Airbnb, antes de su tarifa') + (+card.dataset.extra ? tr(' · incluye las personas extra') : '');
     box.innerHTML = '<p class="bt-dates">' + dates + '</p>' +
       '<p class="bt-label">' + tr('Total de tu estadía') + '</p>' +
-      '<p class="bt-total"><b>' + (key.indexOf('sal-') === 0 ? 'RD$' : 'US$') + detailMoney(card.dataset.total) + '</b>' + tr(' en total') + ' · ' +
+      '<p class="bt-total"><b>' + (key.indexOf('sal-') === 0 ? 'US$' : 'US$') + detailMoney(card.dataset.total) + '</b>' + tr(' en total') + ' · ' +
       nights + tr(nights === 1 ? ' noche' : ' noches') + caveat + '</p>' +
       '<p class="bt-avail">' + tr((key === 'pc' || key === 'cap' || key.indexOf('sal-') === 0) ? 'Disponibilidad por confirmar por WhatsApp'
         : 'Libre en tus fechas según nuestro calendario') + '</p>';
@@ -7106,7 +7143,7 @@ body{background:var(--surface)}
   });
   Array.prototype.forEach.call(document.querySelectorAll('[data-listing]'), function(card){
     card.addEventListener('click', function(e){
-      if (e.target.closest && e.target.closest('button, [data-airbnb-card]')) return;
+      if (e.target.closest && e.target.closest('button, a')) return;
       e.preventDefault();
       detailLastFocus = card.querySelector('.listing-title a');
       openListingDetail(card.getAttribute('data-listing'));
