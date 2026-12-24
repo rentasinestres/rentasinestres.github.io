@@ -1202,6 +1202,30 @@ section,[id]{scroll-margin-top:178px}
  .search-pill-btn{min-height:52px}
  .chat-launcher{bottom:calc(80px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 }
+
+/* Reescaneo 23 dic 2026: encabezado compacto al bajar, filtros simples y pie completo */
+.search-sticky{transition:padding .22s ease,box-shadow .22s ease}
+.search-sticky .rent-main-btn,.search-sticky .search-pill-btn{transition:min-height .22s ease,padding .22s ease,font-size .22s ease}
+.search-sticky.is-compact{padding:5px 0 7px;box-shadow:0 8px 22px rgba(18,33,26,.10)}
+.search-sticky.is-compact .rent-actions{margin-bottom:5px}
+.search-sticky.is-compact .rent-main-btn{min-height:42px;padding:7px 14px;font-size:1rem}
+.search-sticky.is-compact .search-pill-btn{min-height:44px;padding:7px 18px;font-size:1rem}
+.search-sticky.is-compact .owner-line{display:none}
+.simple-filters{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.simple-filters label{display:grid;gap:4px;font-size:.86rem;font-weight:700;color:var(--muted)}
+.simple-filters select{font:inherit;font-size:.98rem;font-weight:700;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;min-height:46px;padding:9px 34px 9px 15px;cursor:pointer}
+.simple-filters select:focus{outline:2px solid var(--gold-ink);outline-offset:2px}
+.cal-price{font-size:.68rem;letter-spacing:-.02em;white-space:nowrap}
+.footer-meta{flex:1 1 100%;display:flex;gap:8px 22px;flex-wrap:wrap;align-items:center;border-top:1px solid rgba(227,201,143,.3);padding-top:20px;color:#f5efdd}
+.footer-meta p{margin:0}
+@media (max-width:760px){
+  .search-sticky.is-compact .rent-main-btn{min-height:42px;font-size:.98rem}
+  .search-sticky.is-compact .search-pill-btn{min-height:44px}
+  .simple-filters{flex:1 1 100%;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;padding:12px 0 2px}
+  .simple-filters select{width:100%;min-height:44px;padding:8px 24px 8px 11px;font-size:.92rem}
+  .faq-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){.search-sticky,.search-sticky .rent-main-btn,.search-sticky .search-pill-btn{transition:none}}
 </style>
 <script type="application/ld+json">
 {
@@ -1413,6 +1437,17 @@ section,[id]{scroll-margin-top:178px}
           <button type="button" data-feature="beach" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v1.5"/><path d="M3.5 12a8.5 8.5 0 0 1 17 0c-1.7-1.2-3.4-1.2-5.1 0-1.8-1.3-3.6-1.3-5.4 0-1.7-1.2-3.4-1.2-5.1 0-1.4-1-2.8-1.2-1.4 0Z"/><path d="M12 12l-2.5 7.5a2 2 0 0 0 3.8 1.2"/></svg><span>Playa</span></button>
           <button type="button" data-feature="parking" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M9.5 17.5v-11h3.4a3.1 3.1 0 0 1 0 6.2H9.5"/></svg><span>Parqueo</span></button>
       </div>
+      <div class="simple-filters" role="group" aria-label="Filtros simples">
+        <label><span>Destino</span><select id="filterDestination">
+          <option value="">Todos</option><option value="boca-chica">Boca Chica</option><option value="punta-cana">Punta Cana</option><option value="barahona">Barahona</option>
+        </select></label>
+        <label><span>Precio máximo</span><select id="filterPrice">
+          <option value="">Sin límite</option><option value="40">Hasta US$ 40</option><option value="65">Hasta US$ 65</option><option value="120">Hasta US$ 120</option>
+        </select></label>
+        <label><span>Huéspedes</span><select id="filterGuests">
+          <option value="">Cualquiera</option><option value="2">2 o más</option><option value="4">4 o más</option><option value="6">6 o más</option>
+        </select></label>
+      </div>
       <button type="button" class="map-open" id="mapOpenBtn" aria-haspopup="dialog" aria-controls="mapView"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg><span>Ver en el mapa</span></button>
       </div>
         <div class="fav-head" id="favHead" hidden>
@@ -1481,7 +1516,7 @@ section,[id]{scroll-margin-top:178px}
             <h3 class="listing-title"><a href="#a103">Apartamento en Boca Chica · A103</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">Hasta 6 huéspedes · 2 habitaciones · 2.5 baños</p>
-            <p class="listing-total" data-listing-total><b>US$66</b> por noche</p>
+            <p class="listing-total" data-listing-total><b>US$ 66</b> por noche · dom.–jue.</p>
             <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a103" href="https://www.airbnb.com/rooms/1773255759552724708" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="a103"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Boca Chica · A103" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Boca%20Chica%20%C2%B7%20A103.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
@@ -1508,7 +1543,7 @@ section,[id]{scroll-margin-top:178px}
             <h3 class="listing-title"><a href="#b302">Apartamento en Boca Chica · B302</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">Hasta 4 huéspedes · 2 habitaciones · 2.5 baños</p>
-            <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
+            <p class="listing-total" data-listing-total><b>US$ 53</b> por noche · dom.–jue.</p>
             <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="b302" href="https://www.airbnb.com/rooms/1777625529355805770" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="b302"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Boca Chica · B302" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Boca%20Chica%20%C2%B7%20B302.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
@@ -1535,7 +1570,7 @@ section,[id]{scroll-margin-top:178px}
             <h3 class="listing-title"><a href="#a301">Apartamento en Boca Chica · A301</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">Hasta 4 huéspedes · 2 habitaciones · 2.5 baños</p>
-            <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
+            <p class="listing-total" data-listing-total><b>US$ 53</b> por noche · dom.–jue.</p>
             <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a301" href="https://www.airbnb.com/rooms/1777629428289914845" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="a301"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Boca Chica · A301" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Boca%20Chica%20%C2%B7%20A301.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
@@ -1570,7 +1605,7 @@ section,[id]{scroll-margin-top:178px}
             <h3 class="listing-title"><a href="#costa-bavaro">Apartamento en Punta Cana</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 1 baño · máximo 4 personas</p>
-            <p class="listing-total" data-listing-total><b>US$65</b> por noche · mínimo 2 noches · limpieza US$35</p>
+            <p class="listing-total" data-listing-total><b>US$ 65</b> por noche · mínimo 2 noches · limpieza US$35</p>
             <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="pc" href="https://es.airbnb.com/rooms/1844585153792258549" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="pc"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Punta Cana" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Punta%20Cana.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
   
         </article>
@@ -1604,7 +1639,7 @@ section,[id]{scroll-margin-top:178px}
             <h3 class="listing-title"><a href="#tanama-lodge">Apartamento en Cap Cana</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">2 habitaciones · 2 baños · máximo 4 personas</p>
-            <p class="listing-total" data-listing-total><b>US$120</b> por noche · mínimo 2 noches · limpieza US$50</p>
+            <p class="listing-total" data-listing-total><b>US$ 120</b> por noche · mínimo 2 noches · limpieza US$50</p>
             <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="cap" href="https://es.airbnb.com/rooms/1846439605029847989" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="cap"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Cap Cana" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Cap%20Cana.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
@@ -1636,7 +1671,7 @@ section,[id]{scroll-margin-top:178px}
             <h3 class="listing-title"><a href="#salamar-sencilla">Hotel Salamar · Habitación Sencilla</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 1 cama · 1 baño privado · máximo 2 personas</p>
-            <p class="listing-total" data-listing-total><b>US$22</b> por noche · directo</p>
+            <p class="listing-total" data-listing-total><b>US$ 22</b> por noche · directo por WhatsApp · Airbnb US$ 26</p>
             <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-sencilla" href="https://es.airbnb.com/rooms/1845215334136001821" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-sencilla"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-direct listing-wa" data-listing-wa="Hotel Salamar · Habitación Sencilla" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Sencilla.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
@@ -1663,7 +1698,7 @@ section,[id]{scroll-margin-top:178px}
             <h3 class="listing-title"><a href="#salamar-standard">Hotel Salamar · Habitación Standard</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 1 cama · 1 baño privado · máximo 2 personas</p>
-            <p class="listing-total" data-listing-total><b>US$30</b> por noche · directo</p>
+            <p class="listing-total" data-listing-total><b>US$ 30</b> por noche · directo por WhatsApp · Airbnb US$ 36</p>
             <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-standard" href="https://es.airbnb.com/rooms/1845211845977776074" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-standard"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-direct listing-wa" data-listing-wa="Hotel Salamar · Habitación Standard" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Standard.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
@@ -1690,7 +1725,7 @@ section,[id]{scroll-margin-top:178px}
             <h3 class="listing-title"><a href="#salamar-doble">Hotel Salamar · Habitación Doble</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 2 camas · 1 baño privado · máximo 4 personas</p>
-            <p class="listing-total" data-listing-total><b>US$38</b> por noche · directo</p>
+            <p class="listing-total" data-listing-total><b>US$ 38</b> por noche · directo por WhatsApp · Airbnb US$ 46</p>
             <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-doble" href="https://es.airbnb.com/rooms/1845213698917792014" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-doble"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-direct listing-wa" data-listing-wa="Hotel Salamar · Habitación Doble" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Doble.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
@@ -1717,7 +1752,7 @@ section,[id]{scroll-margin-top:178px}
             <h3 class="listing-title"><a href="#salamar-triple">Hotel Salamar · Habitación Triple</a></h3>
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 3 camas · 1 baño privado · máximo 6 personas</p>
-            <p class="listing-total" data-listing-total><b>US$47</b> por noche · directo</p>
+            <p class="listing-total" data-listing-total><b>US$ 47</b> por noche · directo por WhatsApp · Airbnb US$ 56</p>
             <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-triple" href="https://es.airbnb.com/rooms/1845214571695420700" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-triple"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-direct listing-wa" data-listing-wa="Hotel Salamar · Habitación Triple" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Triple.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
@@ -1976,6 +2011,12 @@ section,[id]{scroll-margin-top:178px}
         <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5H8.5"/></svg><h3>¿Y la salida?</h3><p>En Boca Chica a las 11:00 a. m., con una hora extra sin problema; en el Hotel Salamar a la 1:00 p. m.</p></article>
         <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 13V6a2.5 2.5 0 0 1 5 0"/><path d="M12 13V6a2.5 2.5 0 0 1 5 0v1"/><path d="M7 9.5h5"/><path d="M2.5 16.5c1.8-1.4 3.7-1.4 5.5 0s3.7 1.4 5.5 0 3.7-1.4 5.5 0 1.9 1 2.5.6"/><path d="M2.5 20.5c1.8-1.4 3.7-1.4 5.5 0s3.7 1.4 5.5 0 3.7-1.4 5.5 0 1.9 1 2.5.6"/></svg><h3>¿Hay piscina?</h3><p>Según el anuncio: revisa la ficha de cada alojamiento.</p></article>
         <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="17" rx="3"/><path d="M9.5 17.5v-11h3.4a3.1 3.1 0 0 1 0 6.2H9.5"/></svg><h3>¿Hay parqueo?</h3><p>Según el anuncio: revisa la ficha de cada alojamiento.</p></article>
+        <article><h3>¿Cómo pago?</h3><p>Por Airbnb pagas en Airbnb. En reserva directa apartas con US$ 50 y pagas el resto a la llegada, antes de recibir las llaves.</p></article>
+        <article><h3>¿Puedo cancelar?</h3><p>En Airbnb rige la política del anuncio. En reserva directa, con 3 días o más te devolvemos el anticipo o cambiamos la fecha; con menos de 3 días se pierde.</p></article>
+        <article><h3>¿Piden depósito?</h3><p>En Boca Chica no pedimos depósito por daños. El anticipo directo es de US$ 50. En carros y yates, el depósito se confirma antes de pagar.</p></article>
+        <article><h3>¿Aceptan mascotas?</h3><p>En Boca Chica y Punta Cana no. En los demás alojamientos, confírmalo en la ficha o por WhatsApp antes de reservar.</p></article>
+        <article><h3>¿Hay Wi-Fi?</h3><p>Sí en Boca Chica, Punta Cana y Hotel Salamar. En cada ficha puedes ver los servicios incluidos.</p></article>
+        <article><h3>¿Tienen traslado al aeropuerto?</h3><p>En Boca Chica cuesta US$ 20 por trayecto. Para otras zonas, cotízalo por WhatsApp con tu fecha y hora.</p></article>
       </div>
     </div>
   </section>
@@ -2029,6 +2070,10 @@ section,[id]{scroll-margin-top:178px}
       <p>Boca Chica, República Dominicana · Rentas cortas y a largo plazo</p>
     </div>
     <p>Tu propiedad rentando. Tu estadía, sin estrés.</p>
+    <div class="footer-meta">
+      <p>© 2026 Renta Sin Estrés</p>
+      <p>Atención por WhatsApp todos los días · 7:00 a. m.–10:00 p. m.</p>
+    </div>
     <div class="footer-legal">
       <nav aria-label="Información legal">
         <a href="#terminos">Términos</a>
@@ -2139,7 +2184,7 @@ section,[id]{scroll-margin-top:178px}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>US$66</b><span> por noche · dom.–jue.</span></p>
+            <p class="booking-price"><b>US$ 66</b><span> por noche · dom.–jue.</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Estadía mínima de 2 noches</p>
               <p class="booking-line">Entrada 3:00 p. m. · Salida 11:00 a. m.</p>
@@ -2230,7 +2275,7 @@ section,[id]{scroll-margin-top:178px}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>US$53</b><span> por noche · dom.–jue.</span></p>
+            <p class="booking-price"><b>US$ 53</b><span> por noche · dom.–jue.</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Estadía mínima de 2 noches</p>
               <p class="booking-line">Entrada 3:00 p. m. · Salida 11:00 a. m.</p>
@@ -2321,7 +2366,7 @@ section,[id]{scroll-margin-top:178px}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>US$53</b><span> por noche · dom.–jue.</span></p>
+            <p class="booking-price"><b>US$ 53</b><span> por noche · dom.–jue.</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Estadía mínima de 2 noches</p>
               <p class="booking-line">Entrada 3:00 p. m. · Salida 11:00 a. m.</p>
@@ -2396,7 +2441,7 @@ section,[id]{scroll-margin-top:178px}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>US$65</b><span> por noche</span></p>
+            <p class="booking-price"><b>US$ 65</b><span> por noche</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Estadía mínima de 2 noches</p>
               <p class="booking-line">Limpieza US$35 · una sola vez por estadía</p>
@@ -2474,7 +2519,7 @@ section,[id]{scroll-margin-top:178px}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>US$120</b><span> por noche</span></p>
+            <p class="booking-price"><b>US$ 120</b><span> por noche</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Estadía mínima de 2 noches</p>
               <p class="booking-line">Limpieza US$50 · una sola vez por estadía</p>
@@ -2550,7 +2595,7 @@ section,[id]{scroll-margin-top:178px}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>US$22</b><span> por noche · directo</span></p>
+            <p class="booking-price"><b>US$ 22</b><span> por noche · directo por WhatsApp · Airbnb US$ 26</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Entrada 12:00 p. m. · salida 1:00 p. m.</p>
               <p class="booking-line">Piscina y gazebos del hotel</p>
@@ -2626,7 +2671,7 @@ section,[id]{scroll-margin-top:178px}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>US$30</b><span> por noche · directo</span></p>
+            <p class="booking-price"><b>US$ 30</b><span> por noche · directo por WhatsApp · Airbnb US$ 36</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Entrada 12:00 p. m. · salida 1:00 p. m.</p>
               <p class="booking-line">Piscina y gazebos del hotel</p>
@@ -2702,7 +2747,7 @@ section,[id]{scroll-margin-top:178px}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>US$38</b><span> por noche · directo</span></p>
+            <p class="booking-price"><b>US$ 38</b><span> por noche · directo por WhatsApp · Airbnb US$ 46</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Entrada 12:00 p. m. · salida 1:00 p. m.</p>
               <p class="booking-line">Piscina y gazebos del hotel</p>
@@ -2778,7 +2823,7 @@ section,[id]{scroll-margin-top:178px}
             </div>
           </div>
           <aside class="booking-card" data-booking>
-            <p class="booking-price"><b>US$47</b><span> por noche · directo</span></p>
+            <p class="booking-price"><b>US$ 47</b><span> por noche · directo por WhatsApp · Airbnb US$ 56</span></p>
             <div class="booking-trip" data-booking-trip hidden></div>
               <p class="booking-line">Entrada 12:00 p. m. · salida 1:00 p. m.</p>
               <p class="booking-line">Piscina y gazebos del hotel</p>
@@ -4459,6 +4504,65 @@ section,[id]{scroll-margin-top:178px}
   ,["Ver total y reservar · Punta Cana", "See total and book · Punta Cana", "Vedi totale e prenota · Punta Cana", "Voir le total et réserver · Punta Cana", "Ver total e reservar · Punta Cana"]
   ,["Ver total y reservar · Cap Cana", "See total and book · Cap Cana", "Vedi totale e prenota · Cap Cana", "Voir le total et réserver · Cap Cana", "Ver total e reservar · Cap Cana"]
   ,["La salida debe ser después de la llegada. Elige tus fechas y te genero el enlace listo para pagar.", "Check-out must be after check-in. Pick your dates and I will generate the link ready to pay.", "La partenza deve essere dopo l'arrivo. Scegli le date e genero il link pronto per pagare.", "Le départ doit être après l'arrivée. Choisissez vos dates et je générerai le lien prêt à payer.", "A saída deve ser depois da chegada. Escolha suas datas e gero o link pronto para pagar."]
+  ,["Filtros simples", "Simple filters", "Filtri semplici", "Filtres simples", "Filtros simples"]
+  ,["Destino", "Destination", "Destinazione", "Destination", "Destino"]
+  ,["Precio máximo", "Maximum price", "Prezzo massimo", "Prix maximum", "Preço máximo"]
+  ,["Sin límite", "No limit", "Senza limite", "Sans limite", "Sem limite"]
+  ,["Hasta US$ 40", "Up to US$ 40", "Fino a US$ 40", "Jusqu'à US$ 40", "Até US$ 40"]
+  ,["Hasta US$ 65", "Up to US$ 65", "Fino a US$ 65", "Jusqu'à US$ 65", "Até US$ 65"]
+  ,["Hasta US$ 120", "Up to US$ 120", "Fino a US$ 120", "Jusqu'à US$ 120", "Até US$ 120"]
+  ,["Cualquiera", "Any", "Qualsiasi", "Peu importe", "Qualquer"]
+  ,["2 o más", "2 or more", "2 o più", "2 ou plus", "2 ou mais"]
+  ,["4 o más", "4 or more", "4 o più", "4 ou plus", "4 ou mais"]
+  ,["6 o más", "6 or more", "6 o più", "6 ou plus", "6 ou mais"]
+  ,["¿Cómo pago?", "How do I pay?", "Come pago?", "Comment payer ?", "Como pago?"]
+  ,["Por Airbnb pagas en Airbnb. En reserva directa apartas con US$ 50 y pagas el resto a la llegada, antes de recibir las llaves.", "On Airbnb, you pay on Airbnb. For a direct booking, you hold your dates with US$ 50 and pay the rest on arrival, before receiving the keys.", "Su Airbnb paghi su Airbnb. In prenotazione diretta blocchi le date con US$ 50 e paghi il resto all'arrivo, prima di ricevere le chiavi.", "Sur Airbnb, vous payez sur Airbnb. En réservation directe, vous bloquez vos dates avec US$ 50 et payez le reste à l'arrivée, avant de recevoir les clés.", "No Airbnb, você paga no Airbnb. Na reserva direta, você garante as datas com US$ 50 e paga o restante na chegada, antes de receber as chaves."]
+  ,["¿Puedo cancelar?", "Can I cancel?", "Posso cancellare?", "Puis-je annuler ?", "Posso cancelar?"]
+  ,["En Airbnb rige la política del anuncio. En reserva directa, con 3 días o más te devolvemos el anticipo o cambiamos la fecha; con menos de 3 días se pierde.", "On Airbnb, the listing policy applies. For direct bookings, with 3 days or more we refund the deposit or change the date; with less than 3 days, it is lost.", "Su Airbnb vale la politica dell'annuncio. In prenotazione diretta, con 3 giorni o più rimborsiamo l'acconto o cambiamo la data; con meno di 3 giorni si perde.", "Sur Airbnb, la politique de l'annonce s'applique. En réservation directe, à 3 jours ou plus nous remboursons l'acompte ou changeons la date ; à moins de 3 jours, il est perdu.", "No Airbnb, vale a política do anúncio. Na reserva direta, com 3 dias ou mais devolvemos o sinal ou mudamos a data; com menos de 3 dias, ele é perdido."]
+  ,["¿Piden depósito?", "Is there a deposit?", "È richiesto un deposito?", "Un dépôt est-il demandé ?", "Pedem depósito?"]
+  ,["En Boca Chica no pedimos depósito por daños. El anticipo directo es de US$ 50. En carros y yates, el depósito se confirma antes de pagar.", "In Boca Chica we do not ask for a damage deposit. The direct-booking deposit is US$ 50. For cars and yachts, the deposit is confirmed before payment.", "A Boca Chica non chiediamo un deposito per danni. L'acconto diretto è di US$ 50. Per auto e yacht, il deposito viene confermato prima del pagamento.", "À Boca Chica, nous ne demandons pas de dépôt pour dommages. L'acompte direct est de US$ 50. Pour les voitures et les yachts, le dépôt est confirmé avant le paiement.", "Em Boca Chica não pedimos depósito por danos. O sinal direto é de US$ 50. Em carros e iates, o depósito é confirmado antes do pagamento."]
+  ,["¿Aceptan mascotas?", "Are pets allowed?", "Sono ammessi animali?", "Les animaux sont-ils acceptés ?", "Aceitam animais de estimação?"]
+  ,["En Boca Chica y Punta Cana no. En los demás alojamientos, confírmalo en la ficha o por WhatsApp antes de reservar.", "Not in Boca Chica or Punta Cana. For other places, check the listing or confirm on WhatsApp before booking.", "Non a Boca Chica né a Punta Cana. Per gli altri alloggi, controlla la scheda o conferma su WhatsApp prima di prenotare.", "Non à Boca Chica ni à Punta Cana. Pour les autres logements, vérifiez la fiche ou confirmez sur WhatsApp avant de réserver.", "Não em Boca Chica nem em Punta Cana. Nas outras hospedagens, confira a ficha ou confirme pelo WhatsApp antes de reservar."]
+  ,["¿Hay Wi-Fi?", "Is there Wi-Fi?", "C'è il Wi-Fi?", "Y a-t-il le Wi-Fi ?", "Tem Wi-Fi?"]
+  ,["Sí en Boca Chica, Punta Cana y Hotel Salamar. En cada ficha puedes ver los servicios incluidos.", "Yes in Boca Chica, Punta Cana and Hotel Salamar. Each listing shows the included amenities.", "Sì a Boca Chica, Punta Cana e Hotel Salamar. Ogni scheda mostra i servizi inclusi.", "Oui à Boca Chica, Punta Cana et à l'Hotel Salamar. Chaque fiche indique les équipements inclus.", "Sim em Boca Chica, Punta Cana e Hotel Salamar. Cada ficha mostra os serviços incluídos."]
+  ,["¿Tienen traslado al aeropuerto?", "Do you offer airport transfers?", "Offrite il trasferimento in aeroporto?", "Proposez-vous un transfert à l'aéroport ?", "Vocês têm traslado para o aeroporto?"]
+  ,["En Boca Chica cuesta US$ 20 por trayecto. Para otras zonas, cotízalo por WhatsApp con tu fecha y hora.", "In Boca Chica it costs US$ 20 each way. For other areas, ask for a quote on WhatsApp with your date and time.", "A Boca Chica costa US$ 20 a tratta. Per altre zone, chiedi un preventivo su WhatsApp con data e ora.", "À Boca Chica, cela coûte US$ 20 par trajet. Pour d'autres zones, demandez un devis sur WhatsApp avec votre date et votre heure.", "Em Boca Chica custa US$ 20 por trecho. Para outras regiões, peça uma cotação pelo WhatsApp com data e hora."]
+  ,["Atención por WhatsApp todos los días · 7:00 a. m.–10:00 p. m.", "WhatsApp support every day · 7:00 a.m.–10:00 p.m.", "Assistenza WhatsApp tutti i giorni · 7:00–22:00", "Assistance WhatsApp tous les jours · 7 h–22 h", "Atendimento pelo WhatsApp todos os dias · 7h–22h"]
+  ,[" · directo por WhatsApp · Airbnb US$ ", " · direct on WhatsApp · Airbnb US$ ", " · diretto su WhatsApp · Airbnb US$ ", " · en direct sur WhatsApp · Airbnb US$ ", " · direto pelo WhatsApp · Airbnb US$ "]
+  ,[" · mínimo 2 noches · limpieza US$", " · 2-night minimum · cleaning fee US$", " · minimo 2 notti · pulizia US$", " · 2 nuits minimum · ménage US$", " · mínimo 2 noites · limpeza US$"]
+  ,["Hasta US$ ","Up to US$ ","Fino a US$ ","Jusqu'à US$ ","Até US$ "],
+  ,[" o más"," or more"," o più"," ou plus"," ou mais"],
+  ,["Resumen: ", "Summary: ", "Riepilogo: ", "Résumé : ", "Resumo: "]
+  ,["Baño", "Bathroom", "Bagno", "Salle de bain", "Banheiro"]
+  ,["Piscina de noche", "Pool at night", "Piscina di notte", "Piscine de nuit", "Piscina à noite"]
+  ,["Apartamento en Cap Cana", "Apartment in Cap Cana", "Appartamento a Cap Cana", "Appartement à Cap Cana", "Apartamento em Cap Cana"]
+  ,["Apartamento con piscina en Tanama Lodge", "Apartment with a pool at Tanama Lodge", "Appartamento con piscina a Tanama Lodge", "Appartement avec piscine à Tanama Lodge", "Apartamento com piscina no Tanama Lodge"]
+  ,["Hasta 4 huéspedes · piscina · Tanama Lodge, Las Canas", "Up to 4 guests · pool · Tanama Lodge, Las Canas", "Fino a 4 ospiti · piscina · Tanama Lodge, Las Canas", "Jusqu'à 4 voyageurs · piscine · Tanama Lodge, Las Canas", "Até 4 hóspedes · piscina · Tanama Lodge, Las Canas"]
+  ,["En Tanama Lodge, Las Canas, Cap Cana. Apartamento de 2 habitaciones y 2 baños para hasta 4 personas: dormitorio principal con cama queen y segundo dormitorio con dos camas twin, sala, cocina y comedor, con piscina en el residencial. Estadía mínima de 2 noches.", "At Tanama Lodge, Las Canas, Cap Cana. A 2-bedroom, 2-bathroom apartment for up to 4 guests: main bedroom with a queen bed and second bedroom with two twin beds, living room, kitchen and dining area, with a pool in the complex. Minimum stay: 2 nights.", "A Tanama Lodge, Las Canas, Cap Cana. Appartamento con 2 camere e 2 bagni per un massimo di 4 ospiti: camera principale con letto queen e seconda camera con due letti singoli, soggiorno, cucina e sala da pranzo, con piscina nel complesso. Soggiorno minimo: 2 notti.", "À Tanama Lodge, Las Canas, Cap Cana. Appartement de 2 chambres et 2 salles de bain pour 4 voyageurs maximum : chambre principale avec lit queen et deuxième chambre avec deux lits jumeaux, salon, cuisine et coin repas, avec piscine dans la résidence. Séjour minimum : 2 nuits.", "No Tanama Lodge, Las Canas, Cap Cana. Apartamento de 2 quartos e 2 banheiros para até 4 hóspedes: quarto principal com cama queen e segundo quarto com duas camas twin, sala, cozinha e área de jantar, com piscina no condomínio. Estadia mínima: 2 noites."]
+  ,["TV en la sala", "TV in the living room", "TV in soggiorno", "TV dans le salon", "TV na sala"]
+  ,["Con 2 noches, el total estimado es US$290: US$120 por noche más US$50 de limpieza, una sola vez. En Airbnb tiene precio de lanzamiento: 20% de descuento en las primeras reservas, 10% en estadías de 3+ noches y de último minuto, y 5% por reserva adelantada. Por Airbnb, el total final lo confirma Airbnb; por WhatsApp te confirmamos la disponibilidad y el total.", "For 2 nights, the estimated total is US$ 290: US$ 120 per night plus a one-time US$ 50 cleaning fee. On Airbnb it has launch pricing: 20% off the first bookings, 10% off stays of 3+ nights and last-minute stays, and 5% off early bookings. On Airbnb, Airbnb confirms the final total; on WhatsApp we confirm availability and the total.", "Per 2 notti, il totale stimato è US$ 290: US$ 120 a notte più US$ 50 di pulizia, una sola volta. Su Airbnb ha un prezzo di lancio: 20% di sconto sulle prime prenotazioni, 10% su soggiorni di 3+ notti e last minute, e 5% per prenotazione anticipata. Su Airbnb, il totale finale lo conferma Airbnb; su WhatsApp confermiamo disponibilità e totale.", "Pour 2 nuits, le total estimé est de US$ 290 : US$ 120 par nuit plus US$ 50 de ménage, une seule fois. Sur Airbnb, prix de lancement : 20 % de réduction sur les premières réservations, 10 % sur les séjours de 3 nuits et plus et de dernière minute, et 5 % pour réservation anticipée. Sur Airbnb, le total final est confirmé par Airbnb ; sur WhatsApp, nous confirmons la disponibilité et le total.", "Para 2 noites, o total estimado é US$ 290: US$ 120 por noite mais US$ 50 de limpeza, uma única vez. No Airbnb tem preço de lançamento: 20% de desconto nas primeiras reservas, 10% em estadias de 3+ noites e de última hora, e 5% por reserva antecipada. No Airbnb, o total final é confirmado pelo Airbnb; pelo WhatsApp confirmamos disponibilidade e total."]
+  ,["La dirección exacta te la compartimos al confirmar tu reserva.", "We share the exact address once your booking is confirmed.", "Condividiamo l'indirizzo esatto alla conferma della prenotazione.", "Nous partageons l'adresse exacte une fois votre réservation confirmée.", "Compartilhamos o endereço exato ao confirmar sua reserva."]
+  ,["Limpieza US$50 · una sola vez por estadía", "Cleaning fee US$ 50 · one time per stay", "Pulizia US$ 50 · una sola volta per soggiorno", "Ménage US$ 50 · une seule fois par séjour", "Limpeza US$ 50 · uma única vez por estadia"]
+  ,["Comedor y cocina del apartamento en Tanama Lodge, Cap Cana", "Dining area and kitchen of the apartment at Tanama Lodge, Cap Cana", "Sala da pranzo e cucina dell'appartamento a Tanama Lodge, Cap Cana", "Coin repas et cuisine de l'appartement à Tanama Lodge, Cap Cana", "Área de jantar e cozinha do apartamento no Tanama Lodge, Cap Cana"]
+  ,["Sala con TV del apartamento en Tanama Lodge, Cap Cana", "Living room with TV in the apartment at Tanama Lodge, Cap Cana", "Soggiorno con TV dell'appartamento a Tanama Lodge, Cap Cana", "Salon avec TV de l'appartement à Tanama Lodge, Cap Cana", "Sala com TV do apartamento no Tanama Lodge, Cap Cana"]
+  ,["Dormitorio con dos camas twin en Tanama Lodge, Cap Cana", "Bedroom with two twin beds at Tanama Lodge, Cap Cana", "Camera con due letti singoli a Tanama Lodge, Cap Cana", "Chambre avec deux lits jumeaux à Tanama Lodge, Cap Cana", "Quarto com duas camas twin no Tanama Lodge, Cap Cana"]
+  ,["Baño de azulejo azul en Tanama Lodge, Cap Cana", "Blue-tile bathroom at Tanama Lodge, Cap Cana", "Bagno con piastrelle blu a Tanama Lodge, Cap Cana", "Salle de bain en carrelage bleu à Tanama Lodge, Cap Cana", "Banheiro de azulejo azul no Tanama Lodge, Cap Cana"]
+  ,["Dormitorio twin visto desde la puerta en Tanama Lodge, Cap Cana", "Twin bedroom seen from the doorway at Tanama Lodge, Cap Cana", "Camera doppia vista dalla porta a Tanama Lodge, Cap Cana", "Chambre twin vue depuis la porte à Tanama Lodge, Cap Cana", "Quarto twin visto da porta no Tanama Lodge, Cap Cana"]
+  ,["Dormitorio principal con cama queen en Tanama Lodge, Cap Cana", "Main bedroom with queen bed at Tanama Lodge, Cap Cana", "Camera principale con letto queen a Tanama Lodge, Cap Cana", "Chambre principale avec lit queen à Tanama Lodge, Cap Cana", "Quarto principal com cama queen no Tanama Lodge, Cap Cana"]
+  ,["Dormitorio con aire acondicionado en Tanama Lodge, Cap Cana", "Air-conditioned bedroom at Tanama Lodge, Cap Cana", "Camera con aria condizionata a Tanama Lodge, Cap Cana", "Chambre climatisée à Tanama Lodge, Cap Cana", "Quarto com ar-condicionado no Tanama Lodge, Cap Cana"]
+  ,["Baño del apartamento en Tanama Lodge, Cap Cana", "Bathroom of the apartment at Tanama Lodge, Cap Cana", "Bagno dell'appartamento a Tanama Lodge, Cap Cana", "Salle de bain de l'appartement à Tanama Lodge, Cap Cana", "Banheiro do apartamento no Tanama Lodge, Cap Cana"]
+  ,["Dormitorio principal con escritorio en Tanama Lodge, Cap Cana", "Main bedroom with desk at Tanama Lodge, Cap Cana", "Camera principale con scrivania a Tanama Lodge, Cap Cana", "Chambre principale avec bureau à Tanama Lodge, Cap Cana", "Quarto principal com escrivaninha no Tanama Lodge, Cap Cana"]
+  ,["Otra vista del dormitorio principal en Tanama Lodge, Cap Cana", "Another view of the main bedroom at Tanama Lodge, Cap Cana", "Un'altra vista della camera principale a Tanama Lodge, Cap Cana", "Autre vue de la chambre principale à Tanama Lodge, Cap Cana", "Outra vista do quarto principal no Tanama Lodge, Cap Cana"]
+  ,["Piscina de noche en Tanama Lodge, Cap Cana", "Pool at night at Tanama Lodge, Cap Cana", "Piscina di notte a Tanama Lodge, Cap Cana", "Piscine de nuit à Tanama Lodge, Cap Cana", "Piscina à noite no Tanama Lodge, Cap Cana"]
+  ,["Piscina de noche, vista frontal, en Tanama Lodge, Cap Cana", "Pool at night, front view, at Tanama Lodge, Cap Cana", "Piscina di notte, vista frontale, a Tanama Lodge, Cap Cana", "Piscine de nuit, vue de face, à Tanama Lodge, Cap Cana", "Piscina à noite, vista frontal, no Tanama Lodge, Cap Cana"]
+  ,["Foto anterior del apartamento en Cap Cana", "Previous photo of the apartment in Cap Cana", "Foto precedente dell'appartamento a Cap Cana", "Photo précédente de l'appartement à Cap Cana", "Foto anterior do apartamento em Cap Cana"]
+  ,["Foto siguiente del apartamento en Cap Cana", "Next photo of the apartment in Cap Cana", "Foto successiva dell'appartamento a Cap Cana", "Photo suivante de l'appartement à Cap Cana", "Próxima foto do apartamento em Cap Cana"]
+  ,["del apartamento en Naco", "of the apartment in Naco", "dell'appartamento a Naco", "de l'appartement à Naco", "do apartamento no Naco"]
+  ,["Área de ventanales con vista", "Window area with a view", "Area vetrata con vista", "Espace vitré avec vue", "Área de janelas com vista"]
+  ,["Habitación principal amueblada", "Furnished main bedroom", "Camera principale arredata", "Chambre principale meublée", "Quarto principal mobiliado"]
+  ,["Baño principal con ducha de cristal", "Main bathroom with glass shower", "Bagno principale con doccia in vetro", "Salle de bain principale avec douche vitrée", "Banheiro principal com chuveiro de vidro"]
+  ,["Entrada y parqueo del edificio", "Building entrance and parking", "Ingresso e parcheggio dell'edificio", "Entrée et parking de l'immeuble", "Entrada e estacionamento do prédio"]
+  ,[": si no te traemos reservas, no pagas nada. Si un día quieres parar, paras — tu propiedad sigue siendo tuya, siempre.", ": if we do not bring you bookings, you pay nothing. If one day you want to stop, you stop — your property remains yours, always.", ": se non ti portiamo prenotazioni, non paghi nulla. Se un giorno vuoi fermarti, ti fermi — la tua proprietà resta tua, sempre.", ": si nous ne vous apportons pas de réservations, vous ne payez rien. Si un jour vous voulez arrêter, vous arrêtez — votre bien reste le vôtre, toujours.", ": se não trouxermos reservas, você não paga nada. Se um dia quiser parar, para — sua propriedade continua sendo sua, sempre."]
   ];
   var I18N = { en:{}, it:{}, fr:{}, pt:{} };
   I18N_ROWS.forEach(function(row){
@@ -4771,6 +4875,10 @@ section,[id]{scroll-margin-top:178px}
        etiqueta de resultados lo dice en vez de dejar la duda. Las
        estrellas salen únicamente donde hay reseñas reales. */
     var activeFeature = null, favOnly = false;
+    var simpleDest = '', simplePrice = 0, simpleGuests = 0;
+    var filterDestEl = document.getElementById('filterDestination');
+    var filterPriceEl = document.getElementById('filterPrice');
+    var filterGuestsEl = document.getElementById('filterGuests');
     var FEATURE_LABELS = { pool:'Piscina', beach:'Playa', parking:'Parqueo' };
     function ratingHTML(data){
       if (!data.rating) return '';
@@ -4838,6 +4946,9 @@ section,[id]{scroll-margin-top:178px}
         var hide = false;
         if (favOnly) hide = !isFav(el);
         else if (activeFeature && (data.features || []).indexOf(activeFeature) === -1) hide = true;
+        if (!favOnly && simpleDest && data.zone !== simpleDest) hide = true;
+        if (!favOnly && simplePrice && (data.flat || data.base) > simplePrice) hide = true;
+        if (!favOnly && simpleGuests && data.max < simpleGuests) hide = true;
         if (!favOnly && tripState) {
           if (tripState.guests && tripState.guests > data.max) hide = true;
           if (tripState.nights && tripState.nights < data.min) hide = true;
@@ -4846,8 +4957,8 @@ section,[id]{scroll-margin-top:178px}
           })) hide = true;
         }
         el.hidden = hide;
-        if (!hide && (favOnly || zoneState.mode === 'all' ||
-            (zoneState.mode === 'zone' && zoneState.zone === data.zone))) count++;
+        if (!hide && (favOnly || ((zoneState.mode === 'all' || (zoneState.mode === 'zone' && zoneState.zone === data.zone)) &&
+            (!simpleDest || simpleDest === data.zone)))) count++;
         var totalEl = el.querySelector('[data-listing-total]');
         var availEl = el.querySelector('[data-listing-availability]');
         var withDates = !!(tripState && tripState.nights);
@@ -4867,12 +4978,12 @@ section,[id]{scroll-margin-top:178px}
             el.dataset.checkIn = tripISO(tripState.checkIn);
             el.dataset.checkOut = tripISO(tripState.checkOut);
             el.dataset.guests = tripState.guests || '';
-            totalEl.innerHTML = '<b class="total-amount">' + (data.currency || 'US$') + tripMoney(sum.total) + '</b>' + tr(' en total') + (data.currency ? tr(' directo') : '') + ' · ' +
+            totalEl.innerHTML = '<b class="total-amount">US$ ' + tripMoney(sum.total) + '</b>' + tr(' en total') + (data.airbnb ? tr(' · directo por WhatsApp · Airbnb US$ ') + data.airbnb : '') + ' · ' +
               nights + tr(nights === 1 ? ' noche' : ' noches') + ratingHTML(data);
           } else {
             delete el.dataset.checkIn; delete el.dataset.checkOut; delete el.dataset.guests;
-            totalEl.innerHTML = '<b>' + (data.currency || 'US$') + tripMoney(data.flat || data.base) + '</b>' + tr(' por noche') +
-              (data.currency ? tr(' · directo') : '') +
+            totalEl.innerHTML = '<b>US$ ' + tripMoney(data.flat || data.base) + '</b>' + tr(' por noche') +
+              (data.airbnb ? tr(' · directo por WhatsApp · Airbnb US$ ') + data.airbnb : '') +
               (data.cleaning ? tr(' · mínimo 2 noches · limpieza US$') + data.cleaning : '') + ratingHTML(data);
           }
         }
@@ -4884,7 +4995,7 @@ section,[id]{scroll-margin-top:178px}
         }
       });
       var filterEmptyEl = document.getElementById('filterEmpty');
-      var filterMiss = !favOnly && !!activeFeature && zoneState.mode !== 'none' && count === 0;
+      var filterMiss = !favOnly && !!(activeFeature || simpleDest || simplePrice || simpleGuests) && zoneState.mode !== 'none' && count === 0;
       if (filterEmptyEl) filterEmptyEl.hidden = !filterMiss;
       if (filterMiss) zoneStatus.hidden = true;
       if (tripEmptyEl) tripEmptyEl.hidden = !(!favOnly && !filterMiss && tripState && zoneState.mode !== 'none' && count === 0);
@@ -4903,17 +5014,21 @@ section,[id]{scroll-margin-top:178px}
       }
       /* Un bloque sin tarjetas visibles no deja su título huérfano. */
       zoneBlocks.forEach(function(block){
-        var allowed = favOnly || zoneState.mode === 'all' ||
-          (zoneState.mode === 'zone' && block.getAttribute('data-zone-block') === zoneState.zone);
+        var allowed = favOnly || ((zoneState.mode === 'all' ||
+          (zoneState.mode === 'zone' && block.getAttribute('data-zone-block') === zoneState.zone)) &&
+          (!simpleDest || simpleDest === block.getAttribute('data-zone-block')));
         var visible = Array.prototype.some.call(block.querySelectorAll('[data-listing]'),
           function(el){ return !el.hidden; });
         block.hidden = !(allowed && visible);
       });
       renderFilterButtons();
-      if (!favOnly && (tripState || activeFeature) && zoneState.mode !== 'none' && count) {
+      if (!favOnly && (tripState || activeFeature || simpleDest || simplePrice || simpleGuests) && zoneState.mode !== 'none' && count) {
         zoneStatus.hidden = false;
         var text = count + tr(count === 1 ? ' alojamiento' : ' alojamientos');
         if (activeFeature) text += ' · ' + tr(FEATURE_LABELS[activeFeature]);
+        if (simpleDest) text += ' · ' + zoneNames[simpleDest];
+        if (simplePrice) text += ' · ' + tr('Hasta US$ ') + simplePrice;
+        if (simpleGuests) text += ' · ' + simpleGuests + tr(' o más');
         if (zoneState.mode === 'zone') text += ' · ' + zoneNames[zoneState.zone];
         if (tripState && tripState.nights) {
           text += ' · ' + fmtDateToken(tripISO(tripState.checkIn), false) + ' – ' +
@@ -4961,6 +5076,7 @@ section,[id]{scroll-margin-top:178px}
     }
 
     function zoneRender(){
+      if (filterDestEl) filterDestEl.value = simpleDest || (zoneState.mode === 'zone' ? zoneState.zone : '');
       zoneBlocks.forEach(function(block){
         block.hidden = !(zoneState.mode === 'all' ||
           (zoneState.mode === 'zone' && block.getAttribute('data-zone-block') === zoneState.zone));
@@ -5243,6 +5359,23 @@ section,[id]{scroll-margin-top:178px}
         zoneRender();
       });
     });
+    [[filterDestEl, function(v){ simpleDest = v; }],
+     [filterPriceEl, function(v){ simplePrice = parseInt(v, 10) || 0; }],
+     [filterGuestsEl, function(v){ simpleGuests = parseInt(v, 10) || 0; }]].forEach(function(pair){
+      if (!pair[0]) return;
+      pair[0].addEventListener('change', function(){
+        pair[1](pair[0].value);
+        favOnly = false;
+        if (pair[0] === filterDestEl && simpleDest) {
+          zoneState = { mode: 'zone', zone: simpleDest, query: '', searched: true };
+        } else if (pair[0] === filterDestEl && !simpleDest && zoneState.mode === 'zone') {
+          zoneState = { mode: 'all', zone: null, query: '', searched: true };
+        }
+        zoneRender();
+        var el = document.getElementById('apartamentos');
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
     var navExplore = document.getElementById('navExplore');
     var navFavs = document.getElementById('navFavs');
     if (navExplore) navExplore.addEventListener('click', function(){ goExplore(true); });
@@ -5263,6 +5396,10 @@ section,[id]{scroll-margin-top:178px}
       if (guestsEl) guestsEl.value = '';
       tripState = null;
       activeFeature = null;
+      simpleDest = ''; simplePrice = 0; simpleGuests = 0;
+      if (filterDestEl) filterDestEl.value = '';
+      if (filterPriceEl) filterPriceEl.value = '';
+      if (filterGuestsEl) filterGuestsEl.value = '';
       favOnly = false;
       searchErrorMsg = '';
       zoneCloseSuggestions();
@@ -5703,7 +5840,7 @@ section,[id]{scroll-margin-top:178px}
     var overlaps = occupiedOverlap(key, trip.checkIn, trip.checkOut);
     if (overlaps.length) { sendUnavailable(key, overlaps); return; }
     var q = directTotal(key, apt, trip);
-    var text = 'Elegiste reserva directa. Tu precio directo para el ' + apt.name + ' ' + tripSummary(trip) + ' es US$' + q.total + ' en total estimado';
+    var text = 'Resumen: ' + apt.name + ', ' + tripSummary(trip) + '.\n\nElegiste reserva directa. Tu precio directo ' + tripSummary(trip) + ' es US$' + q.total + ' en total estimado';
     if (q.christmasNights === trip.nights) {
       text += ': US$80/noche, precio directo de Navidad/Año Nuevo (24 dic. 2026–1 ene. 2027), igual en los tres apartamentos';
     } else if (q.christmasNights > 0) {
@@ -5822,7 +5959,7 @@ section,[id]{scroll-margin-top:178px}
         ' noches. Con 2 noches el total estimado sería US$165 (US$65 por noche más US$35 de limpieza). Escríbeme fechas de 2 noches o más, o cuéntanos por WhatsApp qué necesitas.', pcActions(null));
       setChips(pcChips()); return;
     }
-    var text = 'Tu estadía en el apartamento de Punta Cana ' + tripSummary(trip) + ' serían US$' + (65 * trip.nights + 35) +
+    var text = 'Resumen: apartamento de Punta Cana, ' + tripSummary(trip) + '.\n\nTu estadía ' + tripSummary(trip) + ' serían US$' + (65 * trip.nights + 35) +
       ' en total estimado: US$65 por noche × ' + trip.nights + ' noches + US$35 de limpieza, una sola vez.\n\n' +
       'La disponibilidad y el total final te los confirmamos por WhatsApp. Toca el botón y seguimos por ahí con tus fechas y personas ya escritos.';
     if (overCap) text += '\n\nOjo: este apartamento recibe máximo 4 personas.';
@@ -5904,7 +6041,7 @@ section,[id]{scroll-margin-top:178px}
       addDatePicker('cap', function(t){ capQuoteTrip(t, t.adults > 4); }); setChips(capChips()); return;
     }
     pendingDates = trip;
-    var text = '¡Listo! Tu estadía en el apartamento de Cap Cana ' + tripSummary(trip) + ' serían US$' + (120 * trip.nights + 50) + ' en total estimado: US$120 por noche × ' + trip.nights + ' noches + US$50 de limpieza, una sola vez.\n\nToca el botón y Airbnb abre con tus fechas y huéspedes ya puestos, listo para ver el total final y pagar.';
+    var text = 'Resumen: apartamento de Cap Cana, ' + tripSummary(trip) + '.\n\n¡Listo! Tu estadía ' + tripSummary(trip) + ' serían US$' + (120 * trip.nights + 50) + ' en total estimado: US$120 por noche × ' + trip.nights + ' noches + US$50 de limpieza, una sola vez.\n\nToca el botón y Airbnb abre con tus fechas y huéspedes ya puestos, listo para ver el total final y pagar.';
     if (overCap) text += '\n\nOjo: este apartamento recibe máximo 4 personas.';
     botSay(text, capActions(trip));
     setChips(capChips());
@@ -5993,7 +6130,7 @@ section,[id]{scroll-margin-top:178px}
   }
   function salQuote(key, trip, overCap){
     var r = SAL[key];
-    var text = 'Tu estadía en la ' + r.name.toLowerCase() + ' del Hotel Salamar ' + tripSummary(trip) +
+    var text = 'Resumen: ' + r.name + ' del Hotel Salamar, ' + tripSummary(trip) + '.\n\nTu estadía ' + tripSummary(trip) +
       ' serían US$' + salMoney(r.price * trip.nights) + ' en total directo: US$' + salMoney(r.price) + ' por noche × ' +
       trip.nights + (trip.nights === 1 ? ' noche' : ' noches') + '.\n\n' +
       'El hotel tiene 53 habitaciones, así que la disponibilidad de esas fechas te la confirmamos con el hotel antes de reservar. Toca Airbnb para ver el anuncio con tus fechas, o WhatsApp y lo confirmamos contigo.';
@@ -6390,7 +6527,7 @@ section,[id]{scroll-margin-top:178px}
     var overlaps = occupiedOverlap(key, trip.checkIn, trip.checkOut);
     if (overlaps.length) { sendUnavailable(key, overlaps); return; }
     pendingSuggestion = null;
-    var text = '¡Listo! Te preparé el enlace del ' + apt.name + ' con tus fechas ya seleccionadas:\n\n' +
+    var text = 'Resumen: ' + apt.name + ', ' + tripSummary(trip) + '.\n\n¡Listo! Te preparé el enlace con tus fechas ya seleccionadas:\n\n' +
       'Entrada: ' + formatDate(trip.checkIn) + ' (desde las 3:00 p. m.)\n' +
       'Salida: ' + formatDate(trip.checkOut) + ' (11:00 a. m.)\n' +
       trip.nights + (trip.nights === 1 ? ' noche' : ' noches') + ' · ' + trip.adults + (trip.adults === 1 ? ' adulto' : ' adultos') +
@@ -7202,7 +7339,7 @@ section,[id]{scroll-margin-top:178px}
           (past ? ' disabled' : '') + ' aria-label="' + label + '"' +
           (sameDay(d, ci) || sameDay(d, co) ? ' aria-pressed="true"' : '') + '>' +
           '<span class="cal-num">' + i + '</span>' +
-          '<span class="cal-price">' + (price ? '$' + price : '&nbsp;') + '</span></button>';
+          '<span class="cal-price">' + (price ? 'US$ ' + price : '&nbsp;') + '</span></button>';
       }
       html += '</div></div>';
     }
@@ -7425,13 +7562,13 @@ section,[id]{scroll-margin-top:178px}
     if (!card || !data) return { pill: '', line: '' };
     if (card.dataset.checkIn && !card.hidden && card.dataset.total) {
       var nights = +card.dataset.nights;
-      return { pill: (data.currency || 'US$') + ' ' + detailMoney(card.dataset.total),
-        line: '<b>' + (data.currency || 'US$') + ' ' + detailMoney(card.dataset.total) + '</b>' + tr(' en total') + (data.currency ? tr(' directo') : '') + ' · ' +
+      return { pill: 'US$ ' + detailMoney(card.dataset.total),
+        line: '<b>US$ ' + detailMoney(card.dataset.total) + '</b>' + tr(' en total') + (data.airbnb ? tr(' · directo por WhatsApp · Airbnb US$ ') + data.airbnb : '') + ' · ' +
           nights + tr(nights === 1 ? ' noche' : ' noches') };
     }
     var base = data.flat || data.base;
-    return { pill: (data.currency || 'US$') + ' ' + detailMoney(base),
-      line: '<b>' + (data.currency || 'US$') + ' ' + detailMoney(base) + '</b>' + tr(' por noche') + (data.currency ? tr(' · directo') : '') + (data.cleaning ? tr(' · mínimo 2 noches · limpieza US$35') : '') };
+    return { pill: 'US$ ' + detailMoney(base),
+      line: '<b>US$ ' + detailMoney(base) + '</b>' + tr(' por noche') + (data.airbnb ? tr(' · directo por WhatsApp · Airbnb US$ ') + data.airbnb : '') + (data.cleaning ? tr(' · mínimo 2 noches · limpieza US$') + data.cleaning : '') };
   }
   function renderMap(){
     if (!mapZonesEl) return;
@@ -7656,6 +7793,22 @@ section,[id]{scroll-margin-top:178px}
     rangeEl.addEventListener('input',function(){ qtyEl.value=rangeEl.value; renderCalc(); });
     onLangChange(renderCalc);
     renderCalc();
+  })();
+
+  /* Encabezado más bajo al bajar: la barra de búsqueda se compacta
+     para dejar más pantalla a los alojamientos. */
+  (function(){
+    var sticky = document.querySelector('.search-sticky');
+    if (!sticky) return;
+    var ticking = false;
+    function updateSticky(){
+      sticky.classList.toggle('is-compact', window.scrollY > 140);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function(){
+      if (!ticking) { ticking = true; window.requestAnimationFrame(updateSticky); }
+    }, { passive: true });
+    updateSticky();
   })();
 
   /* Instalable como app: el botón aparece solo cuando el navegador
