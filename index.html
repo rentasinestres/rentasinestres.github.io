@@ -1184,6 +1184,13 @@ section,[id]{scroll-margin-top:178px}
 .listing-info .listing-specs{font-size:.98rem;line-height:1.4;margin:1px 0 2px}
 .listing-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .listing-info .listing-actions .btn{margin-top:0;min-height:44px;padding:10px 16px;font-size:.95rem}
+.listing-info .lt-wa{min-height:44px;padding:10px 16px;font-size:.95rem;align-self:flex-start}
+.listing-info .listing-actions .listing-chat{margin-top:0;min-height:44px;padding:10px 16px;font-size:.95rem}
+.listing-info>.listing-chat{min-height:44px;padding:10px 16px;font-size:.95rem;align-self:flex-start;margin:10px 8px 0 0}
+.chat-date-picker{align-self:flex-start;max-width:94%;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--surface)}
+.chat-date-picker label{display:grid;gap:5px;font-weight:700;font-size:.95rem}
+.chat-date-picker input,.chat-date-picker select{font:inherit;min-height:46px;padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+.chat-date-picker button{grid-column:1/-1;min-height:48px;border:0;border-radius:999px;background:#d92d4e;color:#fff;font:inherit;font-weight:800;cursor:pointer}
 .footer-legal-grid details{border-top:1px solid rgba(227,201,143,.3);padding:10px 0}
 .footer-legal summary{cursor:pointer;color:#f5efdd;font-weight:700;font-size:1.05rem}
 .footer-legal details:target p{display:block}
@@ -1475,7 +1482,7 @@ section,[id]{scroll-margin-top:178px}
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">Hasta 6 huéspedes · 2 habitaciones · 2.5 baños</p>
             <p class="listing-total" data-listing-total><b>US$66</b> por noche</p>
-            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a103" href="https://www.airbnb.com/rooms/1773255759552724708" target="_blank" rel="noopener">Reservar en Airbnb</a>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a103" href="https://www.airbnb.com/rooms/1773255759552724708" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="a103"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Boca Chica · A103" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Boca%20Chica%20%C2%B7%20A103.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1502,7 +1509,7 @@ section,[id]{scroll-margin-top:178px}
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">Hasta 4 huéspedes · 2 habitaciones · 2.5 baños</p>
             <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
-            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="b302" href="https://www.airbnb.com/rooms/1777625529355805770" target="_blank" rel="noopener">Reservar en Airbnb</a>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="b302" href="https://www.airbnb.com/rooms/1777625529355805770" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="b302"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Boca Chica · B302" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Boca%20Chica%20%C2%B7%20B302.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1529,7 +1536,7 @@ section,[id]{scroll-margin-top:178px}
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">Hasta 4 huéspedes · 2 habitaciones · 2.5 baños</p>
             <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
-            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a301" href="https://www.airbnb.com/rooms/1777629428289914845" target="_blank" rel="noopener">Reservar en Airbnb</a>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a301" href="https://www.airbnb.com/rooms/1777629428289914845" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="a301"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Boca Chica · A301" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Boca%20Chica%20%C2%B7%20A301.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
       </div>
@@ -1564,7 +1571,7 @@ section,[id]{scroll-margin-top:178px}
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 1 baño · máximo 4 personas</p>
             <p class="listing-total" data-listing-total><b>US$65</b> por noche · mínimo 2 noches · limpieza US$35</p>
-            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="pc" href="https://es.airbnb.com/rooms/1844585153792258549" target="_blank" rel="noopener">Reservar en Airbnb</a>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="pc" href="https://es.airbnb.com/rooms/1844585153792258549" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="pc"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Punta Cana" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Punta%20Cana.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
   
         </article>
         <article class="apt listing" data-listing="cap">
@@ -1598,7 +1605,7 @@ section,[id]{scroll-margin-top:178px}
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">2 habitaciones · 2 baños · máximo 4 personas</p>
             <p class="listing-total" data-listing-total><b>US$120</b> por noche · mínimo 2 noches · limpieza US$50</p>
-            <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="cap" href="https://es.airbnb.com/rooms/1846439605029847989" target="_blank" rel="noopener">Reservar en Airbnb</a>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="cap" href="https://es.airbnb.com/rooms/1846439605029847989" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="cap"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Cap Cana" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Cap%20Cana.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
         </div>
@@ -1630,7 +1637,7 @@ section,[id]{scroll-margin-top:178px}
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 1 cama · 1 baño privado · máximo 2 personas</p>
             <p class="listing-total" data-listing-total><b>US$22</b> por noche · directo</p>
-            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-sencilla" href="https://es.airbnb.com/rooms/1845215334136001821" target="_blank" rel="noopener">Reservar en Airbnb</a><a class="btn btn-wa listing-direct" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20reserva%20directa%20de%20la%20habitaci%C3%B3n%20sencilla%20del%20Hotel%20Salamar.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Directo por WhatsApp</a></div>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-sencilla" href="https://es.airbnb.com/rooms/1845215334136001821" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-sencilla"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-direct listing-wa" data-listing-wa="Hotel Salamar · Habitación Sencilla" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Sencilla.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1657,7 +1664,7 @@ section,[id]{scroll-margin-top:178px}
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 1 cama · 1 baño privado · máximo 2 personas</p>
             <p class="listing-total" data-listing-total><b>US$30</b> por noche · directo</p>
-            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-standard" href="https://es.airbnb.com/rooms/1845211845977776074" target="_blank" rel="noopener">Reservar en Airbnb</a><a class="btn btn-wa listing-direct" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20reserva%20directa%20de%20la%20habitaci%C3%B3n%20standard%20del%20Hotel%20Salamar.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Directo por WhatsApp</a></div>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-standard" href="https://es.airbnb.com/rooms/1845211845977776074" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-standard"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-direct listing-wa" data-listing-wa="Hotel Salamar · Habitación Standard" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Standard.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1684,7 +1691,7 @@ section,[id]{scroll-margin-top:178px}
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 2 camas · 1 baño privado · máximo 4 personas</p>
             <p class="listing-total" data-listing-total><b>US$38</b> por noche · directo</p>
-            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-doble" href="https://es.airbnb.com/rooms/1845213698917792014" target="_blank" rel="noopener">Reservar en Airbnb</a><a class="btn btn-wa listing-direct" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20reserva%20directa%20de%20la%20habitaci%C3%B3n%20doble%20del%20Hotel%20Salamar.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Directo por WhatsApp</a></div>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-doble" href="https://es.airbnb.com/rooms/1845213698917792014" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-doble"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-direct listing-wa" data-listing-wa="Hotel Salamar · Habitación Doble" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Doble.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1711,7 +1718,7 @@ section,[id]{scroll-margin-top:178px}
             <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-specs">1 habitación · 3 camas · 1 baño privado · máximo 6 personas</p>
             <p class="listing-total" data-listing-total><b>US$47</b> por noche · directo</p>
-            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-triple" href="https://es.airbnb.com/rooms/1845214571695420700" target="_blank" rel="noopener">Reservar en Airbnb</a><a class="btn btn-wa listing-direct" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20reserva%20directa%20de%20la%20habitaci%C3%B3n%20triple%20del%20Hotel%20Salamar.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Directo por WhatsApp</a></div>
+            <div class="listing-actions"><a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-triple" href="https://es.airbnb.com/rooms/1845214571695420700" target="_blank" rel="noopener">Reservar en Airbnb</a><button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-triple"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-direct listing-wa" data-listing-wa="Hotel Salamar · Habitación Triple" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Triple.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a></div>
           </div>
         </article>
 
@@ -1769,7 +1776,7 @@ section,[id]{scroll-margin-top:178px}
                   <li>Amueblado, con 1 parqueo</li>
                 </ul>
               </details>
-              <a class="btn btn-wa lt-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20apartamento%20en%20Naco%20en%20renta%20larga%20por%20US%241%2C300%20al%20mes%2C%20disponible%20ya.%20%C2%BFCu%C3%A1ndo%20puedo%20verlo%3F" target="_blank" rel="noopener">Quiero este apartamento</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="lt-naco"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa lt-wa listing-wa" data-listing-wa-fixed="Apartamento en Naco · renta larga" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20apartamento%20en%20Naco%20en%20renta%20larga%20por%20US%241%2C300%20al%20mes%2C%20disponible%20ya.%20%C2%BFCu%C3%A1ndo%20puedo%20verlo%3F" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
           </article>
           <p class="lt-note">Estamos sumando apartamentos de renta larga en más zonas. Si la tuya todavía no aparece, deja tu búsqueda aquí mismo y te escribimos cuando entre uno que encaje.</p>
@@ -2138,8 +2145,7 @@ section,[id]{scroll-margin-top:178px}
               <p class="booking-line">Entrada 3:00 p. m. · Salida 11:00 a. m.</p>
             <div class="apt-actions">
               <a class="btn btn-airbnb" href="https://www.airbnb.com/rooms/1773255759552724708" target="_blank" rel="noopener">Reservar en Airbnb</a>
-              <button type="button" class="btn btn-chat" data-chat-apt="a103"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button>
-              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20Modern%20Stay%20A103%20para%20reserva%20directa.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Reserva directa por WhatsApp</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="a103"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Boca Chica · A103" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Boca%20Chica%20%C2%B7%20A103.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
             <p class="booking-note">No se te cobra nada en esta página.</p>
           </aside>
@@ -2230,8 +2236,7 @@ section,[id]{scroll-margin-top:178px}
               <p class="booking-line">Entrada 3:00 p. m. · Salida 11:00 a. m.</p>
             <div class="apt-actions">
               <a class="btn btn-airbnb" href="https://www.airbnb.com/rooms/1777625529355805770" target="_blank" rel="noopener">Reservar en Airbnb</a>
-              <button type="button" class="btn btn-chat" data-chat-apt="b302"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button>
-              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20Apartamento%20B302%20para%20reserva%20directa.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Reserva directa por WhatsApp</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="b302"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Boca Chica · B302" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Boca%20Chica%20%C2%B7%20B302.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
             <p class="booking-note">No se te cobra nada en esta página.</p>
           </aside>
@@ -2322,8 +2327,7 @@ section,[id]{scroll-margin-top:178px}
               <p class="booking-line">Entrada 3:00 p. m. · Salida 11:00 a. m.</p>
             <div class="apt-actions">
               <a class="btn btn-airbnb" href="https://www.airbnb.com/rooms/1777629428289914845" target="_blank" rel="noopener">Reservar en Airbnb</a>
-              <button type="button" class="btn btn-chat" data-chat-apt="a301"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button>
-              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20Apartamento%20A301%20para%20reserva%20directa.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Reserva directa por WhatsApp</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="a301"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Boca Chica · A301" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Boca%20Chica%20%C2%B7%20A301.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
             <p class="booking-note">No se te cobra nada en esta página.</p>
           </aside>
@@ -2398,8 +2402,7 @@ section,[id]{scroll-margin-top:178px}
               <p class="booking-line">Limpieza US$35 · una sola vez por estadía</p>
             <div class="apt-actions apt-actions--stack">
               <a class="btn btn-airbnb" data-airbnb-pc href="https://es.airbnb.com/rooms/1844585153792258549" target="_blank" rel="noopener">Reservar en Airbnb</a>
-              <button type="button" class="btn btn-chat" data-chat-pc><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button>
-              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20apartamento%20de%20Punta%20Cana%2C%20en%20Costa%20B%C3%A1varo.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Preguntar por WhatsApp · +1 849-591-9771</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="pc"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Punta Cana" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Punta%20Cana.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
             <p class="booking-note">No se te cobra nada en esta página.</p>
           </aside>
@@ -2477,7 +2480,7 @@ section,[id]{scroll-margin-top:178px}
               <p class="booking-line">Limpieza US$50 · una sola vez por estadía</p>
             <div class="apt-actions apt-actions--stack">
               <a class="btn btn-airbnb" data-airbnb-cap href="https://es.airbnb.com/rooms/1846439605029847989" target="_blank" rel="noopener">Reservar en Airbnb</a>
-              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20apartamento%20de%20Cap%20Cana%2C%20en%20Tanama%20Lodge%2C%20Las%20Canas.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Preguntar por WhatsApp · +1 849-591-9771</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="cap"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Apartamento en Cap Cana" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Apartamento%20en%20Cap%20Cana.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
             <p class="booking-note">No se te cobra nada en esta página.</p>
           </aside>
@@ -2553,8 +2556,7 @@ section,[id]{scroll-margin-top:178px}
               <p class="booking-line">Piscina y gazebos del hotel</p>
             <div class="apt-actions apt-actions--stack">
               <a class="btn btn-airbnb" data-airbnb-sal="https://es.airbnb.com/rooms/1845215334136001821" href="https://es.airbnb.com/rooms/1845215334136001821" target="_blank" rel="noopener">Reservar en Airbnb</a>
-              <button type="button" class="btn btn-chat" data-chat-sal="sal-sencilla"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button>
-              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20la%20habitaci%C3%B3n%20sencilla%20del%20Hotel%20Salamar%2C%20en%20Playa%20Saladilla%2C%20Barahona.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Preguntar por WhatsApp · +1 849-591-9771</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-sencilla"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Hotel Salamar · Habitación Sencilla" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Sencilla.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
             <p class="booking-note">No se te cobra nada en esta página.</p>
           </aside>
@@ -2630,8 +2632,7 @@ section,[id]{scroll-margin-top:178px}
               <p class="booking-line">Piscina y gazebos del hotel</p>
             <div class="apt-actions apt-actions--stack">
               <a class="btn btn-airbnb" data-airbnb-sal="https://es.airbnb.com/rooms/1845211845977776074" href="https://es.airbnb.com/rooms/1845211845977776074" target="_blank" rel="noopener">Reservar en Airbnb</a>
-              <button type="button" class="btn btn-chat" data-chat-sal="sal-standard"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button>
-              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20la%20habitaci%C3%B3n%20standard%20del%20Hotel%20Salamar%2C%20en%20Playa%20Saladilla%2C%20Barahona.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Preguntar por WhatsApp · +1 849-591-9771</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-standard"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Hotel Salamar · Habitación Standard" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Standard.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
             <p class="booking-note">No se te cobra nada en esta página.</p>
           </aside>
@@ -2707,8 +2708,7 @@ section,[id]{scroll-margin-top:178px}
               <p class="booking-line">Piscina y gazebos del hotel</p>
             <div class="apt-actions apt-actions--stack">
               <a class="btn btn-airbnb" data-airbnb-sal="https://es.airbnb.com/rooms/1845213698917792014" href="https://es.airbnb.com/rooms/1845213698917792014" target="_blank" rel="noopener">Reservar en Airbnb</a>
-              <button type="button" class="btn btn-chat" data-chat-sal="sal-doble"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button>
-              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20la%20habitaci%C3%B3n%20doble%20del%20Hotel%20Salamar%2C%20en%20Playa%20Saladilla%2C%20Barahona.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Preguntar por WhatsApp · +1 849-591-9771</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-doble"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Hotel Salamar · Habitación Doble" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Doble.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
             <p class="booking-note">No se te cobra nada en esta página.</p>
           </aside>
@@ -2784,8 +2784,7 @@ section,[id]{scroll-margin-top:178px}
               <p class="booking-line">Piscina y gazebos del hotel</p>
             <div class="apt-actions apt-actions--stack">
               <a class="btn btn-airbnb" data-airbnb-sal="https://es.airbnb.com/rooms/1845214571695420700" href="https://es.airbnb.com/rooms/1845214571695420700" target="_blank" rel="noopener">Reservar en Airbnb</a>
-              <button type="button" class="btn btn-chat" data-chat-sal="sal-triple"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button>
-              <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20la%20habitaci%C3%B3n%20triple%20del%20Hotel%20Salamar%2C%20en%20Playa%20Saladilla%2C%20Barahona.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Preguntar por WhatsApp · +1 849-591-9771</a>
+              <button type="button" class="btn btn-chat listing-chat" data-listing-chat="sal-triple"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button><a class="btn btn-wa listing-wa" data-listing-wa="Hotel Salamar · Habitación Triple" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Me%20interesa%20el%20anuncio%3A%20Hotel%20Salamar%20%C2%B7%20Habitaci%C3%B3n%20Triple.%20Mis%20fechas%20y%20cantidad%20de%20personas%20son%3A" target="_blank" rel="noopener">Hablar por WhatsApp</a>
             </div>
             <p class="booking-note">No se te cobra nada en esta página.</p>
           </aside>
@@ -4451,6 +4450,15 @@ section,[id]{scroll-margin-top:178px}
   ,["Tú mantienes la limpieza y la operación diaria; nosotros traemos las reservas.", "You handle cleaning and daily operations; we bring the bookings.", "Tu ti occupi di pulizia e gestione quotidiana; noi portiamo le prenotazioni.", "Vous gérez le ménage et le quotidien ; nous apportons les réservations.", "Você cuida da limpeza e da operação diária; nós trazemos as reservas."]
   ,["Según el anuncio: revisa la ficha de cada alojamiento.", "It depends on the listing: check each place's details.", "Dipende dall'annuncio: controlla la scheda di ogni alloggio.", "Selon l'annonce : vérifiez la fiche de chaque logement.", "Depende do anúncio: confira a ficha de cada hospedagem."]
   ,["¡Hola! ¿Qué quieres rentar o publicar? Escríbeme y te ayudo.", "Hi! What do you want to rent or list? Write to me and I'll help.", "Ciao! Cosa vuoi affittare o pubblicare? Scrivimi e ti aiuto.", "Bonjour ! Que voulez-vous louer ou publier ? Écrivez-moi et je vous aide.", "Olá! O que você quer alugar ou publicar? Escreva e eu ajudo."]
+  ,["Hablar por WhatsApp", "Chat on WhatsApp", "Parla su WhatsApp", "Discuter sur WhatsApp", "Falar pelo WhatsApp"]
+  ,["Apartamento en Boca Chica · A103", "Apartment in Boca Chica · A103", "Appartamento a Boca Chica · A103", "Appartement à Boca Chica · A103", "Apartamento em Boca Chica · A103"]
+  ,["Apartamento en Boca Chica · B302", "Apartment in Boca Chica · B302", "Appartamento a Boca Chica · B302", "Appartement à Boca Chica · B302", "Apartamento em Boca Chica · B302"]
+  ,["Apartamento en Boca Chica · A301", "Apartment in Boca Chica · A301", "Appartamento a Boca Chica · A301", "Appartement à Boca Chica · A301", "Apartamento em Boca Chica · A301"]
+  ,["Apartamento en Naco · renta larga", "Apartment in Naco · long-term rental", "Appartamento a Naco · affitto lungo", "Appartement à Naco · location longue durée", "Apartamento em Naco · aluguel de longo prazo"]
+  ,["Generar enlace listo para pagar", "Generate link ready to pay", "Genera link pronto per pagare", "Générer le lien prêt à payer", "Gerar link pronto para pagar"]
+  ,["Ver total y reservar · Punta Cana", "See total and book · Punta Cana", "Vedi totale e prenota · Punta Cana", "Voir le total et réserver · Punta Cana", "Ver total e reservar · Punta Cana"]
+  ,["Ver total y reservar · Cap Cana", "See total and book · Cap Cana", "Vedi totale e prenota · Cap Cana", "Voir le total et réserver · Cap Cana", "Ver total e reservar · Cap Cana"]
+  ,["La salida debe ser después de la llegada. Elige tus fechas y te genero el enlace listo para pagar.", "Check-out must be after check-in. Pick your dates and I will generate the link ready to pay.", "La partenza deve essere dopo l'arrivo. Scegli le date e genero il link pronto per pagare.", "Le départ doit être après l'arrivée. Choisissez vos dates et je générerai le lien prêt à payer.", "A saída deve ser depois da chegada. Escolha suas datas e gero o link pronto para pagar."]
   ];
   var I18N = { en:{}, it:{}, fr:{}, pt:{} };
   I18N_ROWS.forEach(function(row){
@@ -5494,6 +5502,9 @@ section,[id]{scroll-margin-top:178px}
   var input = document.getElementById('chatInput');
   var selected = null;
   var selectedPC = false; /* apartamento de Punta Cana en conversación */
+  var selectedCAP = false; /* apartamento de Cap Cana en conversación */
+  var selectedLT = false; /* renta fija Naco en conversación */
+  var lastQuestion = '';
   var selectedSAL = null; /* 'all' o la habitación del Hotel Salamar en conversación */
   var selectedWay = null; /* 'airbnb' | 'direct' : el precio se da solo tras elegir vía */
   var greeted = false;
@@ -5627,6 +5638,7 @@ section,[id]{scroll-margin-top:178px}
     return ['a103', 'b302', 'a301'].map(function(k){
       return { label: APTS[k].name, fn: function(){ chooseApt(k, true); } };
     }).concat([{ label: 'Punta Cana · Costa Bávaro', fn: function(){ pcInfo(true); } },
+      { label: 'Cap Cana · Tanama Lodge', fn: function(){ capInfo(true); } },
       { label: 'Hotel Salamar · Barahona', fn: function(){ salInfo(true); } },
       { label: 'Busco renta larga', fn: function(){ ask('Busco renta larga'); } },
       { label: 'Tengo una propiedad', fn: function(){ ownerInfo(true); } }]);
@@ -5791,7 +5803,10 @@ section,[id]{scroll-margin-top:178px}
     var text = trip
       ? 'Hola, vengo de la página web. Me interesa el apartamento de Punta Cana, en Costa Bávaro, ' + tripSummary(trip) + '. Quiero confirmar disponibilidad y total.'
       : PC_WA;
-    return [{ label: 'Preguntar por WhatsApp · +1 849-591-9771', href: waLink(text), cls: 'wa' }];
+    var actions = [];
+    if (trip) actions.push({ label: 'Ver total y reservar · Punta Cana', href: 'https://es.airbnb.com/rooms/1844585153792258549?check_in=' + isoDate(trip.checkIn) + '&check_out=' + isoDate(trip.checkOut) + '&adults=' + trip.adults, cls: 'primary' });
+    actions.push({ label: 'Hablar por WhatsApp', href: waLink(text), cls: 'wa' });
+    return actions;
   }
   function pcInfo(echo){
     selectedPC = true; selectedSAL = null; selected = null;
@@ -5848,6 +5863,66 @@ section,[id]{scroll-margin-top:178px}
       pcQuoteTrip(trip, overCap); return;
     }
     pcInfo(false);
+  }
+
+
+  /* ===== Apartamento de Cap Cana: US$120/noche + US$50 limpieza, mínimo 2 ===== */
+  var CAP_URL = 'https://es.airbnb.com/rooms/1846439605029847989';
+  var CAP_WA = 'Hola, vengo de la página web. Me interesa el apartamento de Cap Cana, en Tanama Lodge, Las Canas. Mis fechas y cantidad de personas son:';
+  function capActions(trip){
+    var text = trip ? 'Hola, vengo de la página web. Me interesa el apartamento de Cap Cana, en Tanama Lodge, Las Canas, ' + tripSummary(trip) + '. Quiero confirmar disponibilidad y total.' : CAP_WA;
+    var actions = [];
+    if (trip) actions.push({ label:'Ver total y reservar · Cap Cana', href:CAP_URL + '?check_in=' + isoDate(trip.checkIn) + '&check_out=' + isoDate(trip.checkOut) + '&adults=' + trip.adults, cls:'primary' });
+    actions.push({ label:'Hablar por WhatsApp', href:waLink(text), cls:'wa' });
+    return actions;
+  }
+  function capChips(){
+    return [
+      { label:'Cotizar mis fechas', fn:function(){ addMsg('Cotizar mis fechas','user'); botSay('Elige tus fechas para el apartamento de Cap Cana y te dejo el enlace listo para pagar.'); addDatePicker('cap', function(trip){ capQuoteTrip(trip, trip.adults > 4); }); } },
+      { label:'Otro apartamento', fn:function(){ addMsg('Quiero ver otro apartamento','user'); selectedCAP=false; selected=null; botSay('Claro. ¿Cuál apartamento quieres ver?'); setChips(aptChips()); } },
+      { label:'Tengo una propiedad', fn:function(){ ownerInfo(true); } }
+    ];
+  }
+  function capInfo(echo){
+    selectedCAP = true; selectedPC = false; selectedSAL = null; selected = null; selectedLT = false;
+    if (echo) addMsg('Quiero información del apartamento de Cap Cana','user');
+    botSay('Este es nuestro apartamento en Cap Cana: Tanama Lodge, Las Canas, 2 habitaciones, 2 baños, máximo 4 personas, con piscina. Cuesta US$120 por noche más US$50 de limpieza, una sola vez, con estadía mínima de 2 noches.\n\nElige tus fechas y te dejo el enlace de Airbnb listo para pagar, o sigue por WhatsApp.', capActions(null));
+    addDatePicker('cap', function(trip){ capQuoteTrip(trip, trip.adults > 4); });
+    setChips(capChips());
+  }
+  function capQuoteTrip(trip, overCap){
+    if (trip.adults > 4) trip.adults = 4;
+    if (trip.nights < 2) {
+      botSay('Ese apartamento pide una estadía mínima de 2 noches. Elige fechas de 2 noches o más y te genero el enlace listo para pagar.', capActions(null));
+      addDatePicker('cap', function(t){ capQuoteTrip(t, t.adults > 4); }); setChips(capChips()); return;
+    }
+    var occupied = [['2026-12-30','2027-01-02'],['2027-01-22','2027-01-24']].some(function(r){
+      return isoDate(trip.checkIn) < r[1] && isoDate(trip.checkOut) > r[0];
+    });
+    if (occupied) {
+      botSay('Esas fechas chocan con una reserva ya registrada del apartamento de Cap Cana. Elige otras fechas y te genero el enlace, o sigue por WhatsApp y te ayudamos.', capActions(trip));
+      addDatePicker('cap', function(t){ capQuoteTrip(t, t.adults > 4); }); setChips(capChips()); return;
+    }
+    pendingDates = trip;
+    var text = '¡Listo! Tu estadía en el apartamento de Cap Cana ' + tripSummary(trip) + ' serían US$' + (120 * trip.nights + 50) + ' en total estimado: US$120 por noche × ' + trip.nights + ' noches + US$50 de limpieza, una sola vez.\n\nToca el botón y Airbnb abre con tus fechas y huéspedes ya puestos, listo para ver el total final y pagar.';
+    if (overCap) text += '\n\nOjo: este apartamento recibe máximo 4 personas.';
+    botSay(text, capActions(trip));
+    setChips(capChips());
+  }
+  function handleCAP(parsed){
+    selectedCAP = true; selectedPC = false; selectedSAL = null; selected = null; selectedLT = false;
+    if (!parsed) { capInfo(false); return; }
+    if (parsed.kind === 'range' || parsed.kind === 'single') {
+      var st = resolveStart(parsed.start);
+      if (st.error) { capInfo(false); return; }
+      var end = null;
+      if (parsed.kind === 'range') { var en = resolveEnd(st.date, parsed.end); if (en.error) { capInfo(false); return; } end = en.date; }
+      else if (parsed.nights) end = new Date(st.date.getFullYear(), st.date.getMonth(), st.date.getDate() + parsed.nights);
+      else { capInfo(false); return; }
+      var trip = makeTrip(st.date, end, parsed.adults, false);
+      capQuoteTrip(trip, trip.adults > 4); return;
+    }
+    capInfo(false);
   }
 
   /* ===== Hotel Salamar, Playa Saladilla, Barahona =====
@@ -6345,6 +6420,7 @@ section,[id]{scroll-margin-top:178px}
         actions.push({ label: 'Mismo viaje en ' + APTS[k].code, href: datedUrl(APTS[k], trip), cls: 'plain' });
       }
     });
+    actions.push({ label:'Hablar por WhatsApp', href:waLink('Hola, vengo de la página web. Me interesa el ' + apt.name + ' ' + tripSummary(trip) + '. Quiero confirmar disponibilidad y total.'), cls:'wa' });
     botSay(text, actions);
     setChips(faqChips());
   }
@@ -6580,6 +6656,7 @@ section,[id]{scroll-margin-top:178px}
     return t;
   }
   function answer(raw){
+    lastQuestion = raw;
     var t = mapInput(norm(raw));
     /* Cambio de apartamento mencionado en el texto */
     var mentioned = null;
@@ -6631,6 +6708,11 @@ section,[id]{scroll-margin-top:178px}
         setChips(salChips()); return;
       }
       handleSAL(parsed, salKey); return;
+    }
+    /* Cap Cana: flujo propio con enlace Airbnb fechado */
+    if (mentioned || has(t, ['boca chica', 'residencial randy', 'punta cana', 'bavaro', 'cocotal', 'salamar', 'barahona'])) selectedCAP = false;
+    if (!mentioned && (selectedCAP || has(t, ['cap cana', 'tanama', 'las canas', 'juanillo']))) {
+      handleCAP(parsed); return;
     }
     /* Punta Cana: flujo propio, sin precios ni enlaces de Boca Chica */
     if (mentioned || has(t, ['boca chica', 'residencial randy'])) selectedPC = false;
@@ -6837,7 +6919,7 @@ section,[id]{scroll-margin-top:178px}
     botSay('Esa pregunta te la responde mejor una persona de nuestro equipo. Escríbenos por WhatsApp al +1 849-591-9771 o por Instagram y te atendemos enseguida.' +
       (apt ? '\n\nY si ya quieres asegurar tus fechas en el ' + apt.name + ', puedes reservar directo en Airbnb:' : ''),
       (apt ? acts : []).concat([
-        { label: 'WhatsApp · +1 849-591-9771', href: waLink('Hola, tengo una pregunta sobre Renta Sin Estrés'), cls: 'wa' },
+        { label: 'Hablar por WhatsApp', href: waLink(contextWaText()), cls: 'wa' },
         { label: 'Instagram', href: IG, cls: 'plain' }
       ]));
   }
@@ -6900,6 +6982,149 @@ section,[id]{scroll-margin-top:178px}
       setTimeout(function(){ input.focus(); }, 60);
     });
   });
+
+  /* ===== Chat desde cada anuncio =====
+     El botón de cada tarjeta/detalle abre el chat ya sabiendo el
+     anuncio y, si el buscador trae fechas/huéspedes, responde con el
+     enlace listo para pagar. Sin fechas, selector simple en el chat.
+     WhatsApp queda visible en la página y como salida del chat. */
+  var LISTING_CHAT_NAMES = {
+    a103:'Apartamento en Boca Chica · A103', b302:'Apartamento en Boca Chica · B302',
+    a301:'Apartamento en Boca Chica · A301', pc:'Apartamento en Punta Cana',
+    cap:'Apartamento en Cap Cana', 'sal-sencilla':'Hotel Salamar · Habitación Sencilla',
+    'sal-standard':'Hotel Salamar · Habitación Standard', 'sal-doble':'Hotel Salamar · Habitación Doble',
+    'sal-triple':'Hotel Salamar · Habitación Triple', 'lt-naco':'Apartamento en Naco · renta larga'
+  };
+  function currentListingName(){
+    if (selected) return LISTING_CHAT_NAMES[selected];
+    if (selectedPC) return LISTING_CHAT_NAMES.pc;
+    if (selectedCAP) return LISTING_CHAT_NAMES.cap;
+    if (selectedSAL && SAL[selectedSAL]) return LISTING_CHAT_NAMES[selectedSAL];
+    if (selectedLT) return LISTING_CHAT_NAMES['lt-naco'];
+    return null;
+  }
+  function contextWaText(){
+    var name = currentListingName();
+    var text = 'Hola, vengo de la página web.';
+    if (name) text += ' Estoy viendo el anuncio: ' + name + '.';
+    if (pendingDates) text += ' Mis fechas son ' + tripSummary(pendingDates) + '.';
+    if (lastQuestion) text += ' Mi pregunta es: ' + lastQuestion;
+    else text += ' Quiero confirmar disponibilidad y total.';
+    return text;
+  }
+  function searchTrip(){
+    var ciEl = document.getElementById('searchCheckIn');
+    var coEl = document.getElementById('searchCheckOut');
+    var gEl = document.getElementById('searchGuests');
+    var g = gEl && gEl.value ? parseInt(gEl.value, 10) : null;
+    if (!ciEl || !coEl || !ciEl.value || !coEl.value) {
+      if (g) pendingAdults = g;
+      return null;
+    }
+    var p1 = ciEl.value.split('-'), p2 = coEl.value.split('-');
+    var ci = new Date(+p1[0], +p1[1] - 1, +p1[2]);
+    var co = new Date(+p2[0], +p2[1] - 1, +p2[2]);
+    if (!(co > ci)) return null;
+    return makeTrip(ci, co, g, false);
+  }
+  function addDatePicker(key, onDates){
+    setTimeout(function(){
+      var form = document.createElement('form');
+      form.className = 'chat-date-picker';
+      var today = isoDate(todayMidnight());
+      var ciEl = document.getElementById('searchCheckIn');
+      var coEl = document.getElementById('searchCheckOut');
+      var gEl = document.getElementById('searchGuests');
+      var guests = (gEl && gEl.value) || pendingAdults || 2;
+      form.innerHTML =
+        '<label>' + tr('Llegada') + '<input type="date" name="ci" required min="' + today + '" value="' + (ciEl ? ciEl.value : '') + '"></label>' +
+        '<label>' + tr('Salida') + '<input type="date" name="co" required min="' + today + '" value="' + (coEl ? coEl.value : '') + '"></label>' +
+        '<label>' + tr('Huéspedes') + '<select name="g">' +
+          [1,2,3,4,5,6].map(function(n){ return '<option value="' + n + '"' + (n === +guests ? ' selected' : '') + '>' + n + '</option>'; }).join('') +
+        '</select></label>' +
+        '<button type="submit">' + tr('Generar enlace listo para pagar') + '</button>';
+      form.addEventListener('submit', function(e){
+        e.preventDefault();
+        var ciV = form.elements.ci.value, coV = form.elements.co.value;
+        var gV = parseInt(form.elements.g.value, 10);
+        if (!ciV || !coV || coV <= ciV) {
+          botSay('La salida debe ser después de la llegada. Elige tus fechas y te genero el enlace listo para pagar.');
+          return;
+        }
+        if (ciEl) ciEl.value = ciV;
+        if (coEl) coEl.value = coV;
+        if (gEl) gEl.value = String(gV);
+        var p1 = ciV.split('-'), p2 = coV.split('-');
+        var trip = makeTrip(new Date(+p1[0], +p1[1] - 1, +p1[2]), new Date(+p2[0], +p2[1] - 1, +p2[2]), gV, false);
+        if (key !== 'sal-sencilla' && key !== 'sal-standard' && key !== 'sal-doble' && key !== 'sal-triple' && trip.nights < 2) {
+          trip.checkOut = new Date(trip.checkIn.getFullYear(), trip.checkIn.getMonth(), trip.checkIn.getDate() + 2);
+          trip.nights = 2; trip.adjustedMin = true;
+          if (coEl) coEl.value = isoDate(trip.checkOut);
+        }
+        pendingDates = trip;
+        addMsg('Mis fechas son ' + tripSummary(trip), 'user');
+        onDates(trip);
+      });
+      msgs.appendChild(form);
+      scrollChat();
+    }, 520);
+  }
+  function openListingChat(key){
+    greeted = true;
+    panel.classList.add('open');
+    var name = LISTING_CHAT_NAMES[key] || key;
+    var trip = searchTrip();
+    selected = null; selectedPC = false; selectedCAP = false; selectedSAL = null; selectedLT = false;
+    if (key === 'lt-naco') {
+      selectedLT = true;
+      addMsg('Quiero información del apartamento en Naco en renta larga', 'user');
+      botSay('Perfecto, ya sé qué anuncio buscas: apartamento en Naco, Santo Domingo, 135 m², 2 habitaciones y 2.5 baños, amueblado, por US$1,300 al mes con mantenimiento incluido. Está disponible ya y pide 1 depósito + 1 mes adelantado.\n\nLa renta fija se confirma por WhatsApp: toca el botón y seguimos por ahí con el contexto ya escrito.',
+        [{ label:'Hablar por WhatsApp', href:waLink('Hola, vengo de la página web. Me interesa el apartamento en Naco en renta larga por US$1,300 al mes, disponible ya. ¿Cuándo puedo verlo?'), cls:'wa' }]);
+      setChips(aptChips());
+    } else if (APTS[key]) {
+      selected = key; selectedWay = 'airbnb';
+      addMsg('Quiero el ' + APTS[key].name + (trip ? ' ' + tripSummary(trip) : ''), 'user');
+      if (trip) { pendingDates = trip; sendBookingLink(key); }
+      else {
+        botSay('Perfecto, ya sé qué anuncio buscas: ' + name + '. Elige tus fechas y huéspedes aquí mismo y te dejo el enlace de Airbnb listo para pagar. Si prefieres, también puedes hablar por WhatsApp.',
+          [{ label:'Hablar por WhatsApp', href:waLink('Hola, vengo de la página web. Me interesa el anuncio: ' + name + '. Mis fechas y cantidad de personas son:'), cls:'wa' }]);
+        addDatePicker(key, function(t){ pendingDates = t; sendBookingLink(key); });
+        setChips(faqChips());
+      }
+    } else if (key === 'pc') {
+      selectedPC = true;
+      addMsg('Quiero el apartamento de Punta Cana' + (trip ? ' ' + tripSummary(trip) : ''), 'user');
+      if (trip) { pendingDates = trip; pcQuoteTrip(trip, trip.adults > 4); }
+      else {
+        botSay('Perfecto, ya sé qué anuncio buscas: apartamento en Punta Cana, Costa Bávaro, US$65 por noche más US$35 de limpieza, mínimo 2 noches. Elige tus fechas y huéspedes y te dejo el enlace listo para pagar.', pcActions(null));
+        addDatePicker(key, function(t){ pendingDates = t; pcQuoteTrip(t, t.adults > 4); });
+        setChips(pcChips());
+      }
+    } else if (key === 'cap') {
+      selectedCAP = true;
+      addMsg('Quiero el apartamento de Cap Cana' + (trip ? ' ' + tripSummary(trip) : ''), 'user');
+      if (trip) { pendingDates = trip; capQuoteTrip(trip, trip.adults > 4); }
+      else {
+        botSay('Perfecto, ya sé qué anuncio buscas: apartamento en Cap Cana, Tanama Lodge, US$120 por noche más US$50 de limpieza, mínimo 2 noches. Elige tus fechas y huéspedes y te dejo el enlace listo para pagar.', capActions(null));
+        addDatePicker(key, function(t){ pendingDates = t; capQuoteTrip(t, t.adults > 4); });
+        setChips(capChips());
+      }
+    } else if (SAL[key]) {
+      selectedSAL = key;
+      addMsg('Quiero la ' + SAL[key].name.toLowerCase() + ' del Hotel Salamar' + (trip ? ' ' + tripSummary(trip) : ''), 'user');
+      if (trip) { pendingDates = trip; salQuote(key, trip, trip.adults > SAL[key].max); }
+      else {
+        botSay('Perfecto, ya sé qué anuncio buscas: ' + name + ', US$' + SAL[key].price + ' por noche en reserva directa. Elige tus fechas y huéspedes y te dejo el enlace de Airbnb con las fechas puestas; la disponibilidad directa te la confirmamos con el hotel por WhatsApp.', salActions(key, null));
+        addDatePicker(key, function(t){ pendingDates = t; salQuote(key, t, t.adults > SAL[key].max); });
+        setChips(salChips());
+      }
+    }
+    setTimeout(function(){ input.focus(); }, 60);
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('[data-listing-chat]'), function(btn){
+    btn.addEventListener('click', function(){ openListingChat(btn.getAttribute('data-listing-chat')); });
+  });
+
   /* ===== Vista de detalle de un alojamiento =====
      La tarjeta solo enseña foto, título y precio; al tocarla se abre
      el detalle de ese apartamento con su galería, amenidades, precios
@@ -7359,6 +7584,49 @@ section,[id]{scroll-margin-top:178px}
   var initialDetail = detailKeyFromHash();
   if (initialDetail) openListingDetail(initialDetail, false);
 
+
+
+  /* Botón directo de WhatsApp en cada anuncio: el mensaje lleva el
+     nombre del anuncio y, si el huésped ya eligió, sus fechas y
+     cantidad de huéspedes del buscador. */
+  (function(){
+    var links = Array.prototype.slice.call(document.querySelectorAll('[data-listing-wa]'));
+    if (!links.length) return;
+    var checkIn = document.getElementById('searchCheckIn');
+    var checkOut = document.getElementById('searchCheckOut');
+    var guests = document.getElementById('searchGuests');
+    function message(name){
+      var ci = checkIn ? checkIn.value : '';
+      var co = checkOut ? checkOut.value : '';
+      var g = guests ? guests.value : '';
+      var dates = (ci && co && co > ci) ? [fmtDateToken(ci, false), fmtDateToken(co, false)] : null;
+      var t = {
+        es: ['Hola, vengo de la página web. Me interesa el anuncio: ', 'Mis fechas son del ', ' al ', 'Somos ', ' huésped.', ' huéspedes.', 'Mis fechas y cantidad de personas son:'],
+        en: ['Hi, I came from the website. I am interested in this listing: ', 'My dates are ', ' to ', 'We are ', ' guest.', ' guests.', 'My dates and number of guests are:'],
+        it: ['Ciao, vengo dal sito web. Mi interessa questo annuncio: ', 'Le mie date sono dal ', ' al ', 'Siamo ', ' ospite.', ' ospiti.', 'Le mie date e il numero di persone sono:'],
+        fr: ['Bonjour, je viens du site web. Cette annonce m’intéresse : ', 'Mes dates sont du ', ' au ', 'Nous sommes ', ' voyageur.', ' voyageurs.', 'Mes dates et le nombre de personnes sont :'],
+        pt: ['Olá, vim do site. Tenho interesse neste anúncio: ', 'Minhas datas são de ', ' a ', 'Somos ', ' hóspede.', ' hóspedes.', 'Minhas datas e quantidade de pessoas são:']
+      }[LANG];
+      if (!t) t = ['Hola, vengo de la página web. Me interesa el anuncio: ', 'Mis fechas son del ', ' al ', 'Somos ', ' huésped.', ' huéspedes.', 'Mis fechas y cantidad de personas son:'];
+      var parts = [t[0] + tr(name) + '.'];
+      if (dates) parts.push(t[1] + dates[0] + t[2] + dates[1] + '.');
+      if (g) parts.push(t[3] + g + (g === '1' ? t[4] : t[5]));
+      if (!dates && !g) parts.push(t[6]);
+      return parts.join(' ');
+    }
+    function updateListingWa(){
+      links.forEach(function(el){
+        el.href = 'https://wa.me/18495919771?text=' + encodeURIComponent(message(el.getAttribute('data-listing-wa')));
+      });
+    }
+    [checkIn, checkOut, guests].forEach(function(el){
+      if (!el) return;
+      el.addEventListener('change', updateListingWa);
+      el.addEventListener('input', updateListingWa);
+    });
+    onLangChange(updateListingWa);
+    updateListingWa();
+  })();
 
   /* Calculadora para dueños: ingreso bruto estimado en US$, sin
      comisiones y sin garantizar ingresos. */
