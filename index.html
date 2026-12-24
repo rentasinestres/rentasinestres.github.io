@@ -6,7 +6,8 @@
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fffdf7" />
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#102a20" />
-<meta name="description" content="Renta Sin Estrés — alojamientos en Boca Chica, Punta Cana y el Hotel Salamar en Barahona, apartamentos en renta larga por mes y publicación profesional de propiedades. Sin contratos que te aten." />
+<meta name="description" content="Renta Sin Estrés — apartamentos y villas, carros y yates con capitán en República Dominicana. Reserva fácil por WhatsApp y publicación profesional para dueños, sin contratos que te aten." />
+<link rel="canonical" href="https://rentasinestres.github.io/" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
@@ -20,7 +21,7 @@
 <meta property="og:description" content="Renta apartamentos y villas, carros y yates con capitán en República Dominicana. Reserva fácil por WhatsApp, sin estrés." />
 <meta property="og:url" content="https://rentasinestres.github.io/" />
 <meta property="og:image" content="https://rentasinestres.github.io/icon-512.png" />
-<title>Renta Sin Estrés · Boca Chica</title>
+<title>Renta Sin Estrés · Apartamentos, carros y yates</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -399,6 +400,14 @@ footer{background:var(--green);color:#dce8dc;padding:44px 0 calc(44px + max(env(
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
 footer .serif{color:#f5efdd;font-size:1.35rem}
 footer p{margin:4px 0 0;font-weight:400;font-size:1.02rem}
+.footer-legal{flex:1 1 100%;border-top:1px solid rgba(227,201,143,.35);padding-top:26px;margin-top:8px}
+.footer-legal nav{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:18px}
+.footer-legal nav a{color:#f5efdd;font-weight:700;text-decoration:none}
+.footer-legal nav a:hover{text-decoration:underline}
+.footer-legal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.footer-legal h3{color:#f5efdd;font-size:1.12rem;margin-bottom:6px}
+.footer-legal p{font-size:.98rem;line-height:1.55}
+@media (max-width:860px){.footer-legal-grid{grid-template-columns:1fr}}
 
 @media (max-width:860px){
   section{padding:60px 0}
@@ -1134,6 +1143,56 @@ body{background:var(--surface)}
   .lt-price b{font-size:2.5rem}
 }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Renta Sin Estrés",
+  "url": "https://rentasinestres.github.io/",
+  "logo": "https://rentasinestres.github.io/icon-512.png",
+  "image": "https://rentasinestres.github.io/icon-512.png",
+  "description": "Apartamentos y villas, carros y yates con capitán en República Dominicana. Reserva fácil por WhatsApp y publicación profesional para dueños.",
+  "telephone": "+1-849-591-9771",
+  "email": "rentasinestres@gmail.com",
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "República Dominicana"
+    },
+    {
+      "@type": "City",
+      "name": "Boca Chica"
+    },
+    {
+      "@type": "City",
+      "name": "Punta Cana"
+    },
+    {
+      "@type": "City",
+      "name": "Barahona"
+    }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+1-849-591-9771",
+    "contactType": "reservations",
+    "availableLanguage": [
+      "es",
+      "en",
+      "it",
+      "fr",
+      "pt"
+    ]
+  },
+  "sameAs": [
+    "https://www.instagram.com/rentasinestres.do/",
+    "https://www.threads.net/@rentasinestres.do",
+    "https://www.tiktok.com/@rentasinestres4",
+    "https://www.youtube.com/@RentaSinEstres",
+    "https://pinterest.com/rentasinestres"
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -1870,6 +1929,27 @@ body{background:var(--surface)}
       <p>Boca Chica, República Dominicana · Rentas cortas y a largo plazo</p>
     </div>
     <p>Tu propiedad rentando. Tu estadía, sin estrés.</p>
+    <div class="footer-legal">
+      <nav aria-label="Información legal">
+        <a href="#terminos">Términos</a>
+        <a href="#privacidad">Privacidad</a>
+        <a href="#cancelacion">Cancelación</a>
+      </nav>
+      <div class="footer-legal-grid">
+        <div id="terminos">
+          <h3>Términos</h3>
+          <p>La disponibilidad y el precio final se confirman antes de reservar. Una reserva queda confirmada solo cuando la plataforma la confirma o, en reserva directa, cuando confirmamos el anticipo. En vehículos y yates, las condiciones de seguro, depósito, licencia o capitán se confirman antes de pagar.</p>
+        </div>
+        <div id="privacidad">
+          <h3>Privacidad</h3>
+          <p>Usamos los datos que nos envías solo para responderte, cotizar y coordinar tu reserva. Tus favoritos, idioma y última búsqueda se guardan en tu navegador. No compartimos tus datos con terceros salvo lo necesario para completar la reserva que pediste.</p>
+        </div>
+        <div id="cancelacion">
+          <h3>Cancelación</h3>
+          <p>En Airbnb rige la política mostrada en el anuncio al pagar. En reserva directa de alojamiento, si cancelas con menos de 3 días pierdes el anticipo de US$50; con 3 días o más, te lo devolvemos o cambiamos la fecha. En vehículos y yates, la cancelación se confirma por escrito antes de pagar; en salidas en yate incluye qué pasa si el clima impide salir.</p>
+        </div>
+      </div>
+    </div>
   </div>
 </footer>
 
@@ -4234,6 +4314,13 @@ body{background:var(--surface)}
   ,["Busco renta larga", "I'm looking for a long-term rental", "Cerco un affitto a lungo termine", "Je cherche une location longue durée", "Procuro aluguel de longa temporada"]
   ,["Si buscas apartamento por mes, toca «Busco renta larga» o escríbelo aquí mismo.", "If you're looking for an apartment by the month, tap “I'm looking for a long-term rental” or write it right here.", "Se cerchi un appartamento per mese, tocca «Cerco un affitto a lungo termine» o scrivilo qui.", "Si vous cherchez un appartement au mois, touchez « Je cherche une location longue durée » ou écrivez-le ici.", "Se procura um apartamento por mês, toque em «Procuro aluguel de longa temporada» ou escreva aqui mesmo."]
   ,["Sí: tenemos una sección de renta larga en esta misma página, con apartamentos en renta fija mensual y el precio por mes claro. Ahora mismo está publicado un apartamento en Naco, Santo Domingo, de 135 m² por US$1,300 al mes; ya está disponible y pide 1 depósito + 1 mes adelantado. Si buscas otra zona, dinos zona, presupuesto y fecha de mudanza por WhatsApp y te avisamos cuando entre uno que encaje. Y si eres propietario, también publicamos tu apartamento en renta fija.", "Yes: we have a long-term rent section on this very page, with monthly fixed-rent apartments and the monthly price clear. Right now there's an apartment listed in Naco, Santo Domingo, 135 m² for US$1,300 a month; it is available now and asks for 1 deposit + 1 month in advance. If you're looking in another area, tell us your area, budget and move-in date on WhatsApp and we'll let you know when one that fits comes in. And if you're an owner, we list your apartment for fixed rent too.", "Sì: abbiamo una sezione di affitto a lungo termine in questa stessa pagina, con appartamenti in affitto mensile fisso e il prezzo al mese chiaro. In questo momento è pubblicato un appartamento a Naco, Santo Domingo, di 135 m² a US$1,300 al mese; è già disponibile e chiede 1 deposito + 1 mese anticipato. Se cerchi un'altra zona, dicci zona, budget e data di trasferimento su WhatsApp e ti avvisiamo quando ne arriva uno adatto. E se sei proprietario, pubblichiamo anche il tuo appartamento in affitto fisso.", "Oui : nous avons une section location longue durée sur cette même page, avec des appartements en location mensuelle fixe et le prix au mois clair. En ce moment, un appartement est publié à Naco, Saint-Domingue, de 135 m² pour US$1,300 par mois ; il est déjà disponible et demande 1 dépôt + 1 mois d'avance. Si vous cherchez un autre secteur, dites-nous secteur, budget et date d'emménagement par WhatsApp et nous vous préviendrons quand un logement adapté arrivera. Et si vous êtes propriétaire, nous publions aussi votre appartement en location fixe.", "Sim: temos uma seção de aluguel de longa temporada nesta mesma página, com apartamentos em aluguel mensal fixo e o preço por mês claro. Agora está publicado um apartamento no Naco, Santo Domingo, de 135 m² por US$1,300 por mês; já está disponível e pede 1 depósito + 1 mês adiantado. Se procura outra região, diga região, orçamento e data de mudança pelo WhatsApp e avisamos quando entrar um que encaixe. E se você é proprietário, também publicamos seu apartamento em aluguel fixo."]
+  ,["Información legal", "Legal information", "Informazioni legali", "Informations légales", "Informações legais"]
+  ,["Términos", "Terms", "Termini", "Conditions", "Termos"]
+  ,["Privacidad", "Privacy", "Privacy", "Confidentialité", "Privacidade"]
+  ,["La disponibilidad y el precio final se confirman antes de reservar. Una reserva queda confirmada solo cuando la plataforma la confirma o, en reserva directa, cuando confirmamos el anticipo. En vehículos y yates, las condiciones de seguro, depósito, licencia o capitán se confirman antes de pagar.", "Availability and the final price are confirmed before booking. A booking is confirmed only when the platform confirms it or, for a direct booking, when we confirm the deposit. For vehicles and yachts, insurance, security deposit, license or captain conditions are confirmed before payment.", "Disponibilità e prezzo finale vengono confermati prima di prenotare. Una prenotazione è confermata solo quando la piattaforma la conferma o, in prenotazione diretta, quando confermiamo l'acconto. Per veicoli e yacht, le condizioni di assicurazione, deposito, patente o capitano vengono confermate prima del pagamento.", "La disponibilité et le prix final sont confirmés avant de réserver. Une réservation n'est confirmée que lorsque la plateforme la confirme ou, en réservation directe, lorsque nous confirmons l'acompte. Pour les véhicules et les yachts, les conditions d'assurance, de dépôt, de permis ou de capitaine sont confirmées avant le paiement.", "A disponibilidade e o preço final são confirmados antes de reservar. Uma reserva só fica confirmada quando a plataforma a confirma ou, na reserva direta, quando confirmamos o sinal. Em veículos e iates, as condições de seguro, depósito, carteira ou capitão são confirmadas antes do pagamento."]
+  ,["Usamos los datos que nos envías solo para responderte, cotizar y coordinar tu reserva. Tus favoritos, idioma y última búsqueda se guardan en tu navegador. No compartimos tus datos con terceros salvo lo necesario para completar la reserva que pediste.", "We use the information you send us only to reply, quote and coordinate your booking. Your favorites, language and last search are stored in your browser. We do not share your information with third parties except as needed to complete the booking you requested.", "Usiamo i dati che ci invii solo per risponderti, farti un preventivo e coordinare la tua prenotazione. I tuoi preferiti, la lingua e l'ultima ricerca sono salvati nel tuo browser. Non condividiamo i tuoi dati con terzi se non quanto necessario per completare la prenotazione richiesta.", "Nous utilisons les informations que vous nous envoyez uniquement pour vous répondre, établir un devis et coordonner votre réservation. Vos favoris, votre langue et votre dernière recherche sont enregistrés dans votre navigateur. Nous ne partageons pas vos informations avec des tiers, sauf si nécessaire pour finaliser la réservation demandée.", "Usamos os dados que você nos envia apenas para responder, cotar e coordenar sua reserva. Seus favoritos, idioma e última busca ficam salvos no seu navegador. Não compartilhamos seus dados com terceiros, exceto o necessário para concluir a reserva solicitada."]
+  ,["En Airbnb rige la política mostrada en el anuncio al pagar. En reserva directa de alojamiento, si cancelas con menos de 3 días pierdes el anticipo de US$50; con 3 días o más, te lo devolvemos o cambiamos la fecha. En vehículos y yates, la cancelación se confirma por escrito antes de pagar; en salidas en yate incluye qué pasa si el clima impide salir.", "On Airbnb, the policy shown in the listing when you pay applies. For direct lodging bookings, if you cancel less than 3 days ahead you lose the US$50 deposit; with 3 days or more, we refund it or change the date. For vehicles and yachts, cancellation is confirmed in writing before payment; yacht trips include what happens if weather prevents departure.", "Su Airbnb vale la politica mostrata nell'annuncio al pagamento. In prenotazione diretta di alloggio, se cancelli con meno di 3 giorni perdi l'acconto di US$50; con 3 giorni o più, te lo rimborsiamo o cambiamo la data. Per veicoli e yacht, la cancellazione viene confermata per iscritto prima del pagamento; le uscite in yacht includono cosa succede se il meteo impedisce la partenza.", "Sur Airbnb, la politique affichée dans l'annonce au moment du paiement s'applique. En réservation directe d'hébergement, si vous annulez moins de 3 jours avant, vous perdez l'acompte de US$50 ; avec 3 jours ou plus, nous le remboursons ou changeons la date. Pour les véhicules et les yachts, l'annulation est confirmée par écrit avant le paiement ; les sorties en yacht précisent ce qui se passe si la météo empêche le départ.", "No Airbnb, vale a política mostrada no anúncio ao pagar. Na reserva direta de hospedagem, se cancelar com menos de 3 dias você perde o sinal de US$50; com 3 dias ou mais, devolvemos ou mudamos a data. Em veículos e iates, o cancelamento é confirmado por escrito antes do pagamento; passeios de iate incluem o que acontece se o clima impedir a saída."]
+  ,["Renta Sin Estrés — apartamentos y villas, carros y yates con capitán en República Dominicana. Reserva fácil por WhatsApp y publicación profesional para dueños, sin contratos que te aten.", "Renta Sin Estrés — apartments and villas, cars and yachts with captain in the Dominican Republic. Easy booking on WhatsApp and professional listing for owners, with no contract tying you down.", "Renta Sin Estrés — appartamenti e ville, auto e yacht con capitano nella Repubblica Dominicana. Prenotazione facile su WhatsApp e pubblicazione professionale per proprietari, senza contratti che ti leghino.", "Renta Sin Estrés — appartements et villas, voitures et yachts avec capitaine en République dominicaine. Réservation facile sur WhatsApp et publication professionnelle pour les propriétaires, sans contrat qui vous engage.", "Renta Sin Estrés — apartamentos e vilas, carros e iates com capitão na República Dominicana. Reserva fácil pelo WhatsApp e publicação profissional para proprietários, sem contratos que prendam você."]
   ];
   var I18N = { en:{}, it:{}, fr:{}, pt:{} };
   I18N_ROWS.forEach(function(row){
