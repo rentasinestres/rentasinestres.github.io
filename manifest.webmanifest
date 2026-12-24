@@ -1,0 +1,45 @@
+{
+  "name": "Renta Sin Estrés",
+  "short_name": "Renta Sin Estrés",
+  "description": "Apartamentos y villas, carros y yates con capitán en República Dominicana. Reserva fácil por WhatsApp.",
+  "lang": "es",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0e2a22",
+  "theme_color": "#0e2a22",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Rentar apartamento o villa",
+      "url": "./#apartamentos"
+    },
+    {
+      "name": "Rentar un carro",
+      "url": "./#vehiculos"
+    },
+    {
+      "name": "Rentar un yate",
+      "url": "./#yates"
+    }
+  ]
+}

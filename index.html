@@ -7,7 +7,19 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fffdf7" />
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#102a20" />
 <meta name="description" content="Renta Sin Estrés — alojamientos en Boca Chica, Punta Cana y el Hotel Salamar en Barahona, apartamentos en renta larga por mes y publicación profesional de propiedades. Sin contratos que te aten." />
-<link rel="icon" href="data:," />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Renta Sin Estrés" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Renta Sin Estrés" />
+<meta property="og:title" content="Renta Sin Estrés · Apartamentos, carros y yates" />
+<meta property="og:description" content="Renta apartamentos y villas, carros y yates con capitán en República Dominicana. Reserva fácil por WhatsApp, sin estrés." />
+<meta property="og:url" content="https://rentasinestres.github.io/" />
+<meta property="og:image" content="https://rentasinestres.github.io/icon-512.png" />
 <title>Renta Sin Estrés · Boca Chica</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,7 +61,7 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:16px;paddi
 .navlinks a.btn-gold{color:#1d1607;text-shadow:none}
 .navlinks a:hover{opacity:1;color:var(--gold2)}
 .lang-switch{display:flex;gap:2px;padding:4px;border:1px solid rgba(227,201,143,.65);border-radius:999px;background:rgba(3,17,11,.72)}
-.lang-switch button{font:inherit;font-size:.92rem;font-weight:700;letter-spacing:.04em;color:#fdf9ee;background:transparent;border:0;border-radius:999px;padding:8px 11px;min-height:40px;cursor:pointer}
+.lang-switch button{font:inherit;font-size:.92rem;font-weight:700;letter-spacing:.04em;color:#fdf9ee;background:transparent;border:0;border-radius:999px;padding:10px 12px;min-height:44px;min-width:44px;cursor:pointer}
 .lang-switch button:hover{color:var(--gold2)}
 .lang-switch button[aria-pressed="true"]{background:var(--gold);color:#1d1607}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:56px;padding:14px 30px;border-radius:999px;
@@ -637,7 +649,7 @@ body{background:var(--surface)}
   .apt .gal-track figure{aspect-ratio:1/1}
   .apt .gal-btn{display:none}
   .listing-badge{font-size:.82rem;padding:6px 11px;top:10px;left:10px;border-radius:14px}
-  .fav-btn{top:2px;right:2px;width:44px;height:44px}
+  .fav-btn{top:2px;right:2px;width:48px;height:48px}
   .fav-btn svg{width:24px;height:24px}
   .listing-title{font-size:1rem}
   .listing-total{font-size:.96rem}
@@ -869,7 +881,7 @@ body{background:var(--surface)}
 .fav-head p{margin:4px 0 0;color:var(--muted);font-size:1.06rem}
 .fav-empty{text-align:left}
 .fav-empty svg{width:40px;height:40px;color:var(--gold-ink);margin-bottom:10px}
-.share-btn{position:absolute;top:62px;right:12px;z-index:3;width:40px;height:40px;border:0;border-radius:50%;
+.share-btn{position:absolute;top:60px;right:10px;z-index:3;width:48px;height:48px;border:0;border-radius:50%;
   background:rgba(255,255,255,.96);color:#12211a;display:grid;place-items:center;cursor:pointer;
   box-shadow:0 2px 10px rgba(18,33,26,.22)}
 .share-btn:hover{background:#ffffff}
@@ -909,11 +921,27 @@ body{background:var(--surface)}
 .owner-cta-card p{margin:10px 0 0;font-size:1.18rem;color:#e8f1e4;max-width:560px}
 .owner-cta-card .btn{flex:none}
 .bottom-nav{display:none}
+/* Acceso rápido tipo app: WhatsApp flotante en pantallas grandes
+   (en el teléfono ya vive en la barra inferior) y botón de
+   instalar cuando el navegador lo permite. */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:56;display:inline-flex;align-items:center;gap:10px;
+  min-height:60px;padding:14px 24px;border-radius:999px;background:#128c4a;color:#ffffff;text-decoration:none;
+  font-weight:700;font-size:1.08rem;box-shadow:0 12px 30px rgba(3,17,11,.35)}
+.wa-float svg{width:26px;height:26px;flex:none}
+.wa-float:hover{background:#0f7a3d}
+.install-btn{position:fixed;left:22px;bottom:22px;z-index:56;display:inline-flex;align-items:center;gap:9px;
+  min-height:56px;padding:13px 22px;border-radius:999px;border:1px solid var(--line);background:var(--surface);
+  color:var(--ink);font:inherit;font-weight:700;font-size:1.02rem;cursor:pointer;box-shadow:0 12px 30px rgba(3,17,11,.25)}
+.install-btn[hidden]{display:none!important}
+@media (max-width:760px){
+  .wa-float{display:none}
+  .install-btn{left:14px;bottom:calc(146px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
 @media (max-width:760px){
   .quick-filters{gap:0}
   .quick-filters button{flex:1 1 0;min-width:0;padding:8px 2px 10px;font-size:.92rem;line-height:1.2}
   .quick-filters button svg{width:26px;height:26px}
-  .share-btn{top:52px;right:8px;width:38px;height:38px}
+  .share-btn{top:54px;right:6px;width:48px;height:48px}
   .faq-grid{grid-template-columns:1fr 1fr;gap:12px}
   .faq-grid article{padding:20px 18px}
   .owner-cta{padding-bottom:60px}
@@ -2679,6 +2707,8 @@ body{background:var(--surface)}
   </div>
 </div>
 
+<a class="wa-float" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20informaci%C3%B3n%20de%20Renta%20Sin%20Estr%C3%A9s." target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp al +1 849-591-9771"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2.2-1-1 .8a6.5 6.5 0 0 1-2-2l.8-1-1-2.2z" fill="currentColor" stroke="none"/></svg><span>WhatsApp</span></a>
+<button type="button" class="install-btn" id="installBtn" hidden>Instalar app</button>
 <nav class="bottom-nav" aria-label="Navegación principal">
   <button type="button" id="navExplore" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4-4"/></svg><span>Explora</span></button>
   <button type="button" id="navFavs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg><span>Favoritos</span><span class="nav-badge" id="favBadge" hidden></span></button>
@@ -2740,6 +2770,12 @@ body{background:var(--surface)}
       if (q) wanted = q[1].toLowerCase();
     } catch (e) {}
     if (!wanted) {
+      try {
+        var savedLang = window.localStorage.getItem('rse-lang');
+        if (savedLang && LANGS.indexOf(savedLang) !== -1) wanted = savedLang;
+      } catch (e) {}
+    }
+    if (!wanted) {
       var prefs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'es'];
       for (var i = 0; i < prefs.length; i++) {
         var code = String(prefs[i]).toLowerCase().slice(0, 2);
@@ -2750,6 +2786,7 @@ body{background:var(--surface)}
   })();
   var I18N_ROWS = [
   ["Rentar", "Rent", "Noleggia", "Louer", "Alugar"],
+  ["Instalar app", "Install app", "Installa l'app", "Installer l'app", "Instalar app"],
   ["Publicar lo mío", "List mine", "Pubblica il mio", "Publier le mien", "Publicar o meu"],
   ["¿Qué quieres rentar?", "What do you want to rent?", "Cosa vuoi noleggiare?", "Que voulez-vous louer ?", "O que você quer alugar?"],
   ["¿Qué quieres publicar?", "What do you want to list?", "Cosa vuoi pubblicare?", "Que voulez-vous publier ?", "O que você quer publicar?"],
@@ -4319,6 +4356,7 @@ body{background:var(--surface)}
   function setLang(code){
     if (LANGS.indexOf(code) === -1) return;
     LANG = code;
+    try { window.localStorage.setItem('rse-lang', code); } catch (e) {}
     applyStaticLang();
     langListeners.forEach(function(fn){ fn(); });
   }
@@ -4552,10 +4590,22 @@ body{background:var(--surface)}
       var total = listingEls.filter(isFav).length;
       if (badge) { badge.hidden = !total; badge.textContent = total || ''; }
     }
+    /* Favoritos guardados en el teléfono, como en las apps grandes:
+       el corazón sigue marcado cuando el huésped vuelve. */
+    var savedFavs = [];
+    try { savedFavs = JSON.parse(window.localStorage.getItem('rse-favs') || '[]') || []; } catch (e) { savedFavs = []; }
     listingEls.forEach(function(el){
       var btn = el.querySelector('.fav-btn');
-      if (btn) btn.addEventListener('click', function(){
+      if (!btn) return;
+      if (savedFavs.indexOf(el.getAttribute('data-listing')) !== -1) {
+        btn.setAttribute('aria-pressed', 'true');
+      }
+      btn.addEventListener('click', function(){
         btn.setAttribute('aria-pressed', btn.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+        try {
+          window.localStorage.setItem('rse-favs', JSON.stringify(
+            listingEls.filter(isFav).map(function(x){ return x.getAttribute('data-listing'); })));
+        } catch (e) {}
         if (favOnly) tripRender(); else favRender();
       });
     });
@@ -4913,6 +4963,14 @@ body{background:var(--surface)}
       if (!zoneInput.value.trim()) { zoneCloseSuggestions(); zoneShowAll(!!tripState); }
       else zoneSearch(zoneInput.value);
       zoneInput.blur();
+      try {
+        window.localStorage.setItem('rse-search', JSON.stringify({
+          zone: zoneInput.value.trim(),
+          checkIn: checkInEl ? checkInEl.value : '',
+          checkOut: checkOutEl ? checkOutEl.value : '',
+          guests: guestsEl ? guestsEl.value : ''
+        }));
+      } catch (e) {}
       closeSearchSheet();
       var target = zoneState.mode === 'none' ? zoneEmpty : document.getElementById('apartamentos');
       var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -4981,6 +5039,7 @@ body{background:var(--surface)}
     var favExplore = document.getElementById('favExplore');
     if (favExplore) favExplore.addEventListener('click', function(){ goExplore(false); });
     function zoneReset(){
+      try { window.localStorage.removeItem('rse-search'); } catch (e) {}
       zoneInput.value = '';
       if (checkInEl) checkInEl.value = '';
       if (checkOutEl) checkOutEl.value = '';
@@ -5020,6 +5079,31 @@ body{background:var(--surface)}
       zoneRender();
       if (!zoneBox.hidden) zoneOpenSuggestions();
     });
+    /* Última búsqueda recordada: al volver, el huésped encuentra su
+       zona, fechas y huéspedes ya puestos, sin empezar de cero. */
+    (function restoreSearch(){
+      var saved = null;
+      try { saved = JSON.parse(window.localStorage.getItem('rse-search') || 'null'); } catch (e) {}
+      if (!saved) return;
+      if (saved.zone) zoneInput.value = saved.zone;
+      if (guestsEl && saved.guests) guestsEl.value = saved.guests;
+      var today = new Date(); today = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+      var ci = tripParse(saved.checkIn), co = tripParse(saved.checkOut);
+      if (ci && co && ci >= today && co > ci) {
+        if (checkInEl) checkInEl.value = saved.checkIn;
+        if (checkOutEl) checkOutEl.value = saved.checkOut;
+      }
+      readTrip();
+      var place = null;
+      zonePlaces.forEach(function(pl){ if (pl.name === saved.zone) place = pl; });
+      if (place) {
+        zoneState = { mode: 'zone', zone: place.zone, query: '', searched: true };
+        syncChips(place.zone);
+      } else if (tripState) {
+        zoneState = { mode: 'all', zone: null, query: '', searched: true };
+      }
+      zoneX.hidden = !zoneInput.value;
+    })();
     zoneRender();
   })();
 
@@ -7065,6 +7149,33 @@ body{background:var(--surface)}
   renderShareLabels();
   var initialDetail = detailKeyFromHash();
   if (initialDetail) openListingDetail(initialDetail, false);
+
+  /* Instalable como app: el botón aparece solo cuando el navegador
+     ofrece instalar; en iPhone se instala desde Compartir. */
+  var deferredInstall = null;
+  var installBtn = document.getElementById('installBtn');
+  window.addEventListener('beforeinstallprompt', function(e){
+    e.preventDefault();
+    deferredInstall = e;
+    if (installBtn) installBtn.hidden = false;
+  });
+  if (installBtn) installBtn.addEventListener('click', function(){
+    if (!deferredInstall) return;
+    deferredInstall.prompt();
+    deferredInstall.userChoice.then(function(){
+      deferredInstall = null;
+      installBtn.hidden = true;
+    });
+  });
+  window.addEventListener('appinstalled', function(){
+    deferredInstall = null;
+    if (installBtn) installBtn.hidden = true;
+  });
+  if ('serviceWorker' in navigator && window.location.protocol === 'https:') {
+    window.addEventListener('load', function(){
+      navigator.serviceWorker.register('sw.js').catch(function(){});
+    });
+  }
 })();
 </script>
 </body>
