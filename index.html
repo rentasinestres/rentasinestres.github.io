@@ -804,7 +804,15 @@ body{background:var(--surface)}
 .booking-line{margin:12px 0 0;font-size:1.06rem;color:var(--muted)}
 .booking-card .apt-actions{grid-template-columns:1fr;margin-top:20px;padding-top:0}
 .booking-note{margin:14px 0 0;text-align:center;font-size:.98rem;color:var(--muted)}
-.detail-bottom{display:none}
+.detail-bottom{flex:none;display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:12px max(18px,calc((100vw - 1080px)/2)) calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  border-top:1px solid var(--line);background:var(--surface);box-shadow:0 -8px 28px rgba(18,33,26,.10);z-index:2}
+.detail-bottom p{margin:0;font-size:1rem;color:var(--muted);line-height:1.35;min-width:0}
+.detail-bottom p b{color:var(--ink);font-size:1.16rem}
+.detail-bottom-actions{display:flex;align-items:center;gap:10px;flex:none;flex-wrap:wrap;justify-content:flex-end}
+.detail-bottom .btn{min-height:52px;padding:12px 24px;white-space:nowrap}
+.publish-top{display:none;margin:18px 0 4px}
+@media (max-width:900px){.publish-top{display:block}}
 .detail .ways{margin-top:56px;border-top:1px solid var(--line);padding-top:44px}
 .detail .way,.detail .estimator{background:var(--bg)}
 .detail .note{margin-top:26px;max-width:860px}
@@ -833,12 +841,11 @@ body{background:var(--surface)}
   .cal-months .cal-month:nth-child(2){display:none}
   .amen-grid{gap:2px 22px}
   .amen-grid li{font-size:1.04rem;gap:11px}
-  .detail-bottom{flex:none;display:flex;align-items:center;justify-content:space-between;
-    gap:18px;padding:12px 18px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
-    border-top:1px solid var(--line);background:var(--surface)}
-  .detail-bottom p{margin:0;font-size:1rem;color:var(--muted);line-height:1.35;min-width:0}
-  .detail-bottom p b{color:var(--ink);font-size:1.14rem}
-  .detail-bottom .btn{flex:none;min-height:52px;padding:12px 34px}
+  .detail-bottom{gap:8px 10px;padding:10px 12px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .detail-bottom p{flex:1 1 92px;font-size:.92rem}
+  .detail-bottom p b{font-size:1.05rem}
+  .detail-bottom-actions{flex:2 1 230px;gap:7px}
+  .detail-bottom .btn{min-height:48px;padding:10px 13px;font-size:.94rem}
 }
 
 /* ===== Idioma: el selector tradicional =====
@@ -1881,6 +1888,18 @@ section,[id]{scroll-margin-top:178px}
       <p class="kicker">Vehículos en renta</p>
       <h2>Carros para moverte en República Dominicana</h2>
       <p class="lead">Estamos incorporando los primeros vehículos verificados para nuestros huéspedes y clientes. Dinos qué necesitas y tus fechas por WhatsApp, y te confirmamos disponibilidad y precio claro antes de reservar.</p>
+      <div class="rental-cta">
+        <div>
+          <h3>¿Tienes un vehículo para rentar?</h3>
+          <p>Lo publicamos gratis y te traemos clientes.</p>
+        </div>
+        <div class="rental-actions">
+          <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Tengo%20un%20veh%C3%ADculo%20para%20rentar%20y%20quiero%20publicarlo%20gratis%20con%20Renta%20Sin%20Estr%C3%A9s.%20Es%20un%3A" target="_blank" rel="noopener">Publicar mi vehículo</a>
+          <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20rentar%20un%20veh%C3%ADculo.%20Fechas%20y%20tipo%20de%20veh%C3%ADculo%3A" target="_blank" rel="noopener">Pedir un vehículo por WhatsApp</a>
+        </div>
+      </div>
+    
+
       <div class="rental-grid">
         <article class="rental-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v3m16-3v3M3 16l1.7-5.2A2 2 0 0 1 6.6 9.5h10.8a2 2 0 0 1 1.9 1.3L21 16M3 16h18M7 13h.01M17 13h.01"/></svg><h3>Vehículo económico</h3><p>Ideal para moverte por Boca Chica y Santo Domingo gastando poco en combustible.</p></article>
         <article class="rental-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17v2m18-2v2M3 17h18M4 17l1-6h14l1 6M7 11l2-4h6l2 4M7.5 14h.01M16.5 14h.01"/></svg><h3>SUV</h3><p>Más espacio y comodidad para familia, equipaje y viajes más largos por el país.</p></article>
@@ -1894,16 +1913,6 @@ section,[id]{scroll-margin-top:178px}
           <li>Licencia de conducir válida del conductor</li>
         </ul>
       </div>
-      <div class="rental-cta">
-        <div>
-          <h3>¿Tienes un vehículo para rentar?</h3>
-          <p>Lo publicamos gratis y te traemos clientes.</p>
-        </div>
-        <div class="rental-actions">
-          <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Tengo%20un%20veh%C3%ADculo%20para%20rentar%20y%20quiero%20publicarlo%20gratis%20con%20Renta%20Sin%20Estr%C3%A9s.%20Es%20un%3A" target="_blank" rel="noopener">Publicar mi vehículo</a>
-          <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20rentar%20un%20veh%C3%ADculo.%20Fechas%20y%20tipo%20de%20veh%C3%ADculo%3A" target="_blank" rel="noopener">Pedir un vehículo por WhatsApp</a>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -1912,6 +1921,18 @@ section,[id]{scroll-margin-top:178px}
       <p class="kicker">Yates con capitán</p>
       <h2>Salidas en yate con capitán</h2>
       <p class="lead">Estamos incorporando los primeros yates y operadores verificados. Dinos tu fecha y cuántas personas vienen por WhatsApp, y te confirmamos disponibilidad y precio claro antes de reservar.</p>
+      <div class="rental-cta">
+        <div>
+          <h3>¿Tienes un yate o haces salidas?</h3>
+          <p>Lo publicamos gratis y te traemos clientes.</p>
+        </div>
+        <div class="rental-actions">
+          <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Tengo%20un%20yate%20/%20hago%20salidas%20y%20quiero%20publicarlo%20gratis%20con%20Renta%20Sin%20Estr%C3%A9s.%20Mi%20yate%20es%3A" target="_blank" rel="noopener">Publicar mi yate</a>
+          <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20una%20salida%20en%20yate%20con%20capit%C3%A1n.%20Fecha%20y%20cu%C3%A1ntas%20personas%3A" target="_blank" rel="noopener">Pedir una salida por WhatsApp</a>
+        </div>
+      </div>
+    
+
       <div class="rental-grid">
         <article class="rental-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15h16l-1.8 4H6L4 15ZM12 15V5m0 0 5 6h-5m0-4-4 4h4"/></svg><h3>Yate con capitán</h3><p>Salidas siempre con capitán y tripulación: tú solo disfrutas el mar.</p></article>
         <article class="rental-card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="10" r="4"/><path d="M12 2v2m0 12v2M4 10H2m20 0h-2M2.5 20c2-1.6 4-1.6 6 0s4 1.6 6 0 4-1.6 6 0"/></svg><h3>Salida privada</h3><p>El yate solo para tu grupo: cumpleaños, familia o una tarde diferente.</p></article>
@@ -1925,16 +1946,6 @@ section,[id]{scroll-margin-top:178px}
           <li>Política de cancelación por clima explicada al reservar</li>
         </ul>
       </div>
-      <div class="rental-cta">
-        <div>
-          <h3>¿Tienes un yate o haces salidas?</h3>
-          <p>Lo publicamos gratis y te traemos clientes.</p>
-        </div>
-        <div class="rental-actions">
-          <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Tengo%20un%20yate%20/%20hago%20salidas%20y%20quiero%20publicarlo%20gratis%20con%20Renta%20Sin%20Estr%C3%A9s.%20Mi%20yate%20es%3A" target="_blank" rel="noopener">Publicar mi yate</a>
-          <a class="btn btn-wa" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20una%20salida%20en%20yate%20con%20capit%C3%A1n.%20Fecha%20y%20cu%C3%A1ntas%20personas%3A" target="_blank" rel="noopener">Pedir una salida por WhatsApp</a>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -1945,6 +1956,7 @@ section,[id]{scroll-margin-top:178px}
           <p class="kicker">Para dueños de propiedades</p>
           <h2>¿Tu apartamento sigue vacío?</h2>
           <p class="lead">Lo publicamos donde los huéspedes realmente buscan, con fotos, precios y atención profesional — para que recibas más reservas sin ocuparte de publicar ni responder mensajes.</p>
+          <p class="publish-top"><a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20el%20diagn%C3%B3stico%20gratis%20para%20mi%20apartamento.%20Quiero%20ofrecerlo%20para%20que%20lo%20manejen%20con%20sus%20t%C3%A9rminos%20y%20condiciones." target="_blank" rel="noopener">Pedir diagnóstico por WhatsApp</a></p>
           <ul class="benefits">
             <li><span class="n">01</span><div><b>Publicación en todas las plataformas</b><span>Airbnb, Booking.com, Vrbo, Expedia y Facebook Marketplace, con un solo calendario cuidado a mano.</span></div></li>
             <li><span class="n">02</span><div><b>Precios por temporada y canal</b><span>Revisamos tarifas por temporada, fin de semana y canal de reserva; el precio final se confirma antes de reservar.</span></div></li>
@@ -2838,7 +2850,11 @@ section,[id]{scroll-margin-top:178px}
   </div>
   <div class="detail-bottom">
     <p id="detailBottomPrice"></p>
-    <button type="button" class="btn btn-green" id="detailBookBtn">Reservar</button>
+    <div class="detail-bottom-actions">
+      <button type="button" class="btn btn-green" id="detailBookBtn">Reservar</button>
+      <button type="button" class="btn btn-chat listing-chat" id="detailChatBtn"><span class="dot" aria-hidden="true"></span>Chat · respuesta inmediata</button>
+      <a class="btn btn-wa listing-wa" id="detailWaBtn" href="https://wa.me/18495919771" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+    </div>
   </div>
 </div>
 
@@ -7436,6 +7452,8 @@ section,[id]{scroll-margin-top:178px}
     if (!card || !art) return;
     detailTopTitle.textContent = art.querySelector('.detail-head h2').textContent;
     detailBottomPrice.innerHTML = card.querySelector('[data-listing-total]').innerHTML;
+    var cardWa = card.querySelector('.listing-wa');
+    if (cardWa) document.getElementById('detailWaBtn').href = cardWa.href;
     var salAir = art.querySelector('[data-airbnb-sal]');
     if (salAir) salAir.href = salAir.getAttribute('data-airbnb-sal') +
       (card.dataset.checkIn
@@ -7515,10 +7533,10 @@ section,[id]{scroll-margin-top:178px}
   }
   document.getElementById('detailBack').addEventListener('click', detailBackAction);
   document.getElementById('detailBookBtn').addEventListener('click', function(){
-    if (!detailKey) return;
-    var booking = detailArticle(detailKey).querySelector('[data-booking]');
-    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (booking) booking.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'center' });
+    if (detailKey) openListingChat(detailKey);
+  });
+  document.getElementById('detailChatBtn').addEventListener('click', function(){
+    if (detailKey) openListingChat(detailKey);
   });
   Array.prototype.forEach.call(document.querySelectorAll('[data-listing]'), function(card){
     card.addEventListener('click', function(e){
