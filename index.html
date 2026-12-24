@@ -334,6 +334,24 @@ select{font:inherit;font-size:1.08rem;padding:12px 14px;border-radius:12px;borde
 .rental-actions{display:flex;gap:12px;flex-wrap:wrap}
 @media (max-width:820px){.rental-grid,.rental-trust ul{grid-template-columns:1fr}.rental-cta{padding:26px 24px}}
 
+
+  /* Calculadora para dueños y sello Verificado (23 dic 2026) */
+  .verified-badge{display:inline-flex;align-items:center;gap:6px;margin:2px 0 6px;padding:4px 11px;border-radius:999px;background:#e7f3e8;color:#14532d;font-size:.92rem;font-weight:800;line-height:1.3}
+  .verified-badge svg{width:16px;height:16px;flex:none}
+  .detail-head .verified-badge{margin-top:8px}
+  .owner-calc{margin-top:44px;border:1px solid rgba(198,161,91,.55);border-radius:20px;padding:34px;background:rgba(255,255,255,.04)}
+  .owner-calc h3{font-size:1.9rem;color:#fdf9ee;margin:0 0 8px}
+  .owner-calc .calc-lead{color:#e0ebdf;font-size:1.12rem;margin:0 0 24px;max-width:720px}
+  .calc-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;align-items:end}
+  .calc-field label{display:block;font-weight:800;color:#fdf9ee;margin-bottom:8px;font-size:1.05rem}
+  .calc-field select,.calc-field input[type=number]{width:100%;min-height:56px;border-radius:14px;border:1px solid rgba(240,234,217,.4);background:#fdf9ee;color:#12211a;font:inherit;font-size:1.15rem;font-weight:700;padding:10px 14px}
+  .calc-field input[type=range]{width:100%;margin-top:12px;accent-color:var(--gold)}
+  .calc-result{margin-top:24px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+  .calc-result .calc-amount{font-size:2.1rem;font-weight:900;color:var(--gold2);line-height:1.15}
+  .calc-result .calc-sub{color:#e0ebdf;font-size:1.08rem;margin-top:4px}
+  .calc-note{color:#cfdccf;font-size:.98rem;margin:16px 0 0}
+  @media (max-width:820px){.calc-grid{grid-template-columns:1fr}.owner-calc{padding:26px 22px}.calc-result .calc-amount{font-size:1.8rem}}
+
 /* Selector principal: Rentar / Publicar lo mío */
 .rent-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
 .rent-main-btn{min-height:64px;border-radius:999px;border:1px solid var(--gold);font:inherit;font-size:1.25rem;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 22px;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
@@ -1418,6 +1436,7 @@ body{background:var(--surface)}
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#a103">Apartamento en Boca Chica · A103</a></h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-total" data-listing-total><b>US$66</b> por noche</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a103" href="https://www.airbnb.com/rooms/1773255759552724708" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1443,6 +1462,7 @@ body{background:var(--surface)}
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#b302">Apartamento en Boca Chica · B302</a></h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="b302" href="https://www.airbnb.com/rooms/1777625529355805770" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1468,6 +1488,7 @@ body{background:var(--surface)}
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#a301">Apartamento en Boca Chica · A301</a></h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-total" data-listing-total><b>US$53</b> por noche · dom.–jue.</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="a301" href="https://www.airbnb.com/rooms/1777629428289914845" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1501,6 +1522,7 @@ body{background:var(--surface)}
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#costa-bavaro">Apartamento en Punta Cana</a></h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-total" data-listing-total><b>US$65</b> por noche · mínimo 2 noches · limpieza US$35</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="pc" href="https://es.airbnb.com/rooms/1844585153792258549" target="_blank" rel="noopener">Reservar en Airbnb</a>
   
@@ -1533,6 +1555,7 @@ body{background:var(--surface)}
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#tanama-lodge">Apartamento en Cap Cana</a></h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-total" data-listing-total><b>US$120</b> por noche · mínimo 2 noches · limpieza US$50</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="cap" href="https://es.airbnb.com/rooms/1846439605029847989" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1563,6 +1586,7 @@ body{background:var(--surface)}
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-sencilla">Hotel Salamar · Habitación Sencilla</a></h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-total" data-listing-total><b>RD$1,300</b> por noche · directo</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-sencilla" href="https://es.airbnb.com/rooms/1845215334136001821" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1588,6 +1612,7 @@ body{background:var(--surface)}
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-standard">Hotel Salamar · Habitación Standard</a></h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-total" data-listing-total><b>RD$1,800</b> por noche · directo</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-standard" href="https://es.airbnb.com/rooms/1845211845977776074" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1613,6 +1638,7 @@ body{background:var(--surface)}
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-doble">Hotel Salamar · Habitación Doble</a></h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-total" data-listing-total><b>RD$2,300</b> por noche · directo</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-doble" href="https://es.airbnb.com/rooms/1845213698917792014" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1638,6 +1664,7 @@ body{background:var(--surface)}
           </div>
           <div class="listing-info">
             <h3 class="listing-title"><a href="#salamar-triple">Hotel Salamar · Habitación Triple</a></h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
             <p class="listing-total" data-listing-total><b>RD$2,800</b> por noche · directo</p>
             <a class="btn btn-airbnb listing-airbnb" data-airbnb-card="sal-triple" href="https://es.airbnb.com/rooms/1845214571695420700" target="_blank" rel="noopener">Reservar en Airbnb</a>
           </div>
@@ -1685,6 +1712,7 @@ body{background:var(--surface)}
             </div>
             <div class="listing-info">
               <h3 class="listing-title">Apartamento en Naco · Santo Domingo</h3>
+            <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
               <p class="listing-total"><b>US$1,300</b> por mes · mantenimiento incluido</p>
               <p class="listing-specs">2 habitaciones · 2.5 baños · 135 m² · 1 parqueo · amueblado</p>
               <details class="listing-details">
@@ -1853,6 +1881,38 @@ body{background:var(--surface)}
           <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20el%20diagn%C3%B3stico%20gratis%20para%20mi%20apartamento.%20Quiero%20ofrecerlo%20para%20que%20lo%20manejen%20con%20sus%20t%C3%A9rminos%20y%20condiciones." target="_blank" rel="noopener" style="margin-top:10px">Pedir diagnóstico por WhatsApp</a>
         </aside>
       </div>
+      <div class="owner-calc" id="calculadora">
+        <h3>¿Cuánto podrías ganar?</h3>
+        <p class="calc-lead">Haz la cuenta en segundos: elige qué quieres publicar, tu precio y cuántas noches o días al mes podrías rentarlo.</p>
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label for="calcType">¿Qué quieres publicar?</label>
+            <select id="calcType">
+              <option value="apartamento">Apartamento</option>
+              <option value="villa">Villa</option>
+              <option value="carro">Carro</option>
+              <option value="yate">Yate</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="calcPrice" id="calcPriceLabel">Precio por noche (US$)</label>
+            <input type="number" id="calcPrice" min="0" step="1" inputmode="numeric" value="65">
+          </div>
+          <div class="calc-field">
+            <label for="calcQty" id="calcQtyLabel">Noches al mes</label>
+            <input type="number" id="calcQty" min="0" max="31" step="1" inputmode="numeric" value="10">
+            <input type="range" id="calcQtyRange" min="0" max="31" step="1" value="10" aria-label="Noches al mes">
+          </div>
+        </div>
+        <div class="calc-result">
+          <div>
+            <div class="calc-amount" id="calcAmount">US$650 al mes</div>
+            <div class="calc-sub" id="calcSub">Ingreso bruto estimado: US$7,800 al año</div>
+          </div>
+          <a class="btn btn-gold" href="https://wa.me/18495919771?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20web.%20Quiero%20publicar%20lo%20m%C3%ADo%20gratis%20con%20Renta%20Sin%20Estr%C3%A9s." target="_blank" rel="noopener">Publicar lo mío por WhatsApp</a>
+        </div>
+        <p class="calc-note">Es una estimación bruta para que hagas tu cuenta: no es una garantía de ingresos. La ocupación real depende de la zona, el precio y la temporada.</p>
+      </div>
     </div>
   </section>
 
@@ -1965,6 +2025,7 @@ body{background:var(--surface)}
         <div class="detail-head">
           <h2>Modern Stay · A103 · Edificio verde</h2>
           <p class="detail-place">Boca Chica, Residencial Randy</p>
+          <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
           <p class="detail-rating">★ 4.67 · 3 reseñas</p>
         </div>
           <div class="gallery detail-gallery" data-name="Modern Stay A103">
@@ -2057,6 +2118,7 @@ body{background:var(--surface)}
         <div class="detail-head">
           <h2>Apartamento B302 · Edificio azul</h2>
           <p class="detail-place">Boca Chica, Residencial Randy</p>
+          <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
         </div>
           <div class="gallery detail-gallery" data-name="Apartamento B302">
             <div class="gal-track">
@@ -2148,6 +2210,7 @@ body{background:var(--surface)}
         <div class="detail-head">
           <h2>Apartamento A301 · Edificio verde</h2>
           <p class="detail-place">Boca Chica, Residencial Randy</p>
+          <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
         </div>
           <div class="gallery detail-gallery" data-name="Apartamento A301">
             <div class="gal-track">
@@ -2239,6 +2302,7 @@ body{background:var(--surface)}
         <div class="detail-head">
           <h2>Apartamento con piscina · Villa del Sol</h2>
           <p class="detail-place">Punta Cana, Costa Bávaro</p>
+          <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
         </div>
           <div class="gallery detail-gallery" data-name="Apartamento de Punta Cana">
             <div class="gal-track">
@@ -2312,6 +2376,7 @@ body{background:var(--surface)}
         <div class="detail-head">
           <h2>Apartamento con piscina en Tanama Lodge</h2>
           <p class="detail-place">Cap Cana, Las Canas</p>
+          <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
         </div>
           <div class="gallery detail-gallery" data-name="Apartamento en Cap Cana">
             <div class="gal-track">
@@ -2389,6 +2454,7 @@ body{background:var(--surface)}
         <div class="detail-head">
           <h2>Hotel Salamar · Habitación Sencilla</h2>
           <p class="detail-place">Playa Saladilla, Barahona</p>
+          <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
         </div>
           <div class="gallery detail-gallery" data-name="Hotel Salamar · Habitación Sencilla">
             <div class="gal-track">
@@ -2465,6 +2531,7 @@ body{background:var(--surface)}
         <div class="detail-head">
           <h2>Hotel Salamar · Habitación Standard</h2>
           <p class="detail-place">Playa Saladilla, Barahona</p>
+          <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
         </div>
           <div class="gallery detail-gallery" data-name="Hotel Salamar · Habitación Standard">
             <div class="gal-track">
@@ -2541,6 +2608,7 @@ body{background:var(--surface)}
         <div class="detail-head">
           <h2>Hotel Salamar · Habitación Doble</h2>
           <p class="detail-place">Playa Saladilla, Barahona</p>
+          <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
         </div>
           <div class="gallery detail-gallery" data-name="Hotel Salamar · Habitación Doble">
             <div class="gal-track">
@@ -2617,6 +2685,7 @@ body{background:var(--surface)}
         <div class="detail-head">
           <h2>Hotel Salamar · Habitación Triple</h2>
           <p class="detail-place">Playa Saladilla, Barahona</p>
+          <span class="verified-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/></svg>Verificado</span>
         </div>
           <div class="gallery detail-gallery" data-name="Hotel Salamar · Habitación Triple">
             <div class="gal-track">
@@ -2865,6 +2934,22 @@ body{background:var(--surface)}
     LANG = wanted || 'es';
   })();
   var I18N_ROWS = [
+  ["Verificado", "Verified", "Verificato", "Vérifié", "Verificado"],
+  ["¿Cuánto podrías ganar?", "How much could you earn?", "Quanto potresti guadagnare?", "Combien pourriez-vous gagner ?", "Quanto você poderia ganhar?"],
+  ["Haz la cuenta en segundos: elige qué quieres publicar, tu precio y cuántas noches o días al mes podrías rentarlo.", "Do the math in seconds: choose what you want to list, your price and how many nights or days a month you could rent it.", "Fai il conto in pochi secondi: scegli cosa vuoi pubblicare, il tuo prezzo e quante notti o giorni al mese potresti affittarlo.", "Faites le calcul en quelques secondes : choisissez ce que vous voulez publier, votre prix et combien de nuits ou de jours par mois vous pourriez le louer.", "Faça a conta em segundos: escolha o que quer publicar, seu preço e quantas noites ou dias por mês poderia alugar."],
+  ["Precio por noche (US$)", "Price per night (US$)", "Prezzo per notte (US$)", "Prix par nuit (US$)", "Preço por noite (US$)"],
+  ["Precio por día (US$)", "Price per day (US$)", "Prezzo al giorno (US$)", "Prix par jour (US$)", "Preço por dia (US$)"],
+  ["Precio por salida (US$)", "Price per trip (US$)", "Prezzo per uscita (US$)", "Prix par sortie (US$)", "Preço por saída (US$)"],
+  ["Noches al mes", "Nights per month", "Notti al mese", "Nuits par mois", "Noites por mês"],
+  ["Días al mes", "Days per month", "Giorni al mese", "Jours par mois", "Dias por mês"],
+  ["Salidas al mes", "Trips per month", "Uscite al mese", "Sorties par mois", "Saídas por mês"],
+  ["al mes", "per month", "al mese", "par mois", "por mês"],
+  ["Ingreso bruto estimado: ", "Estimated gross income: ", "Reddito lordo stimato: ", "Revenu brut estimé : ", "Renda bruta estimada: "],
+  [" al año", " per year", " all'anno", " par an", " por ano"],
+  ["Publicar lo mío por WhatsApp", "List mine on WhatsApp", "Pubblica il mio su WhatsApp", "Publier le mien sur WhatsApp", "Publicar o meu no WhatsApp"],
+  ["Es una estimación bruta para que hagas tu cuenta: no es una garantía de ingresos. La ocupación real depende de la zona, el precio y la temporada.", "This is a gross estimate to do your math: it is not a guarantee of income. Real occupancy depends on the area, price and season.", "È una stima lorda per fare i tuoi conti: non è una garanzia di reddito. L'occupazione reale dipende da zona, prezzo e stagione.", "C'est une estimation brute pour faire vos calculs : ce n'est pas une garantie de revenu. L'occupation réelle dépend de la zone, du prix et de la saison.", "É uma estimativa bruta para você fazer sua conta: não é garantia de renda. A ocupação real depende da zona, do preço e da temporada."],
+  ["Hola, vengo de la página web. Quiero publicar lo mío gratis con Renta Sin Estrés.", "Hi, I come from the website. I want to list mine for free with Renta Sin Estrés.", "Ciao, vengo dal sito web. Voglio pubblicare il mio gratis con Renta Sin Estrés.", "Bonjour, je viens du site web. Je veux publier le mien gratuitement avec Renta Sin Estrés.", "Olá, venho do site. Quero publicar o meu grátis com a Renta Sin Estrés."],
+
   ["Rentar", "Rent", "Noleggia", "Louer", "Alugar"],
   ["Instalar app", "Install app", "Installa l'app", "Installer l'app", "Instalar app"],
   ["Publicar lo mío", "List mine", "Pubblica il mio", "Publier le mien", "Publicar o meu"],
@@ -7236,6 +7321,37 @@ body{background:var(--surface)}
   renderShareLabels();
   var initialDetail = detailKeyFromHash();
   if (initialDetail) openListingDetail(initialDetail, false);
+
+
+  /* Calculadora para dueños: ingreso bruto estimado en US$, sin
+     comisiones y sin garantizar ingresos. */
+  (function(){
+    var typeEl=document.getElementById('calcType'), priceEl=document.getElementById('calcPrice'),
+        qtyEl=document.getElementById('calcQty'), rangeEl=document.getElementById('calcQtyRange'),
+        priceLabel=document.getElementById('calcPriceLabel'), qtyLabel=document.getElementById('calcQtyLabel'),
+        amountEl=document.getElementById('calcAmount'), subEl=document.getElementById('calcSub');
+    if(!typeEl||!priceEl||!qtyEl||!rangeEl) return;
+    function money(n){ return 'US$'+String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,','); }
+    function renderCalc(){
+      var type=typeEl.value;
+      var unit = type==='carro' ? ['Precio por día (US$)','Días al mes'] :
+                 type==='yate' ? ['Precio por salida (US$)','Salidas al mes'] :
+                 ['Precio por noche (US$)','Noches al mes'];
+      priceLabel.textContent=tr(unit[0]); qtyLabel.textContent=tr(unit[1]);
+      rangeEl.setAttribute('aria-label',tr(unit[1]));
+      var price=Math.max(0,parseFloat(priceEl.value)||0);
+      var qty=Math.min(31,Math.max(0,parseFloat(qtyEl.value)||0));
+      var monthly=price*qty;
+      amountEl.textContent=money(monthly)+' '+tr('al mes');
+      subEl.textContent=tr('Ingreso bruto estimado: ')+money(monthly*12)+tr(' al año');
+    }
+    typeEl.addEventListener('change',renderCalc);
+    priceEl.addEventListener('input',renderCalc);
+    qtyEl.addEventListener('input',function(){ rangeEl.value=qtyEl.value; renderCalc(); });
+    rangeEl.addEventListener('input',function(){ qtyEl.value=rangeEl.value; renderCalc(); });
+    onLangChange(renderCalc);
+    renderCalc();
+  })();
 
   /* Instalable como app: el botón aparece solo cuando el navegador
      ofrece instalar; en iPhone se instala desde Compartir. */
