@@ -1292,7 +1292,11 @@ section,[id]{scroll-margin-top:178px}
   ]
 }
 </script>
-</head>
+<style id="fix-scroll-25dic">/* keither 25 dic: deslizar no se trabe en fotos ni bajo barra fija */
+img,.gallery,.carousel,[class*=carousel],[class*=gallery]{touch-action:pan-y !important}
+section[id],div[id]{scroll-margin-top:120px}
+@media(max-width:640px){section[id],div[id]{scroll-margin-top:96px}}
+</style></head>
 <body>
 
 <header class="topbar">
