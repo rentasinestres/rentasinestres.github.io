@@ -1333,6 +1333,25 @@ section[id],div[id]{scroll-margin-top:120px}
  .quick-filters::-webkit-scrollbar{display:none}
  .quick-filters button{flex:0 0 auto;min-width:70px}
 }
+
+/* keither 27 dic: como Airbnb, filas horizontales por zona */
+.search-pill-btn{min-height:58px;border-radius:999px;font-size:1.08rem;box-shadow:0 6px 22px rgba(18,33,26,.14)}
+.quick-filters{border-bottom:0;gap:9px;padding:2px 0 6px}
+.quick-filters button{flex-direction:row;align-items:center;gap:8px;min-width:0;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.quick-filters button svg{width:20px;height:20px}
+.quick-filters button[aria-pressed="true"]{background:#e9e2d0;border-color:#b7a67e;color:var(--ink)}
+.zone-block h2{font-size:1.55rem}
+.apts{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:2px 2px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.apts::-webkit-scrollbar{display:none}
+.apts .apt{flex:0 0 300px;scroll-snap-align:start;min-width:0}
+.apt .gal-track{overflow:hidden}
+.apt .gal-dots{display:none}
+@media(max-width:640px){
+ .apts{gap:13px;margin:0 -14px;padding:2px 14px 10px}
+ .apts .apt{flex-basis:44vw}
+ .zone-block h2{font-size:1.42rem}
+ .quick-filters button{padding:9px 14px}
+}
 </style></head>
 <body>
 
